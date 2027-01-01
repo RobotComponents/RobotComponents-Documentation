@@ -24,6 +24,6 @@ The RAPID program module can be copied manually from the [RAPID Generator]({{ si
 
 [**Dynamic Actions**]({{ site.baseurl }}{% link docs/Code Generation/Dynamic Actions/index.md %})**:** Used to define either declarations or instructions for the RAPID program module.
 
-[**RAPID Generator**]({{ site.baseurl }}{% link docs/Code Generation/RAPID Generator.md %})**:** Generates the RAPID program and system modules for the ABB robot controller from a list of Actions.
-
 [**Value Lists**]({{ site.baseurl }}{% link docs/Code Generation/Value Lists/index.md %})**:** Used to insert value lists with predefined values for the RAPID program module.
+
+[**RAPID Generator**]({{ site.baseurl }}{% link docs/Code Generation/RAPID Generator.md %})**:** Generates the RAPID program and system modules for the ABB robot controller from a list of Actions.

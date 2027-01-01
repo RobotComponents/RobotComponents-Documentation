@@ -1,7 +1,7 @@
 ---
 layout: default
 title: RAPID Generator
-nav_order: 4
+nav_order: 5
 parent: Code Generation Components
 grand_parent: Robot Components Categories
 has_toc: false
