@@ -15,7 +15,7 @@ Contains the data of a **Signal**.
 
 ## **Constructors**
 
-[**Get Digital Input**]({{ site.baseurl }}{% link docs/Controller Utility/Get Digital Input.md %})
+[**Get Digital Input**]({{ site.baseurl }}{% link docs/Controller Utility/Get Signals/Get Digital Input.md %})
 
 ## **Casting methods**
 

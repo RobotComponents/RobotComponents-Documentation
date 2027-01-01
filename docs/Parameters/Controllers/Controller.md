@@ -15,7 +15,7 @@ Contains the data of a **Controller**.
 
 ## **Constructors**
 
-[**Get Controller**]({{ site.baseurl }}{% link docs/Controller Utility/Get Controller.md %})
+[**Get Controller**]({{ site.baseurl }}{% link docs/Controller Utility/Controller/Get Controller.md %})
 
 ## **Casting methods**
 

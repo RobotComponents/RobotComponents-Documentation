@@ -31,9 +31,9 @@ For easy sharing of the download link and the documentation (with e.g. students)
 
 # **Overview of the components**
 
-[**Code Generation Components**]({{ site.baseurl }}{% link docs/Code Generation/index.md %})**:** These components are used to generate the RAPID program and system modules for an ABB IRC5 robot controller which can be copied manually or uploaded and run by using [Controller Utility]({{ site.baseurl }}{% link docs/Controller Utility/index.md %}) components. Furthermore, movement instructions can be simulated visually in Rhino by using [Simulation]({{ site.baseurl }}{% link docs/Simulation/index.md %}) components.
+[**Code Generation Components**]({{ site.baseurl }}{% link docs/Code Generation/index.md %})**:** These components are used to generate the RAPID program and system modules for an ABB robot controller which can be copied manually or uploaded and run by using [Controller Utility]({{ site.baseurl }}{% link docs/Controller Utility/index.md %}) components. Furthermore, movement instructions can be simulated visually in Rhino by using [Simulation]({{ site.baseurl }}{% link docs/Simulation/index.md %}) components.
 
-[**Controller Utility Components**]({{ site.baseurl }}{% link docs/Controller Utility/index.md %})**:** These components are used to build up a real-time connection to an ABB IRC5 robot controller.
+[**Controller Utility Components**]({{ site.baseurl }}{% link docs/Controller Utility/index.md %})**:** These components are used to build up a real-time connection to an ABB robot controller.
 
 [**Deconstruct Components**]({{ site.baseurl }}{% link docs/Deconstruct/index.md %})**:** These components are used to deconstruct [Simulation]({{ site.baseurl }}{% link docs/Simulation/index.md %}) and [Definitions]({{ site.baseurl }}{% link docs/Definitions/index.md %}) components into their parameters.
 
@@ -43,7 +43,7 @@ For easy sharing of the download link and the documentation (with e.g. students)
 
 [**Parameters Components**]({{ site.baseurl }}{% link docs/Parameters/Actions/index.md %})**:** These components are used to maintain and store Data of [Code Generation]({{ site.baseurl }}{% link docs/Code Generation/index.md %}) and [Definitions]({{ site.baseurl }}{% link docs/Definitions/index.md %}) components.
 
-[**Simulation Components**]({{ site.baseurl }}{% link docs/Simulation/index.md %})**:** These components are used to visually approximate the movement behavior of the robot before running the RAPID program and system modules on an ABB IRC5 robot controller.
+[**Simulation Components**]({{ site.baseurl }}{% link docs/Simulation/index.md %})**:** These components are used to visually approximate the movement behavior of the robot before running the RAPID program and system modules on an ABB robot controller.
 
 [**Utility Components**]({{ site.baseurl }}{% link docs/Utility/index.md %})**:** These components support other component categories with extra functionality.
 

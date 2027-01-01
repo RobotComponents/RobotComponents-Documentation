@@ -11,11 +11,11 @@ grand_parent: Robot Components Categories
 ## **Description**
 
 [**Controller Utility**]({{ site.baseurl }}{% link docs/Controller Utility/index.md %})**:** 
-Gets the current robot axis values from an ABB IRC5 robot controller.
+Gets the current robot axis values from an ABB robot controller.
 
 ## **Input Parameters**
 
-**Robot Controller (RC):** Defines the ABB IRC5 robot controller. A virtual or real ABB IRC5 robot controller can be defined by using the [Get Controller]({{ site.baseurl }}{% link docs/Controller Utility/Get Controller.md %}) component.
+**Robot Controller (RC):** Defines the ABB robot controller. A virtual or real ABB robot controller can be defined by using the [Get Controller]({{ site.baseurl }}{% link docs/Controller Utility/Controller/Get Controller.md %}) component.
 
 ## **Output Parameters**
 
