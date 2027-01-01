@@ -1,5 +1,97 @@
----
-layout: default
----
+<!DOCTYPE HTML>
+<html lang="en" >
+    <head>
 
-{{ content }}
+        {%- include head.html -%}
+
+        {%- comment -%}
+          Prev/next ("book" navigation) follows the sidebar order: all docs of the
+          ordered collections, sorted by nav_order. The theme default
+          (page.previous/page.next) uses Jekyll's document order, which does not
+          match nav_order.
+        {%- endcomment -%}
+        {%- assign nav_docs = "" | split: "," -%}
+        {%- for label in site.ordered_collections -%}
+          {%- assign coll = site.collections | where: "label", label | first -%}
+          {%- if coll.output -%}
+            {%- assign nav_docs = nav_docs | concat: coll.docs -%}
+          {%- endif -%}
+        {%- endfor -%}
+        {%- assign nav_docs = nav_docs | sort: "nav_order" -%}
+        {%- assign nav_prev = nil -%}
+        {%- assign nav_next = nil -%}
+        {%- assign found = false -%}
+        {%- assign last = nil -%}
+        {%- for d in nav_docs -%}
+          {%- if found -%}
+            {%- assign nav_next = d -%}
+            {%- assign found = false -%}
+          {%- endif -%}
+          {%- if d.url == page.url -%}
+            {%- assign nav_prev = last -%}
+            {%- assign found = true -%}
+          {%- endif -%}
+          {%- assign last = d -%}
+        {%- endfor -%}
+
+        {% if nav_prev %}
+            <link rel="prev" href="{{site.baseurl}}{{nav_prev.url}}" />
+        {% else %}
+            <link rel="prev" href="{{site.baseurl}}/" />
+        {% endif %}
+
+        {% if nav_next %}
+            <link rel="next" href="{{site.baseurl}}{{nav_next.url}}" />
+        {% endif %}
+    </head>
+    <body>
+        <div class="book">
+
+            {%- include toc-date.html -%}
+
+            <div class="book-body">
+                <div class="book-header" role="navigation">
+                    <!-- Title -->
+                    <h1>
+                        <i class="fa fa-circle-o-notch fa-spin"></i>
+                        {% if page.title %}
+                            <a href="." >{{ page.title | escape }}</a>
+                        {% else %}
+                            <a href="." >{{ site.title | escape }}</a>
+                        {% endif %}
+                    </h1>
+                </div>
+
+                <div class="body-inner">
+                    {%- include body.html -%}
+
+                    {% if nav_prev %}
+                        <a href="{{site.baseurl}}{{nav_prev.url}}" class="navigation navigation-prev navigation-unique" aria-label="Previous page: {{nav_prev.title}}">
+                            <i class="fa fa-angle-left"></i>
+                        </a>
+                    {% else %}
+                        <a href="{{site.baseurl}}/" class="navigation navigation-prev navigation-unique" aria-label="Previous page: {{site.title}}">
+                            <i class="fa fa-angle-left"></i>
+                        </a>
+                    {% endif %}
+
+                    {% if nav_next %}
+                        <a href="{{site.baseurl}}{{nav_next.url}}" class="navigation navigation-next navigation-unique" aria-label="Next page: {{nav_next.title}}">
+                            <i class="fa fa-angle-right"></i>
+                        </a>
+                    {% endif %}
+                </div>
+            </div>
+
+            <script>
+            var gitbook = gitbook || [];
+            gitbook.push(function() {
+                gitbook.page.hasChanged({%- include metadata-post.json.tpl -%});
+            });
+            </script>
+        </div>
+
+        {%- include footer.html -%}
+
+    </body>
+</html>

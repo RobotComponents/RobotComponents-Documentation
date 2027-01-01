@@ -1,73 +1,69 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole site, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing these this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'jekyll serve'. If you change this file, please restart the server process.
+# Robot Components Documentation
+# Built with the jekyll-gitbook theme (book style sidebar) via remote theme.
 
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.github_repo }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
 title: Robot Components Documentation
 description: Robot Components Documentation
-baseurl: "/RobotComponents-Documentation" # the subpath of your site, e.g. /blog
-url: "https://robotcomponents.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/RobotComponents-Documentation"
+url: "https://robotcomponents.github.io"
 
-permalink: pretty
-exclude: ["node_modules/", 
-    "*.gemspec", 
-    "*.gem", 
-    "Gemfile", 
-    "Gemfile.lock", 
-    "package.json", 
-    "package-lock.json",  
-    "script/", 
-    "LICENSE.txt", 
-    "CONTRIBUTORS.md", 
-    "lib/", 
-    "bin/", 
-    "README.md", 
-    "Rakefile"]
+remote_theme: arjendeetman/jekyll-gitbook
 
-# Set a path/url to a logo that will be displayed instead of the title
-#logo: "/assets/images/just-the-docs.png"
+markdown: kramdown
+kramdown:
+  auto_ids: true
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    guess_lang: true
 
-# Enable or disable the site search
-search_enabled: true
+syntax_highlighter_style: colorful
 
-# Set the search token separator for hyphenated-word search:
-search_tokenizer_separator: /[\s/]+/
+# Page TOC in the sidebar (the book navigation is built from the docs collection)
+toc:
+  enabled: false
 
-# Enable or disable heading anchors
-heading_anchors: true
+# Google Analytics
+tracker:
+  google_analytics: UA-2709176-10
 
-# Aux links for the upper right navigation
-aux_links:
-  "Robot Components Documentation on GitHub":
-    - "//github.com/RobotComponents/RobotComponents-Documentation"
+# Documentation pages live in two collections:
+#   reference - the Components and Parameters documentation (folder _reference/)
+#   info        - Credits and License pages (folder _info/)
+# URLs are /<collection>/<path>/.
+collections:
+  reference:
+    output: true
+    permalink: /:collection/:path/
+  info:
+    output: true
+    permalink: /:collection/:path/
 
-# Footer content appears at the bottom of every page's main content
-footer_content: "This documentation website is generated for Robot Components v4.2 | Copyright &copy; 2018-2027"
-
-# Color scheme currently only supports "dark" or nil (default)
-color_scheme: nil
-
-# Google Analytics Tracking (optional)
-# e.g, UA-1234567-89
-ga_tracking: UA-2709176-10
+ordered_collections:
+  - reference
+  - info
 
 plugins:
-  - jekyll-seo-tag
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-readme-index
 
-compress_html:
-  clippings: all
-  comments: all
-  endings: all
-  startings: []
-  blanklines: false
-  profile: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: post
+
+exclude: ["node_modules/",
+    "*.gemspec",
+    "*.gem",
+    "Gemfile",
+    "Gemfile.lock",
+    "package.json",
+    "package-lock.json",
+    "script/",
+    "LICENSE.txt",
+    "CONTRIBUTORS.md",
+    "lib/",
+    "bin/",
+    "README.md",
+    "Rakefile"]

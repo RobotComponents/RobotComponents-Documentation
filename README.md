@@ -15,28 +15,35 @@ Pull requests are welcome. If you want to build the site yourself, to test your 
 3) Open your cmd and type in:
 
     ```
-    $ gem install jekyll bundler
+    gem install jekyll bundler
     ```
-4) Navigate to your project folder and install the dependencies:
+
+4) Navigate to your project folder and install the dependencies (this also fetches the `jekyll-remote-theme` plugin, which downloads the gitbook theme from GitHub at build time):
 
     ```
-    $ bundle install
+    bundle install
     ```
+
+    On Windows, Ruby's bundled CA certificates may be outdated and the theme download can fail with an SSL certificate error. If that happens, download a current CA bundle (e.g. https://curl.se/ca/cacert.pem) and point Ruby at it:
+
+    ```
+    set SSL_CERT_FILE=C:\path\to\cacert.pem
+    ```
+
 5) To start the local server and create some special jekyll files when the _config.yml is changed type in:
 
     ```
-    $ bundle exec jekyll serve
+    bundle exec jekyll serve
     ```
+
 Now you can open [http://localhost:4000/RobotComponents-Documentation/](http://localhost:4000/RobotComponents-Documentation/) in your browser and test the documentation (the `baseurl` in `_config.yml` is part of the local URL).
 
 ### Usage
 
-[View the documentation](https://pmarsceill.github.io/just-the-docs/) of [Just The Docs](https://github.com/pmarsceill/just-the-docs) for usage information.
+The site uses the [jekyll-gitbook](https://github.com/sighingnow/jekyll-gitbook) theme (fork: [arjendeetman/jekyll-gitbook](https://github.com/arjendeetman/jekyll-gitbook)) via `remote_theme` in `_config.yml`. Documentation pages live in the `_docs` collection; the sidebar is a nested, collapsible tree built from the folder structure by the local `_includes/toc-date.html` override (collapse behavior in `assets/gitbook/custom-local.css`). See the [jekyll-gitbook documentation](https://sighingnow.github.io/jekyll-gitbook/) for general theme usage.
 
 ## Credits
 Robot Components is an open-source project that was initiated by the chair of [Experimental and Digital Design and Construction of the University of Kassel](https://www.uni-kassel.de/fb06/institute/architektur/fachgebiete/experimentelles-und-digitales-entwerfen-und-konstruieren/home). The plugin is currently further developed and maintained by [Arjen Deetman](http://www.arjendeetman.nl). All developers and contributors are listed [here](https://github.com/RobotComponents/RobotComponents/blob/master/AUTHORS.md).
-
-We forked the theme from [Just The Docs](https://github.com/pmarsceill/just-the-docs). The theme is available as open source under the terms of the [MIT License](http://opensource.org/licenses/MIT). See below for the license of the content of the documentation website. 
 
 ## AI assistance
 

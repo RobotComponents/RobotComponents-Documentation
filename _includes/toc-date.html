@@ -1,0 +1,145 @@
+<div class="book-summary">
+    <script type="text/javascript">
+        // Fixes the page links scroll problem on both desktop and mobile browsers
+        function pageScrollToTop(element) {
+            $('div.body-inner').animate({scrollTop: 0});
+            $(element).parent().find('li>ul>li').removeClass('active');
+            return true;
+        }
+        // Fixes the anchor links scroll problem on mobile browsers
+        function mobilePageScrollToAnchor(element) {
+            $(element).closest('li.chapter').find('ul>li').removeClass('active');
+            $(element).parent().addClass('active');
+            if ($(document).width() <= 1240) {
+                let target = $($(element).attr('href'));
+                if (target.length) {
+                    $('div.body-inner').animate({
+                        scrollTop: target.get(0).offsetTop,
+                    });
+                }
+            }
+            return true;
+        }
+    </script>
+
+    <nav role="navigation">
+        <div id="book-search-input" role="search">
+            <input type="text" placeholder="Type to search" />
+        </div>
+        <div id="book-search-input-link" role="search">
+            <a href="{{site.baseurl}}/assets/search.html">Click to Search</a>
+        </div>
+        <ul class="summary">
+            <li class="chapter{% if page.url == '/' %} active{% endif %}" data-level="1" data-path="{{site.baseurl}}/">
+                <a href="{{site.baseurl}}/" onclick="pageScrollToTop(this)">
+                    Home
+                </a>
+            </li>
+            <li class="divider"></li>
+
+            {%- comment -%}
+              One bold uppercase header per collection (ordered_collections), then a
+              nested, collapsible chapter tree built from that collection's folders.
+              Folder index pages (index.md) become the chapter links; nav_order is
+              hierarchical (top index < category index < sub index < pages), so
+              sorting by nav_order yields the tree in display order. The current
+              page's li and all its ancestor li's get class "active" so the path
+              stays expanded (see assets/gitbook/custom-local.css and the
+              expandable-chapters plugin override).
+            {%- endcomment -%}
+            {%- for label in site.ordered_collections -%}
+              {%- assign coll = site.collections | where: "label", label | first -%}
+              {%- if coll.output -%}
+            <li class="header">{{ label | upcase }}</li>
+            {%- assign docs_sorted = coll.docs | sort: "nav_order" -%}
+            {%- assign colldir = coll.relative_directory | append: "/" -%}
+            {%- assign cur0 = "" -%}{%- assign cur1 = "" -%}{%- assign cur2 = "" -%}
+            {%- assign li0 = false -%}{%- assign ul0 = false -%}
+            {%- assign li1 = false -%}{%- assign ul1 = false -%}
+            {%- assign li2 = false -%}{%- assign ul2 = false -%}
+            {%- for d in docs_sorted -%}
+              {%- assign r = d.relative_path | remove_first: colldir -%}
+              {%- assign sz = r | split: "/" | size -%}
+              {%- if sz == 1 and r != "index.md" -%}
+                {%- if li2 -%}{%- if ul2 -%}</ul>{%- endif -%}</li>{%- assign li2 = false -%}{%- assign ul2 = false -%}{%- endif -%}
+                {%- if li1 -%}{%- if ul1 -%}</ul>{%- endif -%}</li>{%- assign li1 = false -%}{%- assign ul1 = false -%}{%- endif -%}
+                {%- if li0 -%}{%- if ul0 -%}</ul>{%- endif -%}</li>{%- assign li0 = false -%}{%- assign ul0 = false -%}{%- endif -%}
+            <li class="chapter{% if page.url == d.url %} active{% endif %}" data-level="1.1" data-path="{{site.baseurl}}{{d.url}}">
+                <a href="{{site.baseurl}}{{d.url}}" onclick="pageScrollToTop(this)">{{ d.title | escape }}</a>
+            </li>
+                {%- assign cur0 = "" -%}
+              {%- endif -%}
+              {%- if sz > 1 -%}
+              {%- assign s0 = r | split: "/" | first -%}
+              {%- assign rest1 = r | remove_first: s0 | remove_first: "/" -%}
+              {%- assign s1 = rest1 | split: "/" | first -%}
+              {%- assign rest2 = rest1 | remove_first: s1 | remove_first: "/" -%}
+              {%- assign s2 = rest2 | split: "/" | first -%}
+              {%- assign rest3 = rest2 | remove_first: s2 | remove_first: "/" -%}
+              {%- assign p0 = s0 | prepend: colldir | append: "/" -%}
+              {%- assign p1 = s1 | prepend: p0 | append: "/" -%}
+              {%- assign p2 = s2 | prepend: p1 | append: "/" -%}
+              {%- assign act0 = false -%}{%- if page.url == d.url or page.relative_path contains p0 -%}{%- assign act0 = true -%}{%- endif -%}
+              {%- assign act1 = false -%}{%- if page.url == d.url or page.relative_path contains p1 -%}{%- assign act1 = true -%}{%- endif -%}
+              {%- assign act2 = false -%}{%- if page.url == d.url or page.relative_path contains p2 -%}{%- assign act2 = true -%}{%- endif -%}
+              {%- if s0 != cur0 -%}
+                {%- if li2 -%}{%- if ul2 -%}</ul>{%- endif -%}</li>{%- assign li2 = false -%}{%- assign ul2 = false -%}{%- endif -%}
+                {%- if li1 -%}{%- if ul1 -%}</ul>{%- endif -%}</li>{%- assign li1 = false -%}{%- assign ul1 = false -%}{%- endif -%}
+                {%- if li0 -%}{%- if ul0 -%}</ul>{%- endif -%}</li>{%- assign li0 = false -%}{%- assign ul0 = false -%}{%- endif -%}
+                {%- if sz == 2 -%}
+            <li class="chapter{% if act0 %} active{% endif %}" data-level="1.1" data-path="{{site.baseurl}}{{d.url}}">
+                <a href="{{site.baseurl}}{{d.url}}" onclick="pageScrollToTop(this)">{{ d.title | escape }}</a>
+                {%- assign cur0 = s0 -%}{%- assign li0 = true -%}
+                {%- endif -%}
+              {%- endif -%}
+              {%- if li0 and sz >= 3 and s1 != cur1 -%}
+                {%- if li2 -%}{%- if ul2 -%}</ul>{%- endif -%}</li>{%- assign li2 = false -%}{%- assign ul2 = false -%}{%- endif -%}
+                {%- if li1 -%}{%- if ul1 -%}</ul>{%- endif -%}</li>{%- assign li1 = false -%}{%- assign ul1 = false -%}{%- endif -%}
+                {%- if ul0 == false -%}<ul>{%- assign ul0 = true -%}{%- endif -%}
+                {%- if rest2 == "index.md" -%}
+            <li class="chapter{% if act1 %} active{% endif %}" data-level="1.2" data-path="{{site.baseurl}}{{d.url}}">
+                <a href="{{site.baseurl}}{{d.url}}" onclick="pageScrollToTop(this)">{{ d.title | escape }}</a>
+                {%- else -%}
+            <li class="chapter{% if act1 %} active{% endif %}" data-level="1.2">
+                <span>{{ s1 | escape }}</span>
+                {%- endif -%}
+                {%- assign cur1 = s1 -%}{%- assign li1 = true -%}
+              {%- endif -%}
+              {%- if li1 and sz == 3 and rest2 != "index.md" -%}
+                {%- if li2 -%}{%- if ul2 -%}</ul>{%- endif -%}</li>{%- assign li2 = false -%}{%- assign ul2 = false -%}{%- endif -%}
+                {%- if ul1 == false -%}<ul>{%- assign ul1 = true -%}{%- endif -%}
+            <li class="chapter{% if page.url == d.url %} active{% endif %}" data-level="1.3" data-path="{{site.baseurl}}{{d.url}}">
+                <a href="{{site.baseurl}}{{d.url}}" onclick="pageScrollToTop(this)">{{ d.title | escape }}</a>
+            </li>
+              {%- endif -%}
+              {%- if li1 and sz == 4 -%}
+                {%- if s2 != cur2 -%}
+                  {%- if li2 -%}{%- if ul2 -%}</ul>{%- endif -%}</li>{%- assign li2 = false -%}{%- assign ul2 = false -%}{%- endif -%}
+                  {%- if ul1 == false -%}<ul>{%- assign ul1 = true -%}{%- endif -%}
+                  {%- if rest3 == "index.md" -%}
+            <li class="chapter{% if act2 %} active{% endif %}" data-level="1.3" data-path="{{site.baseurl}}{{d.url}}">
+                <a href="{{site.baseurl}}{{d.url}}" onclick="pageScrollToTop(this)">{{ d.title | escape }}</a>
+                  {%- else -%}
+            <li class="chapter{% if act2 %} active{% endif %}" data-level="1.3">
+                <span>{{ s2 | escape }}</span>
+                  {%- endif -%}
+                {%- assign cur2 = s2 -%}{%- assign li2 = true -%}
+                {%- endif -%}
+                {%- if rest3 != "index.md" -%}
+                  {%- if ul2 == false -%}<ul>{%- assign ul2 = true -%}{%- endif -%}
+            <li class="chapter{% if page.url == d.url %} active{% endif %}" data-level="1.4" data-path="{{site.baseurl}}{{d.url}}">
+                <a href="{{site.baseurl}}{{d.url}}" onclick="pageScrollToTop(this)">{{ d.title | escape }}</a>
+            </li>
+                {%- endif -%}
+              {%- endif -%}
+              {%- endif -%}
+            {%- endfor -%}
+            {%- if li2 -%}{%- if ul2 -%}</ul>{%- endif -%}</li>{%- endif -%}
+            {%- if li1 -%}{%- if ul1 -%}</ul>{%- endif -%}</li>{%- endif -%}
+            {%- if li0 -%}{%- if ul0 -%}</ul>{%- endif -%}</li>{%- endif -%}
+            <li class="divider"></li>
+              {%- endif -%}
+            {%- endfor -%}
+        </ul>
+    </nav>
+</div>

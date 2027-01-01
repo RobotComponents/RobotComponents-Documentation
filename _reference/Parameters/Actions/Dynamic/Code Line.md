@@ -1,0 +1,40 @@
+---
+layout: post
+title: Code Line
+nav_order: 2001002001
+parent: Dynamic
+grand_parent: Action Parameters
+---
+## **Description**
+
+[**Action Parameter**]({% link _reference/Parameters/Actions/index.md %})**:** 
+Contains the data of a **Code Line**. 
+
+## **Constructors**
+
+[**Code**]({% link _reference/Components/Code Generation/Dynamic Actions/Code.md %})
+
+## **Deconstructors**
+
+This parameter has no deconstructors.
+
+## **Casting methods**
+
+### **Cast from**
+
+**Cast <u>from</u>** an **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
+
+**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
+
+### **Cast to**
+
+**Cast <u>to</u>** an **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({% link _reference/Parameters/Actions/Action.md %}) parameter.
+
+## **Transformation methods**
+
+This parameter does not support transformation methods.
+
+## **Morphing methods**
+
+This parameter does not support morphing methods.
+

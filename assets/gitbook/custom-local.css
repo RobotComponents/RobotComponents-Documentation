@@ -1,0 +1,40 @@
+/* Book sidebar accordion: chapters with children are collapsed until expanded.
+   The expandable-chapters plugin toggles the "expanded" class on li.chapter
+   (click) and auto-expands the active chapter and its parents on page load.
+   The active path is additionally highlighted (class "active" is set by
+   _includes/toc-date.html). */
+.book-summary ul.summary li.chapter > a {
+    cursor: pointer;
+}
+.book-summary ul.summary li.chapter > ul {
+    display: none;
+}
+.book-summary ul.summary li.chapter.expanded > ul,
+.book-summary ul.summary li.chapter.active > ul {
+    display: block;
+}
+.book-summary ul.summary li.chapter.active > a {
+    color: #008cff;
+}
+/* Collection header in the sidebar: bold, uppercase */
+.book .book-summary ul.summary li.header {
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #000;
+    padding-left: 30px;
+}
+
+/* Fold/unfold arrow (>) on chapters with children */
+.book-summary ul.summary li.chapter > a .exc-trigger {
+    position: absolute;
+    right: 9px;
+    top: 50%;
+    margin-top: -7px;
+    font-size: 14px;
+    color: #939da3;
+    transition: transform 0.2s ease;
+}
+.book-summary ul.summary li.chapter.expanded > a .exc-trigger,
+.book-summary ul.summary li.chapter.active > a .exc-trigger {
+    transform: rotate(90deg);
+}
