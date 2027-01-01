@@ -31,6 +31,8 @@ Contains the data of a **Mechanical Unit**.
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** an **External Linear Axis parameter:** Constructs an {{page.title}} parameter from an External Linear Axis parameter.
 
 **Cast <u>from</u>** an **External Rotational Axis parameter:** Constructs an {{page.title}} parameter from an External Rotational Axis parameter.
@@ -38,6 +40,8 @@ Contains the data of a **Mechanical Unit**.
 **Cast <u>from</u>** a **Robot parameter:** Constructs an {{page.title}} parameter from a Robot parameter.
 
 **Cast <u>from</u>** a **[External Axis]({{ site.baseurl }}{% link docs/Parameters/Definitions/External Axis.md %}) parameter:** Constructs a {{page.title}} parameter from a External Axis parameter.
+
+### **Cast to**
 
 **Cast <u>to</u>** a **[External Axis]({{ site.baseurl }}{% link docs/Parameters/Definitions/External Axis.md %}) parameter:** Cast to the External Axis parameter.
 

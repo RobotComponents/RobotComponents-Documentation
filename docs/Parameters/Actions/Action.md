@@ -19,6 +19,8 @@ Actions can be constructed by using [Code Generation]({{ site.baseurl }}{% link 
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** a **Geometry Group parameter:** Constructs a {{page.title}} parameter from a Geometry Group parameter. This is only possible if the objects within the Geometry Group parameter are Action types.
 
 ## **Deconstructors**

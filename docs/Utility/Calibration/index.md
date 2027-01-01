@@ -16,8 +16,8 @@ grand_parent: Robot Components Categories
 
 ## **Components**
 
-[**Plane to Quaternion**]({{ site.baseurl }}{% link docs/Utility/Calibration/Plane to Quarternion.md %})**:** Converts a plane to a quarternion.
+[**Plane to Quaternion**]({{ site.baseurl }}{% link docs/Utility/Calibration/Plane to Quaternion.md %})**:** Converts a plane to a quaternion.
 
-[**Quaternion to Plane**]({{ site.baseurl }}{% link docs/Utility/Calibration/Quaternion to Plane.md %})**:** Converts a quarternion to a plane.
+[**Quaternion to Plane**]({{ site.baseurl }}{% link docs/Utility/Calibration/Quaternion to Plane.md %})**:** Converts a quaternion to a plane.
 
 [**Robot Tool Calibration**]({{ site.baseurl }}{% link docs/Utility/Calibration/Robot Tool Calibration.md %})**:** Calculates the tool center point (TCP) based on given joint positions.

@@ -23,9 +23,13 @@ Contains the data of an **External Rotational Axis**.
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** an **External Axis parameter:** Constructs an {{page.title}} parameter from
 
 **Cast <u>from</u>** a **Mechanical Unit parameter:** Constructs an {{page.title}} parameter from a Mechanical Unit parameter. This is only possible if the {{page.title}} parameter was constructed from a External Rotational Axis parameter.
+
+### **Cast to**
 
 **Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines if the {{page.title}} moves a robot.
 

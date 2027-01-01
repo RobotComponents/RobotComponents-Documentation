@@ -11,7 +11,7 @@ grand_parent: Utility Components
 ## **Description**
 
 [**Utility**]({{ site.baseurl }}{% link docs/Utility/index.md %})**:** 
-Flips the plane to the oposite direction by setting it's x-Axis negative.
+Flips the plane to the opposite direction by setting its x-Axis negative.
 
 ## **Input Parameters**
 

@@ -23,6 +23,8 @@ Contains the data of a **Joint Target** declaration.
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
 **Cast <u>from</u>** a **[Robot Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/Robot Joint Position.md %}) parameter:** Constructs a {{page.title}} parameter from a Robot Joint Position parameter. This results a joint target with a default external joint position.
@@ -32,6 +34,8 @@ Contains the data of a **Joint Target** declaration.
 **Cast <u>from</u>** a **[Target]({{ site.baseurl }}{% link docs/Parameters/Actions/Target.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Target parameter. This is only possible if the created Target parameter was constructed from a {{page.title}} parameter.
 
 **Cast <u>from</u>** a **[Move]({{ site.baseurl }}{% link docs/Parameters/Actions/Move.md %}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
+
+### **Cast to**
 
 **Cast <u>to</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter.
 

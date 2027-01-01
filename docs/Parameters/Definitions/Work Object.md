@@ -24,9 +24,13 @@ Contains the data of a **Work Object**.
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
 
 **Cast <u>from</u>** a **[Move]({{ site.baseurl }}{% link docs/Parameters/Actions/Move.md %}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
+
+### **Cast to**
 
 **Cast <u>to</u>** a **External Axis parameter:** Cast to an External Axis parameter. Defines the External Axes that is attached to the work object. This parameter is empty when no External Axis is attached to the work object.
 

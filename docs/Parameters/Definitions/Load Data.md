@@ -23,9 +23,13 @@ Contains the data of a **Load Data**.
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
 
 **Cast <u>from</u>** a **[Robot Tool]({{ site.baseurl }}{% link docs/Parameters/Definitions/Robot Tool.md %}) parameter:** Constructs a {{page.title}} parameter from a Robot Tool parameter.
+
+### **Cast to**
 
 **Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter.
 

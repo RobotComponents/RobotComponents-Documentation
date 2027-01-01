@@ -19,7 +19,7 @@ This component has no input parameters.
 
 ## **Output Parameters**
 
-**Object Manager (OM):** The object manager of the this document
+**Object Manager (OM):** The object manager of this document
 
 ## **Usage**
 

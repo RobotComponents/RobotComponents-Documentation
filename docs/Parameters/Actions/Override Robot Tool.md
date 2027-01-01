@@ -19,9 +19,13 @@ Contains the data of a **Override Robot Tool** instruction.
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from an {{page.title}} parameter.
 
 **Cast <u>from</u>** a **[Robot Tool]({{ site.baseurl }}{% link docs/Parameters/Definitions/Robot Tool.md %}) parameter:** Constructs a {{page.title}} parameter from a Robot Tool parameter.
+
+### **Cast to**
 
 **Cast <u>to</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter.
 

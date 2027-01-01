@@ -17,7 +17,7 @@ has_toc: false
 
 **Override (O):** Defines the desired velocity as a percentage (0-100) of the programmed velocity as a Number
 
-**Max (M):** Defines the the maximum TCP velocity in mm/s as a Number.
+**Max (M):** Defines the maximum TCP velocity in mm/s as a Number.
 
 ## **Output Parameters**
 

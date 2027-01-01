@@ -23,6 +23,8 @@ Contains the data of a **Robot Tool**.
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
 
 **Cast <u>from</u>** a **[Move]({{ site.baseurl }}{% link docs/Parameters/Actions/Move.md %}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
@@ -30,6 +32,8 @@ Contains the data of a **Robot Tool**.
 **Cast <u>from</u>** a **[Override Robot Tool]({{ site.baseurl }}{% link docs/Parameters/Actions/Override Robot Tool.md %}) parameter:** Constructs a {{page.title}} parameter from a Override Robot Tool parameter.
 
 **Cast <u>from</u>** a **[Robot]({{ site.baseurl }}{% link docs/Parameters/Definitions/Robot.md %}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter.
+
+### **Cast to**
 
 **Cast <u>to</u>** a **Load Data parameter:** Cast to the Load Data parameter.
 

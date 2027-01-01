@@ -23,6 +23,8 @@ Contains the data of the **Robot Kinematic Parameters**.
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** a **[Robot]({{ site.baseurl }}{% link docs/Parameters/Definitions/Robot.md %}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter.
 
 ## **Transformation methods**

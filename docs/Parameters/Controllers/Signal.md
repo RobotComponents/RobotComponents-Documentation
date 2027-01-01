@@ -19,6 +19,8 @@ Contains the data of a **Signal**.
 
 ## **Casting methods**
 
+### **Cast to**
+
 **Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter.
 
 **Cast <u>to</u>** a **Integer parameter:** Cast to the Integer parameter.

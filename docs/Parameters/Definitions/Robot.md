@@ -23,7 +23,11 @@ Contains the data of a **Robot**.
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** a **Mechanical Unit parameter:** Constructs an {{page.title}} parameter from a Mechanical Unit parameter. This is only possible if the {{page.title}} parameter was constructed from a Robot parameter.
+
+### **Cast to**
 
 **Cast <u>to</u>** a **Robot Kinematic Parameters parameter:** Cast to the Robot Kinematic Parameters parameter.
 

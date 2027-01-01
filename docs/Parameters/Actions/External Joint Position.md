@@ -23,6 +23,8 @@ Contains the data of a **External Joint Position** declaration.
 
 ## **Casting methods**
 
+### **Cast from**
+
 **Cast <u>from</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Constructs an {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from an {{page.title}} parameter.
 
 **Cast <u>from</u>** a **Number parameter:** Constructs an {{page.title}} parameter from a number value. This number value will be used as the first external axis value. The other external axis values inside the {{page.title}} parameter will be set to `9E9` (undefined / not connected).
@@ -36,6 +38,8 @@ Contains the data of a **External Joint Position** declaration.
 **Cast <u>from</u>** a **[Target]({{ site.baseurl }}{% link docs/Parameters/Actions/Target.md %}) parameter:** Constructs a {{page.title}} parameter from a Target parameter.
 
 **Cast <u>from</u>** a **[Move]({{ site.baseurl }}{% link docs/Parameters/Actions/Move.md %}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
+
+### **Cast to**
 
 **Cast <u>to</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter.
 
