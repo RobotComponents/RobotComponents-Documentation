@@ -3,7 +3,7 @@
 [![License](https://img.shields.io/github/license/RobotComponents/RobotComponents-Documentation)]()
 <a href="https://doi.org/10.5281/zenodo.5773814"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.5773814.svg" alt="DOI"></a>
 
-This repo contains the content of [robotcomponents.github.io/RobotComponents-Documentation/](https://robotcomponents.github.io/RobotComponents-Documentation/). The documentation page is built on [Just The Docs](https://github.com/pmarsceill/just-the-docs). 
+This repo contains the content of [robotcomponents.github.io/RobotComponents-Documentation/](https://robotcomponents.github.io/RobotComponents-Documentation/). The documentation page is built with [Jekyll](https://jekyllrb.com/) on the [jekyll-gitbook](https://github.com/sighingnow/jekyll-gitbook) theme.
 
 Pull requests are welcome. If you want to build the site yourself, to test your changes before opening a pull request, then please check out the getting started guide below. 
 
@@ -40,14 +40,14 @@ Now you can open [http://localhost:4000/RobotComponents-Documentation/](http://l
 
 ### Usage
 
-The site uses the [jekyll-gitbook](https://github.com/sighingnow/jekyll-gitbook) theme (fork: [arjendeetman/jekyll-gitbook](https://github.com/arjendeetman/jekyll-gitbook)) via `remote_theme` in `_config.yml`. Documentation pages live in the `_docs` collection; the sidebar is a nested, collapsible tree built from the folder structure by the local `_includes/toc-date.html` override (collapse behavior in `assets/gitbook/custom-local.css`). See the [jekyll-gitbook documentation](https://sighingnow.github.io/jekyll-gitbook/) for general theme usage.
+The site uses the [jekyll-gitbook](https://github.com/sighingnow/jekyll-gitbook) theme (fork: [arjendeetman/jekyll-gitbook](https://github.com/arjendeetman/jekyll-gitbook)) via `remote_theme` in `_config.yml`. Documentation pages live in the `_reference` collection (plus `_info` for credits and license); the sidebar is a nested, collapsible tree built from the folder structure by the local `_includes/toc-date.html` override (collapse behavior in `assets/gitbook/custom-local.css`). See the [jekyll-gitbook documentation](https://sighingnow.github.io/jekyll-gitbook/) for general theme usage.
 
 ## Credits
 Robot Components is an open-source project that was initiated by the chair of [Experimental and Digital Design and Construction of the University of Kassel](https://www.uni-kassel.de/fb06/institute/architektur/fachgebiete/experimentelles-und-digitales-entwerfen-und-konstruieren/home). The plugin is currently further developed and maintained by [Arjen Deetman](http://www.arjendeetman.nl). All developers and contributors are listed [here](https://github.com/RobotComponents/RobotComponents/blob/master/AUTHORS.md).
 
 ## AI assistance
 
-Since the end of 2026, parts of this project are developed, tested, and/or reviewed with assitance of [Mistral AI](https://mistral.ai/).
+Since the end of 2026, parts of this project are developed, tested, and/or reviewed with assistance of [Mistral AI](https://mistral.ai/).
 
 ## License
 Copyright (c) 2018-2020 EDEK Uni Kassel\
