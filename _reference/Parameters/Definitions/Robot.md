@@ -7,16 +7,16 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Definition Parameter**]({% link _reference/Parameters/Definitions/index.md %})**:** 
+[**Definition Parameter**]({{ '/reference/Parameters/Definitions/index/' | relative_url }})**:** 
 Contains the data of a **Robot**.
 
 ## **Constructors**
 
-[**Robot**]({% link _reference/Components/Definitions/Robots/Robot.md %})
+[**Robot**]({{ '/reference/Components/Definitions/Robots/Robot/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct Robot**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct Robot.md %})
+[**Deconstruct Robot**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct Robot/' | relative_url }})
 
 ## **Casting methods**
 

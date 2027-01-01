@@ -9,7 +9,7 @@ grand_parent: Utility Components
 
 ## **Description**
 
-[**Utility**]({% link _reference/Components/Utility/index.md %})**:** 
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** 
 Converts quaternion values to a plane.
 
 ## **Input Parameters**

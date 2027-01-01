@@ -9,13 +9,13 @@ grand_parent: Utility Components
 
 ## **Description**
 
-[**Utility**]({% link _reference/Components/Utility/index.md %})**:** 
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** 
 Ungroup a set of Actions.
 
 ## **Input Parameters**
 
-[**Action Group**]({% link _reference/Parameters/Actions/Action Group.md %}) **(G):** Defines the Group with Actions to be ungrouped.
+[**Action Group**]({{ '/reference/Parameters/Actions/Action Group/' | relative_url }}) **(G):** Defines the Group with Actions to be ungrouped.
 
 ## **Output Parameters**
 
-[**Actions**]({% link _reference/Parameters/Actions/Action.md %}) **(A):** Contains the list with all the Actions inside the group.
+[**Actions**]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) **(A):** Contains the list with all the Actions inside the group.

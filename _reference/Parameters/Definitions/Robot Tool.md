@@ -7,16 +7,16 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Definition Parameter**]({% link _reference/Parameters/Definitions/index.md %})**:** 
+[**Definition Parameter**]({{ '/reference/Parameters/Definitions/index/' | relative_url }})**:** 
 Contains the data of a **Robot Tool**.
 
 ## **Constructors**
 
-[**Robot Tool**]({% link _reference/Components/Definitions/Tool and Work Object/Robot Tool.md %})
+[**Robot Tool**]({{ '/reference/Components/Definitions/Tool and Work Object/Robot Tool/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct Robot Tool**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct Robot Tool.md %})
+[**Deconstruct Robot Tool**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct Robot Tool/' | relative_url }})
 
 ## **Casting methods**
 
@@ -24,11 +24,11 @@ Contains the data of a **Robot Tool**.
 
 **Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
 
-**Cast <u>from</u>** a **[Move]({% link _reference/Parameters/Actions/Instructions/Move.md %}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
+**Cast <u>from</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
 
-**Cast <u>from</u>** a **[Override Robot Tool]({% link _reference/Parameters/Actions/Instructions/Override Robot Tool.md %}) parameter:** Constructs a {{page.title}} parameter from a Override Robot Tool parameter.
+**Cast <u>from</u>** a **[Override Robot Tool]({{ '/reference/Parameters/Actions/Instructions/Override Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Override Robot Tool parameter.
 
-**Cast <u>from</u>** a **[Robot]({% link _reference/Parameters/Definitions/Robot.md %}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter.
+**Cast <u>from</u>** a **[Robot]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter.
 
 ### **Cast to**
 
@@ -42,7 +42,7 @@ Contains the data of a **Robot Tool**.
 
 **Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter.
 
-**Cast <u>to</u>** a **[Override Robot Tool]({% link _reference/Parameters/Actions/Instructions/Override Robot Tool.md %}) parameter:** Cast to the Override Robot Tool parameter.
+**Cast <u>to</u>** a **[Override Robot Tool]({{ '/reference/Parameters/Actions/Instructions/Override Robot Tool/' | relative_url }}) parameter:** Cast to the Override Robot Tool parameter.
 
 ## **Transformation methods**
 

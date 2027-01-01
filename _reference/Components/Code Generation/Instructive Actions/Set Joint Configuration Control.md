@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Instructive Action**]({% link _reference/Components/Code Generation/Instructive Actions/index.md %})**:** Defines an instruction to activate or deactivate joint configuration control for all following `MoveJ` move instructions.
+[**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** Defines an instruction to activate or deactivate joint configuration control for all following `MoveJ` move instructions.
 
 ## **Input Parameters**
 
@@ -18,8 +18,8 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Joint Configuration Control**]({% link _reference/Parameters/Actions/Instructions/Set Joint Configuration Control.md %}) **(JCC):** Contains an instruction to activate or deactivate joint configuration control for all following `MoveJ` move instructions.
+[**Joint Configuration Control**]({{ '/reference/Parameters/Actions/Instructions/Set Joint Configuration Control/' | relative_url }}) **(JCC):** Contains an instruction to activate or deactivate joint configuration control for all following `MoveJ` move instructions.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Plug the output parameter of this component into the Actions input parameter of the [RAPID Generator]({% link _reference/Components/Code Generation/RAPID Generator.md %}) component to add an instruction to the RAPID program module that activates or deactivates joint configuration control.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the output parameter of this component into the Actions input parameter of the [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to add an instruction to the RAPID program module that activates or deactivates joint configuration control.

@@ -9,7 +9,7 @@ grand_parent: Controller Utility Components
 
 ## **Description**
 
-[**Controller**]({% link _reference/Components/Controller Utility/Controller/index.md %})**:** 
+[**Controller**]({{ '/reference/Components/Controller Utility/Controller/index/' | relative_url }})**:** 
 Connects to a real or virtual ABB robot controller and extracts data from it.
 
 ## **Input Parameters**
@@ -18,7 +18,7 @@ Connects to a real or virtual ABB robot controller and extracts data from it.
 
 ## **Output Parameters**
 
-[**Controller**]({% link _reference/Parameters/Controllers/Controller.md %}) **(C):** Contains information about the connected ABB Controller.
+[**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Contains information about the connected ABB Controller.
 
 ## **Menu Items**
 

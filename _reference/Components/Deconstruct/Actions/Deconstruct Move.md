@@ -9,29 +9,29 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs a [Move]({% link _reference/Parameters/Actions/Instructions/Move.md %}) into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs a [Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) into its parameters.
 
 ## **Input Parameters**
 
-[**Move**]({% link _reference/Parameters/Actions/Instructions/Move.md %}) **(M):** Defines the [Move]({% link _reference/Components/Code Generation/Instructive Actions/Move.md %}) to be deconstructed.
+[**Move**]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) **(M):** Defines the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) to be deconstructed.
 
 ## **Output Parameters**
 
 **Type (TY):** Contains the type of the deconstructed move component as an integer value. `0` for `MoveAbsJ`, `1` for `MoveL` and `2` for `MoveJ`.
 
-[**Circular Point**]({% link _reference/Parameters/Actions/Declarations/Robot Target.md %}) **(CP):** Contains the circular point of the deconstructed move component for `MoveC` instructions as a Robot Target.
+[**Circular Point**]({{ '/reference/Parameters/Actions/Declarations/Robot Target/' | relative_url }}) **(CP):** Contains the circular point of the deconstructed move component for `MoveC` instructions as a Robot Target.
 
-[**Target**]({% link _reference/Parameters/Actions/Declarations/Target.md %}) **(TA):** Contains the target of the deconstructed move component.
+[**Target**]({{ '/reference/Parameters/Actions/Declarations/Target/' | relative_url }}) **(TA):** Contains the target of the deconstructed move component.
 
-[**Speed Data**]({% link _reference/Parameters/Actions/Declarations/Speed Data.md %}) **(SD):** Contains the [Speed Data]({% link _reference/Parameters/Actions/Declarations/Speed Data.md %}) of the deconstructed move component.
+[**Speed Data**]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) **(SD):** Contains the [Speed Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) of the deconstructed move component.
 
 **Time (TI):** Contains information on the movement time of the deconstructed move component in seconds. If the value is positive, this overwrites the defined speeddata value to obtain the desired movement time.
 
-[**Zone Data**]({% link _reference/Parameters/Actions/Declarations/Zone Data.md %}) **(ZD):** Contains the [Zone Data]({% link _reference/Parameters/Actions/Declarations/Zone Data.md %}) of the deconstructed move component.
+[**Zone Data**]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) **(ZD):** Contains the [Zone Data]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) of the deconstructed move component.
 
-[**Robot Tool**]({% link _reference/Parameters/Definitions/Robot Tool.md %}) **(RT):** Contains the [Robot Tool]({% link _reference/Parameters/Definitions/Robot Tool.md %}) of the deconstructed move component.
+[**Robot Tool**]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) **(RT):** Contains the [Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) of the deconstructed move component.
 
-[**Work Object**]({% link _reference/Parameters/Definitions/Work Object.md %}) **(WO):** Contains the [Work Object]({% link _reference/Parameters/Definitions/Work Object.md %}) of the deconstructed move component.
+[**Work Object**]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) **(WO):** Contains the [Work Object]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) of the deconstructed move component.
  
-[**Set Digital Output**]({% link _reference/Parameters/Actions/Instructions/Set Digital Output.md %}) **(DO):** Contains the [Digital Output]({% link _reference/Parameters/Actions/Instructions/Set Digital Output.md %}) of the deconstructed move component.
+[**Set Digital Output**]({{ '/reference/Parameters/Actions/Instructions/Set Digital Output/' | relative_url }}) **(DO):** Contains the [Digital Output]({{ '/reference/Parameters/Actions/Instructions/Set Digital Output/' | relative_url }}) of the deconstructed move component.

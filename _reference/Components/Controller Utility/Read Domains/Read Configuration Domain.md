@@ -10,13 +10,13 @@ has_toc: false
 
 ## **Description**
 
-[**Read Domains**]({% link _reference/Components/Controller Utility/Read Domains/index.md %})**:** Connects to a real or virtual ABB controller and extracts data from the configuration domain.
+[**Read Domains**]({{ '/reference/Components/Controller Utility/Read Domains/index/' | relative_url }})**:** Connects to a real or virtual ABB controller and extracts data from the configuration domain.
 
 **Note:** This component uses the ABB PC SDK.
 
 ## **Input Parameters**
 
-[**Controller**]({% link _reference/Parameters/Controllers/Controller.md %}) **(C):** Controller as Controller
+[**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Controller as Controller
 
 **Domain (D):** The domain as Text
 

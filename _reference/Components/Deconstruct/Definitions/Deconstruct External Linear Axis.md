@@ -9,12 +9,12 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs a [External Linear Axis]({% link _reference/Parameters/Definitions/External Linear Axis.md %}) parameter into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs a [External Linear Axis]({{ '/reference/Parameters/Definitions/External Linear Axis/' | relative_url }}) parameter into its parameters.
 
 ## **Input Parameters**
 
-[**External Linear Axis**]({% link _reference/Parameters/Definitions/External Linear Axis.md %}) **(ELA):**  Defines the [External Linear Axis]({% link _reference/Parameters/Definitions/External Linear Axis.md %}) to be deconstructed.
+[**External Linear Axis**]({{ '/reference/Parameters/Definitions/External Linear Axis/' | relative_url }}) **(ELA):**  Defines the [External Linear Axis]({{ '/reference/Parameters/Definitions/External Linear Axis/' | relative_url }}) to be deconstructed.
 
 ## **Output Parameters**
 

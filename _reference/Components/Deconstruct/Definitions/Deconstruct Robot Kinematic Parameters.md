@@ -10,11 +10,11 @@ has_toc: false
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** Deconstructs a Robot Kinematic Parameters component into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** Deconstructs a Robot Kinematic Parameters component into its parameters.
 
 ## **Input Parameters**
 
-[**Kinematic Parameters**]({% link _reference/Parameters/Definitions/Robot Kinematic Parameters.md %}) **(KP):** Robot Kinematic Parameters
+[**Kinematic Parameters**]({{ '/reference/Parameters/Definitions/Robot Kinematic Parameters/' | relative_url }}) **(KP):** Robot Kinematic Parameters
 
 ## **Output Parameters**
 

@@ -7,12 +7,12 @@ grand_parent: Action Parameters
 ---
 ## **Description**
 
-[**Action Parameter**]({% link _reference/Parameters/Actions/index.md %})**:** 
+[**Action Parameter**]({{ '/reference/Parameters/Actions/index/' | relative_url }})**:** 
 Contains the data of a **Wait for Digital Input** instruction.
 
 ## **Constructors**
 
-[**Wait for Digital Input**]({% link _reference/Components/Code Generation/Instructive Actions/Wait for Digital Input.md %})
+[**Wait for Digital Input**]({{ '/reference/Components/Code Generation/Instructive Actions/Wait for Digital Input/' | relative_url }})
 
 ## **Deconstructors**
 
@@ -22,11 +22,11 @@ This parameter has no deconstructors.
 
 ### **Cast from**
 
-**Cast <u>from</u>** an **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
+**Cast <u>from</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
 ### **Cast to**
 
-**Cast <u>to</u>** an **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({% link _reference/Parameters/Actions/Action.md %}) parameter.
+**Cast <u>to</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
 **Cast <u>to</u>** a **Boolean parameter:** Cast to the primitive Boolean parameter. The boolean defines the state of the Wait for Digital Input parameter.
 

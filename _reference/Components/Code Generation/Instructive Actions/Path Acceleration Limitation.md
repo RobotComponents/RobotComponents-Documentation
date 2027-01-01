@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Instructive Action**]({% link _reference/Components/Code Generation/Instructive Actions/index.md %})**:** Defines an instruction used to set or reset limitations on TCP acceleration and/or TCP deceleration along the movement path.
+[**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** Defines an instruction used to set or reset limitations on TCP acceleration and/or TCP deceleration along the movement path.
 
 ## **Input Parameters**
 
@@ -24,4 +24,4 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Path Acceleration Limitation**]({% link _reference/Parameters/Actions/Instructions/Path Acceleration Limitation.md %}) **(PAL):** Resulting Path Acceleration Limitation instruction
+[**Path Acceleration Limitation**]({{ '/reference/Parameters/Actions/Instructions/Path Acceleration Limitation/' | relative_url }}) **(PAL):** Resulting Path Acceleration Limitation instruction

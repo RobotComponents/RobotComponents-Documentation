@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Instructive Action**]({% link _reference/Components/Code Generation/Instructive Actions/index.md %})**:** Defines an instruction to override the acceleration and decceleration values.
+[**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** Defines an instruction to override the acceleration and decceleration values.
 
 ## **Input Parameters**
 
@@ -20,4 +20,4 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Acceleration Set**]({% link _reference/Parameters/Actions/Instructions/Acceleration Set.md %}) **(AS):** Resulting Acceleration Set instruction
+[**Acceleration Set**]({{ '/reference/Parameters/Actions/Instructions/Acceleration Set/' | relative_url }}) **(AS):** Resulting Acceleration Set instruction

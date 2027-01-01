@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Instructive Action**]({% link _reference/Components/Code Generation/Instructive Actions/index.md %})**:** Defines the Circle Path Mode for all following MoveC instructions.
+[**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** Defines the Circle Path Mode for all following MoveC instructions.
 
 ## **Input Parameters**
 
@@ -18,4 +18,4 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Circle Path Mode**]({% link _reference/Parameters/Actions/Instructions/Circle Path Mode.md %}) **(CPM):** Resulting Circle Path Mode
+[**Circle Path Mode**]({{ '/reference/Parameters/Actions/Instructions/Circle Path Mode/' | relative_url }}) **(CPM):** Resulting Circle Path Mode

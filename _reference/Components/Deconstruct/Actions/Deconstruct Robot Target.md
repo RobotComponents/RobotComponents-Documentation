@@ -9,12 +9,12 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs a [Robot Target]({% link _reference/Parameters/Actions/Declarations/Robot Target.md %}) into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs a [Robot Target]({{ '/reference/Parameters/Actions/Declarations/Robot Target/' | relative_url }}) into its parameters.
 
 ## **Input Parameters**
 
-[**Robot Target**]({% link _reference/Parameters/Actions/Declarations/Robot Target.md %}) **(RT):** Defines the [Robot Target]({% link _reference/Components/Code Generation/Declarative Actions/Robot Target.md %}) to be deconstructed.
+[**Robot Target**]({{ '/reference/Parameters/Actions/Declarations/Robot Target/' | relative_url }}) **(RT):** Defines the [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) to be deconstructed.
 
 ## **Output Parameters**
 
@@ -22,6 +22,6 @@ Deconstructs a [Robot Target]({% link _reference/Parameters/Actions/Declarations
 
 **Plane (P):** Contains the target plane of the deconstructed Robot Target.
 
-[**Configuration Data**]({% link _reference/Parameters/Actions/Declarations/Configuration Data.md %}) **(CD):** Contains the robot configuration of the deconstructed Robot Target as a Configuration Data.
+[**Configuration Data**]({{ '/reference/Parameters/Actions/Declarations/Configuration Data/' | relative_url }}) **(CD):** Contains the robot configuration of the deconstructed Robot Target as a Configuration Data.
 
-**[External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) (EJ):** Contains the [External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) of the deconstructed Robot Target.
+**[External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) (EJ):** Contains the [External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) of the deconstructed Robot Target.

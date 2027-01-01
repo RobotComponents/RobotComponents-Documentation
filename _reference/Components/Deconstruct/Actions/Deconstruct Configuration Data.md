@@ -10,11 +10,11 @@ has_toc: false
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** Deconstructs a Configuration Data component into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** Deconstructs a Configuration Data component into its parameters.
 
 ## **Input Parameters**
 
-[**Configuration Data**]({% link _reference/Parameters/Actions/Declarations/Configuration Data.md %}) **(CD):** Configuration Data as Configuration Data or as a Number
+[**Configuration Data**]({{ '/reference/Parameters/Actions/Declarations/Configuration Data/' | relative_url }}) **(CD):** Configuration Data as Configuration Data or as a Number
 
 ## **Output Parameters**
 

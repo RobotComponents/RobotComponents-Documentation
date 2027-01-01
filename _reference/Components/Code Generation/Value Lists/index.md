@@ -10,18 +10,18 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Used to insert value lists with predefined values for the RAPID program module.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Used to insert value lists with predefined values for the RAPID program module.
 
 ## **Overview**
 
-[**Predefined Speed Data**]({% link _reference/Components/Code Generation/Value Lists/Predefined Speed Data.md %})**:** Defines a value list with predefined speed data.
+[**Predefined Speed Data**]({{ '/reference/Components/Code Generation/Value Lists/Predefined Speed Data/' | relative_url }})**:** Defines a value list with predefined speed data.
 
-[**Predefined Zone Data**]({% link _reference/Components/Code Generation/Value Lists/Predefined Zone Data.md %})**:** Defines a value list with predefined zone data.
+[**Predefined Zone Data**]({{ '/reference/Components/Code Generation/Value Lists/Predefined Zone Data/' | relative_url }})**:** Defines a value list with predefined zone data.
 
-[**Movement Types**]({% link _reference/Components/Code Generation/Value Lists/Movement Types.md %})**:** Defines a value list with movement types.
+[**Movement Types**]({{ '/reference/Components/Code Generation/Value Lists/Movement Types/' | relative_url }})**:** Defines a value list with movement types.
 
-[**Circle Path Modes**]({% link _reference/Components/Code Generation/Value Lists/Circle Path Modes.md %})**:** Defines a value list with circle path modes.
+[**Circle Path Modes**]({{ '/reference/Components/Code Generation/Value Lists/Circle Path Modes/' | relative_url }})**:** Defines a value list with circle path modes.
 
-[**Code Types**]({% link _reference/Components/Code Generation/Value Lists/Code Types.md %})**:** Defines a value list with code types.
+[**Code Types**]({{ '/reference/Components/Code Generation/Value Lists/Code Types/' | relative_url }})**:** Defines a value list with code types.
 
-[**Inequality Symbols**]({% link _reference/Components/Code Generation/Value Lists/Inequality Symbols.md %})**:** Defines a value list with inequality symbols.
+[**Inequality Symbols**]({{ '/reference/Components/Code Generation/Value Lists/Inequality Symbols/' | relative_url }})**:** Defines a value list with inequality symbols.

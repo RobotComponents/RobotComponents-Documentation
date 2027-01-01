@@ -10,13 +10,13 @@ has_toc: false
 
 ## **Description**
 
-[**Controller**]({% link _reference/Components/Controller Utility/Controller/index.md %})**:** Connects to a real or virtual ABB controller and extracts the log messages from it.
+[**Controller**]({{ '/reference/Components/Controller Utility/Controller/index/' | relative_url }})**:** Connects to a real or virtual ABB controller and extracts the log messages from it.
 
 **Note:** This component uses the ABB PC SDK.
 
 ## **Input Parameters**
 
-[**Controller**]({% link _reference/Parameters/Controllers/Controller.md %}) **(C):** Controller as Controller
+[**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Controller as Controller
 
 ## **Output Parameters**
 

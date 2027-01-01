@@ -12,6 +12,6 @@ Deconstruct components are used to deconstruct components into their parameters.
 
 ## **Overview**
 
-[**Action Deconstructors**]({% link _reference/Components/Deconstruct/Actions/index.md %})**:** Used to deconstruct Action components from the [Code Generation]({% link _reference/Components/Code Generation/index.md %}) category.
+[**Action Deconstructors**]({{ '/reference/Components/Deconstruct/Actions/index/' | relative_url }})**:** Used to deconstruct Action components from the [Code Generation]({{ '/reference/Components/Code Generation/index/' | relative_url }}) category.
 
-[**Definiton Deconstructors**]({% link _reference/Components/Deconstruct/Definitions/index.md %})**:** Used to deconstruct Definition components from the [Definitions]({% link _reference/Components/Definitions/index.md %}) category.
+[**Definiton Deconstructors**]({{ '/reference/Components/Deconstruct/Definitions/index/' | relative_url }})**:** Used to deconstruct Definition components from the [Definitions]({{ '/reference/Components/Definitions/index/' | relative_url }}) category.

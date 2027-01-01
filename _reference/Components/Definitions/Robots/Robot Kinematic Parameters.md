@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Definition**]({% link _reference/Components/Definitions/index.md %})**:** Defines the robot kinematic parameters.
+[**Definition**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** Defines the robot kinematic parameters.
 
 ## **Input Parameters**
 
@@ -32,4 +32,4 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Kinematic Parameters**]({% link _reference/Parameters/Definitions/Robot Kinematic Parameters.md %}) **(KP):** Robot Kinematic Parameter
+[**Kinematic Parameters**]({{ '/reference/Parameters/Definitions/Robot Kinematic Parameters/' | relative_url }}) **(KP):** Robot Kinematic Parameter

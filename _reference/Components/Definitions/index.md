@@ -8,14 +8,14 @@ has_toc: false
 
 ## **Description**
 
-Definition components are used for [Code Generation]({% link _reference/Components/Code Generation/index.md %}) and [Simulation]({% link _reference/Components/Simulation/index.md %}).
+Definition components are used for [Code Generation]({{ '/reference/Components/Code Generation/index/' | relative_url }}) and [Simulation]({{ '/reference/Components/Simulation/index/' | relative_url }}).
 
 ## **Overview**
 
-[**Robots**]({% link _reference/Components/Definitions/Robots/index.md %})**:** Used to define robots, robot presets and the robot kinematic parameters.
+[**Robots**]({{ '/reference/Components/Definitions/Robots/index/' | relative_url }})**:** Used to define robots, robot presets and the robot kinematic parameters.
 
-[**External Axes**]({% link _reference/Components/Definitions/External Axes/index.md %})**:** Used to define custom external axes.
+[**External Axes**]({{ '/reference/Components/Definitions/External Axes/index/' | relative_url }})**:** Used to define custom external axes.
 
-[**Tool and Work Object**]({% link _reference/Components/Definitions/Tool and Work Object/index.md %})**:** Used to define the robot tool, work object and load data.
+[**Tool and Work Object**]({{ '/reference/Components/Definitions/Tool and Work Object/index/' | relative_url }})**:** Used to define the robot tool, work object and load data.
 
-[**Helpers**]({% link _reference/Components/Definitions/Helpers/index.md %})**:** Helper components for the definitions.
+[**Helpers**]({{ '/reference/Components/Definitions/Helpers/index/' | relative_url }})**:** Helper components for the definitions.

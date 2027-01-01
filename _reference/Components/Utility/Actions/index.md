@@ -10,10 +10,10 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Utility**]({% link _reference/Components/Utility/index.md %})**:** Used to group and ungroup a set of Actions.
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** Used to group and ungroup a set of Actions.
 
 ## **Overview**
 
-[**Group Actions**]({% link _reference/Components/Utility/Actions/Group Actions.md %})**:** Group a set of Actions.
+[**Group Actions**]({{ '/reference/Components/Utility/Actions/Group Actions/' | relative_url }})**:** Group a set of Actions.
 
-[**Ungroup Actions**]({% link _reference/Components/Utility/Actions/Ungroup Actions.md %})**:** Ungroup a set of Actions.
+[**Ungroup Actions**]({{ '/reference/Components/Utility/Actions/Ungroup Actions/' | relative_url }})**:** Ungroup a set of Actions.

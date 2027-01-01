@@ -10,8 +10,8 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Utility**]({% link _reference/Components/Utility/index.md %})**:** Used to get info about the plugin.
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** Used to get info about the plugin.
 
 ## **Overview**
 
-[**Info**]({% link _reference/Components/Utility/Info/Info.md %})**:** Gives info about the plugin.
+[**Info**]({{ '/reference/Components/Utility/Info/Info/' | relative_url }})**:** Gives info about the plugin.

@@ -10,12 +10,12 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Utility**]({% link _reference/Components/Utility/index.md %})**:** Used to flip and visualize planes.
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** Used to flip and visualize planes.
 
 ## **Overview**
 
-[**Flip Plane X**]({% link _reference/Components/Utility/Planes/Flip Plane X.md %})**:** Flips a plane by setting its x-Axis negativ. Useful for Action: Target creation.
+[**Flip Plane X**]({{ '/reference/Components/Utility/Planes/Flip Plane X/' | relative_url }})**:** Flips a plane by setting its x-Axis negativ. Useful for Action: Target creation.
 
-[**Flip Plane Y**]({% link _reference/Components/Utility/Planes/Flip Plane Y.md %})**:** Flips a plane by setting its y-Axis negativ. Useful for Action: Target creation.
+[**Flip Plane Y**]({{ '/reference/Components/Utility/Planes/Flip Plane Y/' | relative_url }})**:** Flips a plane by setting its y-Axis negativ. Useful for Action: Target creation.
 
-[**Plane Visualizer**]({% link _reference/Components/Utility/Planes/Plane Visualizer.md %})**:** Visualizes the orientation vectors of a plane.
+[**Plane Visualizer**]({{ '/reference/Components/Utility/Planes/Plane Visualizer/' | relative_url }})**:** Visualizes the orientation vectors of a plane.

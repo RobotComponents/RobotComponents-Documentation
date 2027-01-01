@@ -9,12 +9,12 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs a [External Rotational Axis]({% link _reference/Parameters/Definitions/External Rotational Axis.md %}) into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs a [External Rotational Axis]({{ '/reference/Parameters/Definitions/External Rotational Axis/' | relative_url }}) into its parameters.
 
 ## **Input Parameters**
 
-[**External Rotational Axis**]({% link _reference/Parameters/Definitions/External Rotational Axis.md %}) **(ERA):** Defines the [External Rotational Axis]({% link _reference/Parameters/Definitions/External Rotational Axis.md %}) to deconstruct.
+[**External Rotational Axis**]({{ '/reference/Parameters/Definitions/External Rotational Axis/' | relative_url }}) **(ERA):** Defines the [External Rotational Axis]({{ '/reference/Parameters/Definitions/External Rotational Axis/' | relative_url }}) to deconstruct.
 
 ## **Output Parameters**
 

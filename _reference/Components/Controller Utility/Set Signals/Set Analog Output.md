@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Set Signals**]({% link _reference/Components/Controller Utility/Set Signals/index.md %})**:** Changes the state of a defined analog output from an ABB controller in realtime.
+[**Set Signals**]({{ '/reference/Components/Controller Utility/Set Signals/index/' | relative_url }})**:** Changes the state of a defined analog output from an ABB controller in realtime.
 
 **Note:** This component uses the ABB PC SDK.
 
@@ -26,4 +26,4 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Signal**]({% link _reference/Parameters/Controllers/Signal.md %}) **(S):** Analog Output Signal
+[**Signal**]({{ '/reference/Parameters/Controllers/Signal/' | relative_url }}) **(S):** Analog Output Signal

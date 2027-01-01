@@ -7,20 +7,20 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Definition Parameter**]({% link _reference/Parameters/Definitions/index.md %})**:** 
+[**Definition Parameter**]({{ '/reference/Parameters/Definitions/index/' | relative_url }})**:** 
 Contains the data of an **External Axis**.
 
 ## **Constructors**
 
-[**External Linear Axis**]({% link _reference/Components/Definitions/External Axes/External Linear Axis.md %})
+[**External Linear Axis**]({{ '/reference/Components/Definitions/External Axes/External Linear Axis/' | relative_url }})
 
-[**External Rotational Axis**]({% link _reference/Components/Definitions/External Axes/External Rotational Axis.md %})
+[**External Rotational Axis**]({{ '/reference/Components/Definitions/External Axes/External Rotational Axis/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct External Linear Axis**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct External Linear Axis.md %})
+[**Deconstruct External Linear Axis**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct External Linear Axis/' | relative_url }})
 
-[**Deconstruct External Rotational Axis**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct External Rotational Axis.md %})
+[**Deconstruct External Rotational Axis**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct External Rotational Axis/' | relative_url }})
 
 ## **Casting methods**
 
@@ -32,7 +32,7 @@ Contains the data of an **External Axis**.
 
 **Cast <u>from</u>** a **Mechanical Unit parameter:** Constructs an {{page.title}} parameter from a Mechanical Unit parameter. This is only possible if the {{page.title}} parameter was constructed from a External Axis parameter.
 
-**Cast <u>from</u>** a **[Work Object]({% link _reference/Parameters/Definitions/Work Object.md %}) parameter:** Constructs a {{page.title}} parameter from a Work Object parameter.
+**Cast <u>from</u>** a **[Work Object]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Work Object parameter.
 
 ### **Cast to**
 

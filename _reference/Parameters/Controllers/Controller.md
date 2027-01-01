@@ -7,12 +7,12 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Controller Parameter**]({% link _reference/Parameters/Controllers/index.md %})**:** 
+[**Controller Parameter**]({{ '/reference/Parameters/Controllers/index/' | relative_url }})**:** 
 Contains the data of a **Controller**.
 
 ## **Constructors**
 
-[**Get Controller**]({% link _reference/Components/Controller Utility/Controller/Get Controller.md %})
+[**Get Controller**]({{ '/reference/Components/Controller Utility/Controller/Get Controller/' | relative_url }})
 
 ## **Deconstructors**
 

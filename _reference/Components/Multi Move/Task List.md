@@ -9,7 +9,7 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Multi Move Action**]({% link _reference/Components/Multi Move/index.md %})**:** 
+[**Multi Move Action**]({{ '/reference/Components/Multi Move/index/' | relative_url }})**:** 
 Defines a collection that specifies several RAPID program tasks.
 
 ## **Input Parameters**
@@ -20,9 +20,9 @@ Defines a collection that specifies several RAPID program tasks.
 
 ## **Output Parameters**
 
-[**Task List**]({% link _reference/Parameters/Actions/Declarations/Task List.md %}) **(TL):** Contains the data of a Task List declaration. 
+[**Task List**]({{ '/reference/Parameters/Actions/Declarations/Task List/' | relative_url }}) **(TL):** Contains the data of a Task List declaration. 
 
 ## **Usage**
 
-[**Multi Move**]({% link _reference/Components/Multi Move/index.md %})**:** Plug the [Task List]({% link _reference/Parameters/Actions/Declarations/Task List.md %}) output parameter of this component into the Task List input parameter of the [Wait Sync Task]({% link _reference/Components/Multi Move/Wait Sync Task.md %}) and/or [Sync Move On]({% link _reference/Components/Multi Move/Sync Move On.md %}) component to set the RAPID program tasks for these Multi Move synchronization points. This will also add the Task List declaration to the RAPID Program module.
+[**Multi Move**]({{ '/reference/Components/Multi Move/index/' | relative_url }})**:** Plug the [Task List]({{ '/reference/Parameters/Actions/Declarations/Task List/' | relative_url }}) output parameter of this component into the Task List input parameter of the [Wait Sync Task]({{ '/reference/Components/Multi Move/Wait Sync Task/' | relative_url }}) and/or [Sync Move On]({{ '/reference/Components/Multi Move/Sync Move On/' | relative_url }}) component to set the RAPID program tasks for these Multi Move synchronization points. This will also add the Task List declaration to the RAPID Program module.
 

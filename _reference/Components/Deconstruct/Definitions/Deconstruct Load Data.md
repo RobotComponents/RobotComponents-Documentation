@@ -10,11 +10,11 @@ has_toc: false
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** Deconstructs a Load Data component into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** Deconstructs a Load Data component into its parameters.
 
 ## **Input Parameters**
 
-[**Load Data**]({% link _reference/Parameters/Definitions/Load Data.md %}) **(LD):** Load Data as Load Data
+[**Load Data**]({{ '/reference/Parameters/Definitions/Load Data/' | relative_url }}) **(LD):** Load Data as Load Data
 
 ## **Output Parameters**
 

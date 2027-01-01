@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Get Signals**]({% link _reference/Components/Controller Utility/Get Signals/index.md %})**:** Gets the signal of a defined analog input from an ABB controller.
+[**Get Signals**]({{ '/reference/Components/Controller Utility/Get Signals/index/' | relative_url }})**:** Gets the signal of a defined analog input from an ABB controller.
 
 **Note:** This component uses the ABB PC SDK.
 
@@ -22,4 +22,4 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Signal**]({% link _reference/Parameters/Controllers/Signal.md %}) **(S):** Analog Input Signal
+[**Signal**]({{ '/reference/Parameters/Controllers/Signal/' | relative_url }}) **(S):** Analog Input Signal

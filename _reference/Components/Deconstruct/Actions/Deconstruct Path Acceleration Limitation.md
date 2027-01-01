@@ -10,11 +10,11 @@ has_toc: false
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** Deconstructs a Path Acceleration Limitation into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** Deconstructs a Path Acceleration Limitation into its parameters.
 
 ## **Input Parameters**
 
-[**Path Acceleration Limitation**]({% link _reference/Parameters/Actions/Instructions/Path Acceleration Limitation.md %}) **(PAL):** Path Acceleration Limitation as Path Acceleration Limitation
+[**Path Acceleration Limitation**]({{ '/reference/Parameters/Actions/Instructions/Path Acceleration Limitation/' | relative_url }}) **(PAL):** Path Acceleration Limitation as Path Acceleration Limitation
 
 ## **Output Parameters**
 

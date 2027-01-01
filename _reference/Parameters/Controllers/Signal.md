@@ -7,12 +7,12 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Controller Parameter**]({% link _reference/Parameters/Controllers/index.md %})**:** 
+[**Controller Parameter**]({{ '/reference/Parameters/Controllers/index/' | relative_url }})**:** 
 Contains the data of a **Signal**.
 
 ## **Constructors**
 
-[**Get Digital Input**]({% link _reference/Components/Controller Utility/Get Signals/Get Digital Input.md %})
+[**Get Digital Input**]({{ '/reference/Components/Controller Utility/Get Signals/Get Digital Input/' | relative_url }})
 
 ## **Deconstructors**
 

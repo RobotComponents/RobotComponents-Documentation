@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Dynamic Action**]({% link _reference/Components/Code Generation/Dynamic Actions/index.md %})**:** Defines a single comment line in the RAPID program module.
+[**Dynamic Action**]({{ '/reference/Components/Code Generation/Dynamic Actions/index/' | relative_url }})**:** Defines a single comment line in the RAPID program module.
 
 ## **Input Parameters**
 
@@ -20,8 +20,8 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Comment**]({% link _reference/Parameters/Actions/Dynamic/Comment.md %}) **(C):** Contains the defined comment for the RAPID program module based on the text input of this component.
+[**Comment**]({{ '/reference/Parameters/Actions/Dynamic/Comment/' | relative_url }}) **(C):** Contains the defined comment for the RAPID program module based on the text input of this component.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Plug the [Comment]({% link _reference/Parameters/Actions/Declarations/Speed Data.md %}) output parameter of this component into the [Actions]({% link _reference/Parameters/Actions/Action.md %}) input parameter of the [RAPID Generator]({% link _reference/Components/Code Generation/RAPID Generator.md %}) component to generate a single comment line in the RAPID program module.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Comment]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) output parameter of this component into the [Actions]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) input parameter of the [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to generate a single comment line in the RAPID program module.

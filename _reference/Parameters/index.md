@@ -12,8 +12,8 @@ Parameter components are used to maintain and store Data of components.
 
 ## **Overview**
 
-[**Action Parameters**]({% link _reference/Parameters/Actions/index.md %})**:** Used to maintain and store Data of [Code Generation]({% link _reference/Components/Code Generation/index.md %}) components.
+[**Action Parameters**]({{ '/reference/Parameters/Actions/index/' | relative_url }})**:** Used to maintain and store Data of [Code Generation]({{ '/reference/Components/Code Generation/index/' | relative_url }}) components.
 
-[**Definition Parameters**]({% link _reference/Parameters/Definitions/index.md %})**:** Used to maintain and store Data of [Definition]({% link _reference/Components/Definitions/index.md %}) components.
+[**Definition Parameters**]({{ '/reference/Parameters/Definitions/index/' | relative_url }})**:** Used to maintain and store Data of [Definition]({{ '/reference/Components/Definitions/index/' | relative_url }}) components.
 
-[**Controller Parameters**]({% link _reference/Parameters/Controllers/index.md %})**:** Used to maintain and store Data of [Controller Utility]({% link _reference/Components/Controller Utility/index.md %}) components.
+[**Controller Parameters**]({{ '/reference/Parameters/Controllers/index/' | relative_url }})**:** Used to maintain and store Data of [Controller Utility]({{ '/reference/Components/Controller Utility/index/' | relative_url }}) components.

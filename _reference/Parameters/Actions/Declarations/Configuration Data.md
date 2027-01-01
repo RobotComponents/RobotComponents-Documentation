@@ -7,22 +7,22 @@ grand_parent: Action Parameters
 ---
 ## **Description**
 
-[**Action Parameter**]({% link _reference/Parameters/Actions/index.md %})**:** 
+[**Action Parameter**]({{ '/reference/Parameters/Actions/index/' | relative_url }})**:** 
 Contains the data of a **Configuration Data** declaration.
 
 ## **Constructors**
 
-[**Configuration Data**]({% link _reference/Components/Code Generation/Declarative Actions/Configuration Data.md %})
+[**Configuration Data**]({{ '/reference/Components/Code Generation/Declarative Actions/Configuration Data/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct Configuration Data**]({% link _reference/Components/Deconstruct/Actions/Deconstruct Configuration Data.md %})
+[**Deconstruct Configuration Data**]({{ '/reference/Components/Deconstruct/Actions/Deconstruct Configuration Data/' | relative_url }})
 
 ## **Casting methods**
 
 ### **Cast from**
 
-**Cast <u>from</u>** a **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
+**Cast <u>from</u>** a **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
 **Cast <u>from</u>** a **Integer parameter:** Constructs a {{page.title}} parameter from a Integer parameter.
 
@@ -30,11 +30,11 @@ Contains the data of a **Configuration Data** declaration.
 
 **Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
 
-**Cast <u>from</u>** a **[Robot Target]({% link _reference/Parameters/Actions/Declarations/Robot Target.md %}) parameter:** Constructs a {{page.title}} parameter from a Robot Target parameter.
+**Cast <u>from</u>** a **[Robot Target]({{ '/reference/Parameters/Actions/Declarations/Robot Target/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot Target parameter.
 
 ### **Cast to**
 
-**Cast <u>to</u>** a **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({% link _reference/Parameters/Actions/Action.md %}) parameter.
+**Cast <u>to</u>** a **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
 **Cast <u>to</u>** a **Integer parameter:** Cast to the Integer parameter.
 

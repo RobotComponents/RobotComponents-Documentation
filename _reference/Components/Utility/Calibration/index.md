@@ -10,12 +10,12 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Utility**]({% link _reference/Components/Utility/index.md %})**:** Used to convert planes to quaternion values and vice versa, and to calculate the robot tool center point (TCP) from given joint positions.
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** Used to convert planes to quaternion values and vice versa, and to calculate the robot tool center point (TCP) from given joint positions.
 
 ## **Overview**
 
-[**Plane to Quaternion**]({% link _reference/Components/Utility/Calibration/Plane to Quaternion.md %})**:** Converts a plane to a quaternion.
+[**Plane to Quaternion**]({{ '/reference/Components/Utility/Calibration/Plane to Quaternion/' | relative_url }})**:** Converts a plane to a quaternion.
 
-[**Quaternion to Plane**]({% link _reference/Components/Utility/Calibration/Quaternion to Plane.md %})**:** Converts a quaternion to a plane.
+[**Quaternion to Plane**]({{ '/reference/Components/Utility/Calibration/Quaternion to Plane/' | relative_url }})**:** Converts a quaternion to a plane.
 
-[**Robot Tool Calibration**]({% link _reference/Components/Utility/Calibration/Robot Tool Calibration.md %})**:** Calculates the tool center point (TCP) based on given joint positions.
+[**Robot Tool Calibration**]({{ '/reference/Components/Utility/Calibration/Robot Tool Calibration/' | relative_url }})**:** Calculates the tool center point (TCP) based on given joint positions.

@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Declarative Action**]({% link _reference/Components/Code Generation/Declarative Actions/index.md %})**:** Defines a configuration data declaration for robot targets.
+[**Declarative Action**]({{ '/reference/Components/Code Generation/Declarative Actions/index/' | relative_url }})**:** Defines a configuration data declaration for robot targets.
 
 ## **Input Parameters**
 
@@ -26,4 +26,4 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Configuration Data**]({% link _reference/Parameters/Actions/Declarations/Configuration Data.md %}) **(CD):** Resulting Configuration Data declaration
+[**Configuration Data**]({{ '/reference/Parameters/Actions/Declarations/Configuration Data/' | relative_url }}) **(CD):** Resulting Configuration Data declaration

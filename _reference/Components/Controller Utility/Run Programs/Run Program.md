@@ -10,13 +10,13 @@ has_toc: false
 
 ## **Description**
 
-[**Run Programs**]({% link _reference/Components/Controller Utility/Run Programs/index.md %})**:** Starts and stops RAPID programs directly on a real or virtual ABB controller.
+[**Run Programs**]({{ '/reference/Components/Controller Utility/Run Programs/index/' | relative_url }})**:** Starts and stops RAPID programs directly on a real or virtual ABB controller.
 
 **Note:** This component uses the ABB PC SDK.
 
 ## **Input Parameters**
 
-[**Controller**]({% link _reference/Parameters/Controllers/Controller.md %}) **(C):** Controller as Controller
+[**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Controller as Controller
 
 **Run (R):** Run as bool
 

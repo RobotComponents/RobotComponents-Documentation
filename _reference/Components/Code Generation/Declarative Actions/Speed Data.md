@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Declarative Action**]({% link _reference/Components/Code Generation/Declarative Actions/index.md %})**:** Defines the speed data for a [Move]({% link _reference/Parameters/Actions/Instructions/Move.md %}) component. The speed data is used to specify the velocity at which both the robot and the external axes move. 
+[**Declarative Action**]({{ '/reference/Components/Code Generation/Declarative Actions/index/' | relative_url }})**:** Defines the speed data for a [Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) component. The speed data is used to specify the velocity at which both the robot and the external axes move. 
 
 ## **Input Parameters**
 
@@ -26,8 +26,8 @@ has_toc: false
 
 ## **Output Parameters**
 
-**[Speed Data]({% link _reference/Parameters/Actions/Declarations/Speed Data.md %}) (SD):** Contains the speed data as action for a robot movement instruction.
+**[Speed Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) (SD):** Contains the speed data as action for a robot movement instruction.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Plug the [Speed Data]({% link _reference/Parameters/Actions/Declarations/Speed Data.md %}) output parameter of this component into the Speed Data input parameter of the [Move]({% link _reference/Components/Code Generation/Instructive Actions/Move.md %}) component to set the speed behavior of the robot movement. This will also add a speeddata declaration to the RAPID program module.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Speed Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) output parameter of this component into the Speed Data input parameter of the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component to set the speed behavior of the robot movement. This will also add a speeddata declaration to the RAPID program module.

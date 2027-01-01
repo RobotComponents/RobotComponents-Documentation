@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Instructive Action**]({% link _reference/Components/Code Generation/Instructive Actions/index.md %})**:** Defines an instruction to override and limit the TCP speed.
+[**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** Defines an instruction to override and limit the TCP speed.
 
 ## **Input Parameters**
 
@@ -20,4 +20,4 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Velocity Set**]({% link _reference/Parameters/Actions/Instructions/Velocity Set.md %}) **(VS):** Resulting Velocity Set instruction
+[**Velocity Set**]({{ '/reference/Parameters/Actions/Instructions/Velocity Set/' | relative_url }}) **(VS):** Resulting Velocity Set instruction

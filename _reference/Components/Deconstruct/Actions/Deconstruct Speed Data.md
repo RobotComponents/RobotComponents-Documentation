@@ -9,12 +9,12 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs a [Speed Data]({% link _reference/Parameters/Actions/Declarations/Speed Data.md %}) into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs a [Speed Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) into its parameters.
 
 ## **Input Parameters**
 
-[**Speed Data**]({% link _reference/Parameters/Actions/Declarations/Speed Data.md %}) **(SD):** Defines the [Speed Data]({% link _reference/Parameters/Actions/Declarations/Speed Data.md %}) to be deconstructed.
+[**Speed Data**]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) **(SD):** Defines the [Speed Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) to be deconstructed.
 
 ## **Output Parameters**
 

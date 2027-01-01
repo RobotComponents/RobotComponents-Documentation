@@ -10,10 +10,10 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Controller Utility**]({% link _reference/Components/Controller Utility/index.md %})**:** Used to connect to a real or virtual ABB robot controller and to extract log messages from it.
+[**Controller Utility**]({{ '/reference/Components/Controller Utility/index/' | relative_url }})**:** Used to connect to a real or virtual ABB robot controller and to extract log messages from it.
 
 ## **Overview**
 
-[**Get Controller**]({% link _reference/Components/Controller Utility/Controller/Get Controller.md %})**:** Connects to a virtual or real ABB controller to extract data from it.
+[**Get Controller**]({{ '/reference/Components/Controller Utility/Controller/Get Controller/' | relative_url }})**:** Connects to a virtual or real ABB controller to extract data from it.
 
-[**Get Log**]({% link _reference/Components/Controller Utility/Controller/Get Log.md %})**:** Extracts the log messages from a real or virtual ABB robot controller.
+[**Get Log**]({{ '/reference/Components/Controller Utility/Controller/Get Log/' | relative_url }})**:** Extracts the log messages from a real or virtual ABB robot controller.

@@ -9,7 +9,7 @@ grand_parent: Utility Components
 
 ## **Description**
 
-[**Utility**]({% link _reference/Components/Utility/index.md %})**:** 
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** 
 Flips the plane to the opposite direction by setting its x-Axis negative.
 
 ## **Input Parameters**
@@ -22,6 +22,6 @@ Flips the plane to the opposite direction by setting its x-Axis negative.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** 
-Plug the Plane output of this component into the Plane input of the [Robot Target]({% link _reference/Components/Code Generation/Declarative Actions/Robot Target.md %}) component. 
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** 
+Plug the Plane output of this component into the Plane input of the [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) component. 
 Since be default grasshopper planes are facing the wrong direction when working with robot components, this component makes life easier.

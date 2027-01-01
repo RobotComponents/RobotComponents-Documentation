@@ -7,21 +7,21 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Definition Parameter**]({% link _reference/Parameters/Definitions/index.md %})**:** 
+[**Definition Parameter**]({{ '/reference/Parameters/Definitions/index/' | relative_url }})**:** 
 Contains the data of the **Robot Kinematic Parameters**.
 
 ## **Constructors**
 
-[**Robot Kinematic Parameters**]({% link _reference/Components/Definitions/Robots/Robot Kinematic Parameters.md %})
+[**Robot Kinematic Parameters**]({{ '/reference/Components/Definitions/Robots/Robot Kinematic Parameters/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct Robot Kinematic Parameters**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct Robot Kinematic Parameters.md %})
+[**Deconstruct Robot Kinematic Parameters**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct Robot Kinematic Parameters/' | relative_url }})
 
 ## **Casting methods**
 ### **Cast from**
 
-**Cast <u>from</u>** a **[Robot]({% link _reference/Parameters/Definitions/Robot.md %}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter.
+**Cast <u>from</u>** a **[Robot]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter.
 
 ### **Cast to**
 

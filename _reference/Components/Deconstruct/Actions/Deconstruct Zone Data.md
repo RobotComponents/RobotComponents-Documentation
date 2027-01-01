@@ -9,12 +9,12 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs a [Zone Data]({% link _reference/Parameters/Actions/Declarations/Zone Data.md %}) into its parameters. 
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs a [Zone Data]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) into its parameters. 
 
 ## **Input Parameters**
 
-[**Zone Data**]({% link _reference/Parameters/Actions/Declarations/Zone Data.md %}) **(ZD):** Defines [Zone Data]({% link _reference/Parameters/Actions/Declarations/Zone Data.md %}) to be deconstructed.
+[**Zone Data**]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) **(ZD):** Defines [Zone Data]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) to be deconstructed.
 
 ## **Output Parameters**
 

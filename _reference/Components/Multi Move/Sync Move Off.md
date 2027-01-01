@@ -10,7 +10,7 @@ grand_parent: Robot Components Categories
 ## **Description**
 
 
-[**Multi Move Action**]({% link _reference/Components/Multi Move/index.md %})**:** 
+[**Multi Move Action**]({{ '/reference/Components/Multi Move/index/' | relative_url }})**:** 
 Defines an instruction that ends a sequence of synchronized movements.
 
 ## **Input Parameters**
@@ -19,9 +19,9 @@ Defines an instruction that ends a sequence of synchronized movements.
 
 ## **Output Parameters**
 
-[**Sync Move Off**]({% link _reference/Parameters/Actions/Instructions/Sync Move Off.md %}) **(SMOFF):** Contains the data of a Sync Move Off instruction.
+[**Sync Move Off**]({{ '/reference/Parameters/Actions/Instructions/Sync Move Off/' | relative_url }}) **(SMOFF):** Contains the data of a Sync Move Off instruction.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Plug the [Sync Move Off]({% link _reference/Parameters/Actions/Instructions/Sync Move Off.md %}) output of this component into the Actions input of the [RAPID Generator]({% link _reference/Components/Code Generation/RAPID Generator.md %}) component to define a Sync Move Off instruction in the RAPID program module.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Sync Move Off]({{ '/reference/Parameters/Actions/Instructions/Sync Move Off/' | relative_url }}) output of this component into the Actions input of the [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to define a Sync Move Off instruction in the RAPID program module.
 

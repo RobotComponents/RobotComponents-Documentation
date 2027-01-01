@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Value List**]({% link _reference/Components/Code Generation/Value Lists/index.md %})**:** Defines a value list with movement types. The component inserts a value list with the predefined values on the Grasshopper canvas.
+[**Value List**]({{ '/reference/Components/Code Generation/Value Lists/index/' | relative_url }})**:** Defines a value list with movement types. The component inserts a value list with the predefined values on the Grasshopper canvas.
 
 ## **Input Parameters**
 

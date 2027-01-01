@@ -10,10 +10,10 @@ grand_parent: Parameter Components
 
 ## **Description**
 
-[**Action Parameters**]({% link _reference/Parameters/Actions/index.md %})**:** Used to store the data of dynamic Action components.
+[**Action Parameters**]({{ '/reference/Parameters/Actions/index/' | relative_url }})**:** Used to store the data of dynamic Action components.
 
 ## **Overview**
 
-[**Code Line**]({% link _reference/Parameters/Actions/Dynamic/Code Line.md %})**:** Used to store the data of a **Code Line**.
+[**Code Line**]({{ '/reference/Parameters/Actions/Dynamic/Code Line/' | relative_url }})**:** Used to store the data of a **Code Line**.
 
-[**Comment**]({% link _reference/Parameters/Actions/Dynamic/Comment.md %})**:** Used to store the data of a **Comment**.
+[**Comment**]({{ '/reference/Parameters/Actions/Dynamic/Comment/' | relative_url }})**:** Used to store the data of a **Comment**.

@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Declarative Action**]({% link _reference/Components/Code Generation/Declarative Actions/index.md %})**:** Defines a robot joint position for a [Joint Target]({% link _reference/Parameters/Actions/Declarations/Joint Target.md %}) component. 
+[**Declarative Action**]({{ '/reference/Components/Code Generation/Declarative Actions/index/' | relative_url }})**:** Defines a robot joint position for a [Joint Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) component. 
 
 ## **Input Parameters**
 
@@ -30,8 +30,8 @@ has_toc: false
 
 ## **Output Parameters**
 
-**[Robot Joint Position]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}) (RJ):** Contains the robot joint position as action for a joint target declaration.
+**[Robot Joint Position]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}) (RJ):** Contains the robot joint position as action for a joint target declaration.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Plug the [Robot Joint Position]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}) output parameter of this component into the Robot Joint Position input parameter of the [Joint Target]({% link _reference/Components/Code Generation/Declarative Actions/Joint Target.md %}) component.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Robot Joint Position]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}) output parameter of this component into the Robot Joint Position input parameter of the [Joint Target]({{ '/reference/Components/Code Generation/Declarative Actions/Joint Target/' | relative_url }}) component.

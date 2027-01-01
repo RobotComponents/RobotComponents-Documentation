@@ -9,12 +9,12 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs a [Robot Tool]({% link _reference/Parameters/Definitions/Robot Tool.md %}) into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs a [Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) into its parameters.
 
 ## **Input Parameters**
 
-[**Robot Tool**]({% link _reference/Parameters/Definitions/Robot Tool.md %}) **(RT):** Defines the [Robot Tool]({% link _reference/Parameters/Definitions/Robot Tool.md %}) to deconstruct.
+[**Robot Tool**]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) **(RT):** Defines the [Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) to deconstruct.
 
 ## **Output Parameters**
 
@@ -26,4 +26,4 @@ Deconstructs a [Robot Tool]({% link _reference/Parameters/Definitions/Robot Tool
 
 **Tool Plane (TP):** Contains the effector plane of the robot tool as a plane.
 
-[**Load Data**]({% link _reference/Parameters/Definitions/Load Data.md %}) **(LD):** Contains the load data of the deconstructed robot tool. The load data contains the mass, center of gravity and moment of inertia of the tool load.
+[**Load Data**]({{ '/reference/Parameters/Definitions/Load Data/' | relative_url }}) **(LD):** Contains the load data of the deconstructed robot tool. The load data contains the mass, center of gravity and moment of inertia of the tool load.

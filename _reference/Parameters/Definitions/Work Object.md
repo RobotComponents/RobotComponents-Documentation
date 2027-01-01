@@ -7,16 +7,16 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Definition Parameter**]({% link _reference/Parameters/Definitions/index.md %})**:** 
+[**Definition Parameter**]({{ '/reference/Parameters/Definitions/index/' | relative_url }})**:** 
 Contains the data of a **Work Object**.
 
 ## **Constructors**
 
-[**Work Object**]({% link _reference/Components/Definitions/Tool and Work Object/Work Object.md %})
+[**Work Object**]({{ '/reference/Components/Definitions/Tool and Work Object/Work Object/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct Work Object**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct Work Object.md %})
+[**Deconstruct Work Object**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct Work Object/' | relative_url }})
 
 ## **Casting methods**
 
@@ -24,7 +24,7 @@ Contains the data of a **Work Object**.
 
 **Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
 
-**Cast <u>from</u>** a **[Move]({% link _reference/Parameters/Actions/Instructions/Move.md %}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
+**Cast <u>from</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
 
 ### **Cast to**
 

@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Instructive Action**]({% link _reference/Components/Code Generation/Instructive Actions/index.md %})**:** Defines an instruction to pulse a digital ouput signal.
+[**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** Defines an instruction to pulse a digital ouput signal.
 
 ## **Input Parameters**
 
@@ -22,4 +22,4 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Pulse Digital Output**]({% link _reference/Parameters/Actions/Instructions/Pulse Digital Output.md %}) **(PDO):** Resulting Pulse Digital Output instruction
+[**Pulse Digital Output**]({{ '/reference/Parameters/Actions/Instructions/Pulse Digital Output/' | relative_url }}) **(PDO):** Resulting Pulse Digital Output instruction

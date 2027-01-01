@@ -10,10 +10,10 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Used to define either instructions or declarations for the RAPID program module. Read more [here]({% link _reference/Components/Code Generation/index.md %}).
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Used to define either instructions or declarations for the RAPID program module. Read more [here]({{ '/reference/Components/Code Generation/index/' | relative_url }}).
 
 ## **Overview**
 
-[**Code Line**]({% link _reference/Components/Code Generation/Dynamic Actions/Code.md %})**:** Defines manually an instruction for RAPID code generation.
+[**Code Line**]({{ '/reference/Components/Code Generation/Dynamic Actions/Code/' | relative_url }})**:** Defines manually an instruction for RAPID code generation.
 
-[**Comment**]({% link _reference/Components/Code Generation/Dynamic Actions/Comment.md %})**:** Defines a comment for RAPID code generation.
+[**Comment**]({{ '/reference/Components/Code Generation/Dynamic Actions/Comment/' | relative_url }})**:** Defines a comment for RAPID code generation.

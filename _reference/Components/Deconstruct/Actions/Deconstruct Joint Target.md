@@ -9,17 +9,17 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs a [Joint Target]({% link _reference/Parameters/Actions/Declarations/Joint Target.md %}) into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs a [Joint Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) into its parameters.
 
 ## **Input Parameters**
 
-[**Joint Target**]({% link _reference/Parameters/Actions/Declarations/Joint Target.md %}) **(JT):** Defines the [Joint Target]({% link _reference/Components/Code Generation/Declarative Actions/Joint Target.md %}) to be deconstructed.
+[**Joint Target**]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) **(JT):** Defines the [Joint Target]({{ '/reference/Components/Code Generation/Declarative Actions/Joint Target/' | relative_url }}) to be deconstructed.
 
 ## **Output Parameters**
 
 **Name (N):** Contains the variable name of the deconstructed Joint Target.
 
-**[Robot Joint Position]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}) (RJ):** Contains the [Robot Joint Position]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}) of the deconstructed Joint Target.
+**[Robot Joint Position]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}) (RJ):** Contains the [Robot Joint Position]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}) of the deconstructed Joint Target.
 
-**[External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) (EJ):** Contains the [External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) of the deconstructed Joint Target.
+**[External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) (EJ):** Contains the [External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) of the deconstructed Joint Target.

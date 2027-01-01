@@ -7,16 +7,16 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Definition Parameter**]({% link _reference/Parameters/Definitions/index.md %})**:** 
+[**Definition Parameter**]({{ '/reference/Parameters/Definitions/index/' | relative_url }})**:** 
 Contains the data of an **External Rotational Axis**.
 
 ## **Constructors**
 
-[**External Rotational Axis**]({% link _reference/Components/Definitions/External Axes/External Rotational Axis.md %})
+[**External Rotational Axis**]({{ '/reference/Components/Definitions/External Axes/External Rotational Axis/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct External Rotational Axis**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct External Rotational Axis.md %})
+[**Deconstruct External Rotational Axis**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct External Rotational Axis/' | relative_url }})
 
 ## **Casting methods**
 
@@ -30,7 +30,7 @@ Contains the data of an **External Rotational Axis**.
 
 **Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines if the {{page.title}} moves a robot.
 
-**Cast <u>to</u>** a **[External Axis]({% link _reference/Parameters/Definitions/External Axis.md %}) parameter:** Cast to the External Axis parameter.
+**Cast <u>to</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Cast to the External Axis parameter.
 
 **Cast <u>to</u>** a **Domain parameter:** Cast to the Domain parameter. Defines the axis limit of the {{page.title}}.
 

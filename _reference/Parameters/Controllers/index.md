@@ -10,10 +10,10 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-Controller Parameter components are used to maintain and store Data of [Controller Utility]({% link _reference/Components/Controller Utility/index.md %}) components.
+Controller Parameter components are used to maintain and store Data of [Controller Utility]({{ '/reference/Components/Controller Utility/index/' | relative_url }}) components.
 
 ## **Overview**
 
-[**Controller**]({% link _reference/Parameters/Controllers/Controller.md %})**:** Used to store the data of a **Controller**. 
+[**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }})**:** Used to store the data of a **Controller**. 
 
-[**Signal**]({% link _reference/Parameters/Controllers/Signal.md %})**:** Used to store the data of a **Signal**. 
+[**Signal**]({{ '/reference/Parameters/Controllers/Signal/' | relative_url }})**:** Used to store the data of a **Signal**. 

@@ -9,14 +9,14 @@ grand_parent: Controller Utility Components
 
 ## **Description**
 
-[**Set Signals**]({% link _reference/Components/Controller Utility/Set Signals/index.md %})**:** 
+[**Set Signals**]({{ '/reference/Components/Controller Utility/Set Signals/index/' | relative_url }})**:** 
 Changes the state of a defined digital output from an ABB robot controller in Realtime.
 
 **Note**: The Access Levels of the defined digital output needs to be set to “all” in the robot controller for this component to work.
 
 ## **Input Parameters**
 
-[**Controller**]({% link _reference/Parameters/Controllers/Controller.md %}) **(C):** Defines the ABB robot controller that is connected to. A virtual or real ABB robot controller can be defined by using the [Get Controller]({% link _reference/Components/Controller Utility/Controller/Get Controller.md %}) component.
+[**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Defines the ABB robot controller that is connected to. A virtual or real ABB robot controller can be defined by using the [Get Controller]({{ '/reference/Components/Controller Utility/Controller/Get Controller/' | relative_url }}) component.
 
 **DO Name (N):** Defines the name of the digital output based on a text value. This needs to be the same name that is defined in the ABB robot controller for the digital output.
 
@@ -30,4 +30,4 @@ Changes the state of a defined digital output from an ABB robot controller in Re
 
 ## **Usage**
 
-[**Controller Utility**]({% link _reference/Components/Controller Utility/index.md %})**:** Change the state of a defined digital output of an ABB robot controller by using this component.
+[**Controller Utility**]({{ '/reference/Components/Controller Utility/index/' | relative_url }})**:** Change the state of a defined digital output of an ABB robot controller by using this component.

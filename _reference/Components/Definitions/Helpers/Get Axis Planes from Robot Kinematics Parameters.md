@@ -10,13 +10,13 @@ has_toc: false
 
 ## **Description**
 
-[**Definition**]({% link _reference/Components/Definitions/index.md %})**:** Gets the robot axis planes from the given robot kinematics parameters.
+[**Definition**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** Gets the robot axis planes from the given robot kinematics parameters.
 
 ## **Input Parameters**
 
 **Position Plane (PP):** Position Plane of the Robot as Plane
 
-[**Kinematic Parameters**]({% link _reference/Parameters/Definitions/Robot Kinematic Parameters.md %}) **(KP):** Robot Kinematic Parameters
+[**Kinematic Parameters**]({{ '/reference/Parameters/Definitions/Robot Kinematic Parameters/' | relative_url }}) **(KP):** Robot Kinematic Parameters
 
 ## **Output Parameters**
 

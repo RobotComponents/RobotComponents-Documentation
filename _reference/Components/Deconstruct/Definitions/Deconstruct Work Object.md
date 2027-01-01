@@ -9,12 +9,12 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs a [Work Object]({% link _reference/Parameters/Definitions/Work Object.md %}) into its parameters.
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs a [Work Object]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) into its parameters.
 
 ## **Input Parameters**
 
-[**Work Object**]({% link _reference/Parameters/Definitions/Work Object.md %}) **(WO):** Defines the [Work Object]({% link _reference/Parameters/Definitions/Work Object.md %}) to deconstruct.
+[**Work Object**]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) **(WO):** Defines the [Work Object]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) to deconstruct.
 
 ## **Output Parameters**
 
@@ -22,4 +22,4 @@ Deconstructs a [Work Object]({% link _reference/Parameters/Definitions/Work Obje
 
 **Plane (WP):** Contains the work object plane.
 
-[**External Axis**]({% link _reference/Parameters/Definitions/External Axis.md %}) **(EA):** Contains the [External Axis]({% link _reference/Parameters/Definitions/External Axis.md %}) of the work object. 
+[**External Axis**]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) **(EA):** Contains the [External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) of the work object. 

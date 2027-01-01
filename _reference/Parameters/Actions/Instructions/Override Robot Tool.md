@@ -7,12 +7,12 @@ grand_parent: Action Parameters
 ---
 ## **Description**
 
-[**Action Parameter**]({% link _reference/Parameters/Actions/index.md %})**:** 
+[**Action Parameter**]({{ '/reference/Parameters/Actions/index/' | relative_url }})**:** 
 Contains the data of a **Override Robot Tool** instruction.
 
 ## **Constructors**
 
-[**Override Robot Tool**]({% link _reference/Components/Code Generation/Instructive Actions/Override Robot Tool.md %})
+[**Override Robot Tool**]({{ '/reference/Components/Code Generation/Instructive Actions/Override Robot Tool/' | relative_url }})
 
 ## **Deconstructors**
 
@@ -22,15 +22,15 @@ This parameter has no deconstructors.
 
 ### **Cast from**
 
-**Cast <u>from</u>** an **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from an {{page.title}} parameter.
+**Cast <u>from</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from an {{page.title}} parameter.
 
-**Cast <u>from</u>** a **[Robot Tool]({% link _reference/Parameters/Definitions/Robot Tool.md %}) parameter:** Constructs a {{page.title}} parameter from a Robot Tool parameter.
+**Cast <u>from</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot Tool parameter.
 
 ### **Cast to**
 
-**Cast <u>to</u>** an **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({% link _reference/Parameters/Actions/Action.md %}) parameter.
+**Cast <u>to</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **[Robot Tool]({% link _reference/Parameters/Definitions/Robot Tool.md %}) parameter:** Cast to the Robot Tool parameter that is definied for this Override Robot Tool instruction.
+**Cast <u>to</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Cast to the Robot Tool parameter that is definied for this Override Robot Tool instruction.
 
 ## **Transformation methods**
 

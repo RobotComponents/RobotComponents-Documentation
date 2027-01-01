@@ -9,12 +9,12 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs a [Robot Joint Position]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}) into its parameters. 
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs a [Robot Joint Position]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}) into its parameters. 
 
 ## **Input Parameters**
 
-[**Robot Joint Position**]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}) **(RJ):** Defines the [Robot Joint Position]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}) to be deconstructed.
+[**Robot Joint Position**]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}) **(RJ):** Defines the [Robot Joint Position]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}) to be deconstructed.
 
 ## **Output Parameters**
 

@@ -10,12 +10,12 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Controller Utility**]({% link _reference/Components/Controller Utility/index.md %})**:** Used to get the task names and to run or upload RAPID programs directly on a real or virtual ABB robot controller.
+[**Controller Utility**]({{ '/reference/Components/Controller Utility/index/' | relative_url }})**:** Used to get the task names and to run or upload RAPID programs directly on a real or virtual ABB robot controller.
 
 ## **Overview**
 
-[**Run Program**]({% link _reference/Components/Controller Utility/Run Programs/Run Program.md %})**:** Starts and stops RAPID programs directly on a real or virtual ABB robot controller.
+[**Run Program**]({{ '/reference/Components/Controller Utility/Run Programs/Run Program/' | relative_url }})**:** Starts and stops RAPID programs directly on a real or virtual ABB robot controller.
 
-[**Upload Program**]({% link _reference/Components/Controller Utility/Run Programs/Upload Program.md %})**:** Uploads RAPID modules directly to a real or virtual ABB robot controller.
+[**Upload Program**]({{ '/reference/Components/Controller Utility/Run Programs/Upload Program/' | relative_url }})**:** Uploads RAPID modules directly to a real or virtual ABB robot controller.
 
-[**Get Task Names**]({% link _reference/Components/Controller Utility/Run Programs/Get Task Names.md %})**:** Gets the task names from the ABB robot controller.
+[**Get Task Names**]({{ '/reference/Components/Controller Utility/Run Programs/Get Task Names/' | relative_url }})**:** Gets the task names from the ABB robot controller.

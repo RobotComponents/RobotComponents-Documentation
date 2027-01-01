@@ -9,7 +9,7 @@ grand_parent: Definition Components
 
 ## **Description**
 
-[**Definition**]({% link _reference/Components/Definitions/index.md %})**:** 
+[**Definition**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** 
 Defines a custom external rotational axis.
 
 ## **Input Parameters**
@@ -34,10 +34,10 @@ Through the right-click menu of the component the following variable input param
 
 ## **Output Parameters**
 
-[**External Rotational Axis**]({% link _reference/Parameters/Definitions/External Rotational Axis.md %}) **(ERA):** Contains the External Rotational Axis information.
+[**External Rotational Axis**]({{ '/reference/Parameters/Definitions/External Rotational Axis/' | relative_url }}) **(ERA):** Contains the External Rotational Axis information.
 
 ## **Usage**
 
 **Note:** You can use the Quaternion to Plane component to define the axis plane from the Base Frame data that is defined in controller configuration. The position and orientation of the axis plane has to match with the Base Frame that is defined in the configuration file of the virtual or physical controller. 
 
-[**Definitions**]({% link _reference/Components/Definitions/index.md %})**:** Plug the External Rotational Axis output parameter of this component into the External Rotational Axis input parameter of a [Robot]({% link _reference/Components/Definitions/Robots/Robot.md %}) component. The robot will be attached to the External Linear Axis.
+[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** Plug the External Rotational Axis output parameter of this component into the External Rotational Axis input parameter of a [Robot]({{ '/reference/Components/Definitions/Robots/Robot/' | relative_url }}) component. The robot will be attached to the External Linear Axis.

@@ -7,24 +7,24 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Definition Parameter**]({% link _reference/Parameters/Definitions/index.md %})**:** 
+[**Definition Parameter**]({{ '/reference/Parameters/Definitions/index/' | relative_url }})**:** 
 Contains the data of a **Mechanical Unit**.
 
 ## **Constructors**
 
-[**Robot**]({% link _reference/Components/Definitions/Robots/Robot.md %})
+[**Robot**]({{ '/reference/Components/Definitions/Robots/Robot/' | relative_url }})
 
-[**External Linear Axis**]({% link _reference/Components/Definitions/External Axes/External Linear Axis.md %})
+[**External Linear Axis**]({{ '/reference/Components/Definitions/External Axes/External Linear Axis/' | relative_url }})
 
-[**External Rotational Axis**]({% link _reference/Components/Definitions/External Axes/External Rotational Axis.md %})
+[**External Rotational Axis**]({{ '/reference/Components/Definitions/External Axes/External Rotational Axis/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct Robot**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct Robot.md %})
+[**Deconstruct Robot**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct Robot/' | relative_url }})
 
-[**Deconstruct External Linear Axis**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct External Linear Axis.md %})
+[**Deconstruct External Linear Axis**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct External Linear Axis/' | relative_url }})
 
-[**Deconstruct External Rotational Axis**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct External Rotational Axis.md %})
+[**Deconstruct External Rotational Axis**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct External Rotational Axis/' | relative_url }})
 
 ## **Casting methods**
 
@@ -36,11 +36,11 @@ Contains the data of a **Mechanical Unit**.
 
 **Cast <u>from</u>** a **Robot parameter:** Constructs an {{page.title}} parameter from a Robot parameter.
 
-**Cast <u>from</u>** a **[External Axis]({% link _reference/Parameters/Definitions/External Axis.md %}) parameter:** Constructs a {{page.title}} parameter from a External Axis parameter.
+**Cast <u>from</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a External Axis parameter.
 
 ### **Cast to**
 
-**Cast <u>to</u>** a **[External Axis]({% link _reference/Parameters/Definitions/External Axis.md %}) parameter:** Cast to the External Axis parameter.
+**Cast <u>to</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Cast to the External Axis parameter.
 
 **Cast <u>to</u>** an **External Linear Axis parameter:** Cast to the External Linear Axis parameter. This is only possible if the {{page.title}} parameter was constructed from an External Linear Axis parameter.
 

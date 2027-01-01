@@ -9,10 +9,10 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Simulation**]({% link _reference/Components/Simulation/index.md %})**:** 
-Generates and displays the movement path for a defined robot based on a list of [Actions]({% link _reference/Components/Code Generation/index.md %}). It can be also used for visually simulating the robot movement inside of Rhino.
+[**Simulation**]({{ '/reference/Components/Simulation/index/' | relative_url }})**:** 
+Generates and displays the movement path for a defined robot based on a list of [Actions]({{ '/reference/Components/Code Generation/index/' | relative_url }}). It can be also used for visually simulating the robot movement inside of Rhino.
 
-**Note:** Every [Action]({% link _reference/Components/Code Generation/index.md %}) except Move Actions will be ignored. The [Inverse Kinematics]({% link _reference/Components/Simulation/Inverse Kinematics.md %}) component can be used to calculate the axis values for a specific [Joint Target]({% link _reference/Components/Code Generation/Declarative Actions/Joint Target.md %}). 
+**Note:** Every [Action]({{ '/reference/Components/Code Generation/index/' | relative_url }}) except Move Actions will be ignored. The [Inverse Kinematics]({{ '/reference/Components/Simulation/Inverse Kinematics/' | relative_url }}) component can be used to calculate the axis values for a specific [Joint Target]({{ '/reference/Components/Code Generation/Declarative Actions/Joint Target/' | relative_url }}). 
 
 **EXPERIMENTAL:** This component does an estimation of the path and robot movements! The following limitations are known:
 - It ignores speed data values.
@@ -20,9 +20,9 @@ Generates and displays the movement path for a defined robot based on a list of 
 
 ## **Input Parameters**
 
-[**Robot**]({% link _reference/Parameters/Definitions/Robot.md %}) **(R):** Defines the robot.
+[**Robot**]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) **(R):** Defines the robot.
 
-[**Actions**]({% link _reference/Parameters/Actions/Action.md %}) **(A):** Defines the movement path based on a list of ordered move instructions. A move instruction can be defined by using the [Move]({% link _reference/Components/Code Generation/Instructive Actions/Move.md %}) component. **Note:** All Actions can be plugged into this input but will be ignored except for move instructions.
+[**Actions**]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) **(A):** Defines the movement path based on a list of ordered move instructions. A move instruction can be defined by using the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component. **Note:** All Actions can be plugged into this input but will be ignored except for move instructions.
 
 **Interpolations (I):** Defines the resolution per movement based on an integer value. This means that for every two movement targets additional targets are generated in between them based on the interpolations count. Increase this value to get a smoother animation. **Note:** This can dramatically decrease performance. For performance improvement use a button for the Update Input of this component and only recalculate the movement path when necessary.
 
@@ -38,27 +38,27 @@ Generates and displays the movement path for a defined robot based on a list of 
 
 Through the right-click menu of the component the following variable output parameters can be added:
 
-[**Movement**]({% link _reference/Parameters/Actions/Instructions/Move.md %}) **(M):** Contains the current move object.
+[**Movement**]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) **(M):** Contains the current move object.
 
-[**Movements**]({% link _reference/Parameters/Actions/Instructions/Move.md %}) **(Ms):** Contains the move objects of the whole path as a list with move objects.
+[**Movements**]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) **(Ms):** Contains the move objects of the whole path as a list with move objects.
 
 **Robot End Plane (EP):** Contains the current robot end plane (TCP). 
 
 **Robot End Planes (EPs):** Contains the robot end planes (TCPs) of the whole path as a list with planes. 
 
-**[Robot Joint Position]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}) (RJ):** Contains the current [Robot Joint Position]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}). 
+**[Robot Joint Position]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}) (RJ):** Contains the current [Robot Joint Position]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}). 
 
-**[Robot Joint Positions]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}) (RJs):** Contains the [Robot Joint Positions]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}) of the whole path as a list with [Robot Joint Positions]({% link _reference/Parameters/Actions/Declarations/Robot Joint Position.md %}).
+**[Robot Joint Positions]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}) (RJs):** Contains the [Robot Joint Positions]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}) of the whole path as a list with [Robot Joint Positions]({{ '/reference/Parameters/Actions/Declarations/Robot Joint Position/' | relative_url }}).
 
-[**Configuration Data**]({% link _reference/Parameters/Actions/Declarations/Configuration Data.md %}) **(CD):** Contains the current Configuration Data.
+[**Configuration Data**]({{ '/reference/Parameters/Actions/Declarations/Configuration Data/' | relative_url }}) **(CD):** Contains the current Configuration Data.
 
-[**Configurations Datas**]({% link _reference/Parameters/Actions/Declarations/Configuration Data.md %}) **(CDs):** Contains the Configuration Datas of the whole path as a list with [Configuration Datas]({% link _reference/Parameters/Actions/Declarations/Configuration Data.md %}).
+[**Configurations Datas**]({{ '/reference/Parameters/Actions/Declarations/Configuration Data/' | relative_url }}) **(CDs):** Contains the Configuration Datas of the whole path as a list with [Configuration Datas]({{ '/reference/Parameters/Actions/Declarations/Configuration Data/' | relative_url }}).
 
 **External Axis Planes (EAP):** Contains a list with the current posed external axis planes.
 
-**[External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) (EJ):** Contains the current [External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}).
+**[External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) (EJ):** Contains the current [External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}).
 
-**[External Joint Positions]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) (EJs):** Contains the [External Joint Positions]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) of the whole path as a list with [External Joint Positions]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}).
+**[External Joint Positions]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) (EJs):** Contains the [External Joint Positions]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) of the whole path as a list with [External Joint Positions]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}).
 
 **Time (T):** Contains an estimation of the program time in minutes.
 
@@ -74,9 +74,9 @@ Through the right-click menu of the component the following options are availabl
 
 ## **Usage**
 
-[**Simulation**]({% link _reference/Components/Simulation/index.md %})**:** Visualize the robot movement as animation in Rhino by using a slider with range 0.0 to 1.0 for the Animation Slider input parameter of this component.
+[**Simulation**]({{ '/reference/Components/Simulation/index/' | relative_url }})**:** Visualize the robot movement as animation in Rhino by using a slider with range 0.0 to 1.0 for the Animation Slider input parameter of this component.
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** 
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** 
 Visualize the robot movement path inside of Rhino by setting the update input parameter of this component to true.
 
 

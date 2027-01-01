@@ -9,12 +9,12 @@ grand_parent: Deconstruct Components
 
 ## **Description**
 
-[**Deconstruct**]({% link _reference/Components/Deconstruct/index.md %})**:** 
-Deconstructs an [External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) into its parameters. 
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
+Deconstructs an [External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) into its parameters. 
 
 ## **Input Parameters**
 
-[**External Joint Position**]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) **(EJ):** Defines the [External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) to be deconstructed.
+[**External Joint Position**]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) **(EJ):** Defines the [External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) to be deconstructed.
 
 ## **Output Parameters**
 

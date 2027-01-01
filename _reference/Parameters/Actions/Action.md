@@ -7,16 +7,16 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Parameter**]({% link _reference/Parameters/Actions/index.md %})**:** 
-Contains the data of any [Action]({% link _reference/Parameters/Actions/Action.md %}). 
+[**Parameter**]({{ '/reference/Parameters/Actions/index/' | relative_url }})**:** 
+Contains the data of any [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}). 
 
 ## **Constructors**
 
-Actions can be constructed by using [Code Generation]({% link _reference/Components/Code Generation/index.md %}) and [Multi Move]({% link _reference/Components/Multi Move/index.md %}) components.
+Actions can be constructed by using [Code Generation]({{ '/reference/Components/Code Generation/index/' | relative_url }}) and [Multi Move]({{ '/reference/Components/Multi Move/index/' | relative_url }}) components.
 
 ## **Deconstructors**
 
-Actions can be deconstructed by using [Deconstruct]({% link _reference/Components/Deconstruct/index.md %}) components.
+Actions can be deconstructed by using [Deconstruct]({{ '/reference/Components/Deconstruct/index/' | relative_url }}) components.
 
 ## **Casting methods**
 ### **Cast from**

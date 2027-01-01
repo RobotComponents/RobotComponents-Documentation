@@ -7,12 +7,12 @@ grand_parent: Action Parameters
 ---
 ## **Description**
 
-[**Action Parameter**]({% link _reference/Parameters/Actions/index.md %})**:** 
+[**Action Parameter**]({{ '/reference/Parameters/Actions/index/' | relative_url }})**:** 
 Contains the data of a **Code Line**. 
 
 ## **Constructors**
 
-[**Code**]({% link _reference/Components/Code Generation/Dynamic Actions/Code.md %})
+[**Code**]({{ '/reference/Components/Code Generation/Dynamic Actions/Code/' | relative_url }})
 
 ## **Deconstructors**
 
@@ -22,13 +22,13 @@ This parameter has no deconstructors.
 
 ### **Cast from**
 
-**Cast <u>from</u>** an **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
+**Cast <u>from</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
 **Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
 
 ### **Cast to**
 
-**Cast <u>to</u>** an **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({% link _reference/Parameters/Actions/Action.md %}) parameter.
+**Cast <u>to</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
 ## **Transformation methods**
 

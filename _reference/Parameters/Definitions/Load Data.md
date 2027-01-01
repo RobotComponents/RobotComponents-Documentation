@@ -7,16 +7,16 @@ grand_parent: Parameter Components
 ---
 ## **Description**
 
-[**Definition Parameter**]({% link _reference/Parameters/Definitions/index.md %})**:** 
+[**Definition Parameter**]({{ '/reference/Parameters/Definitions/index/' | relative_url }})**:** 
 Contains the data of a **Load Data**.
 
 ## **Constructors**
 
-[**Load Data**]({% link _reference/Components/Definitions/Tool and Work Object/Load Data.md %})
+[**Load Data**]({{ '/reference/Components/Definitions/Tool and Work Object/Load Data/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct Load Data**]({% link _reference/Components/Deconstruct/Definitions/Deconstruct Load Data.md %})
+[**Deconstruct Load Data**]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct Load Data/' | relative_url }})
 
 ## **Casting methods**
 
@@ -24,7 +24,7 @@ Contains the data of a **Load Data**.
 
 **Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
 
-**Cast <u>from</u>** a **[Robot Tool]({% link _reference/Parameters/Definitions/Robot Tool.md %}) parameter:** Constructs a {{page.title}} parameter from a Robot Tool parameter.
+**Cast <u>from</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot Tool parameter.
 
 ### **Cast to**
 

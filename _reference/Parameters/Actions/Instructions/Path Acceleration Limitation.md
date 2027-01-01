@@ -7,26 +7,26 @@ grand_parent: Action Parameters
 ---
 ## **Description**
 
-[**Action Parameter**]({% link _reference/Parameters/Actions/index.md %})**:** 
+[**Action Parameter**]({{ '/reference/Parameters/Actions/index/' | relative_url }})**:** 
 Contains the data of a **Path Acceleration Limitation** instruction.
 
 ## **Constructors**
 
-[**Path Acceleration Limitation**]({% link _reference/Components/Code Generation/Instructive Actions/Path Acceleration Limitation.md %})
+[**Path Acceleration Limitation**]({{ '/reference/Components/Code Generation/Instructive Actions/Path Acceleration Limitation/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct Path Acceleration Limitation**]({% link _reference/Components/Deconstruct/Actions/Deconstruct Path Acceleration Limitation.md %})
+[**Deconstruct Path Acceleration Limitation**]({{ '/reference/Components/Deconstruct/Actions/Deconstruct Path Acceleration Limitation/' | relative_url }})
 
 ## **Casting methods**
 
 ### **Cast from**
 
-**Cast <u>from</u>** a **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
+**Cast <u>from</u>** a **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
 ### **Cast to**
 
-**Cast <u>to</u>** a **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({% link _reference/Parameters/Actions/Action.md %}) parameter.
+**Cast <u>to</u>** a **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
 ## **Transformation methods**
 

@@ -10,8 +10,8 @@ has_toc: false
 
 ## **Description**
 
-[**Declarative Action**]({% link _reference/Components/Code Generation/Declarative Actions/index.md %})**:** 
-Defines the external joint position for a [Joint Target]({% link _reference/Parameters/Actions/Declarations/Joint Target.md %}) component.
+[**Declarative Action**]({{ '/reference/Components/Code Generation/Declarative Actions/index/' | relative_url }})**:** 
+Defines the external joint position for a [Joint Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) component.
 
 ## **Input Parameters**
 
@@ -33,8 +33,8 @@ Defines the external joint position for a [Joint Target]({% link _reference/Para
 
 ## **Output Parameters**
 
-**[External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) (EJ):** Contains the external joint position as Action for a Joint Target declaration.
+**[External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) (EJ):** Contains the external joint position as Action for a Joint Target declaration.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Plug the [External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) output parameter of this component into the External Joint Position input parameter of the [Joint Target]({% link _reference/Components/Code Generation/Declarative Actions/Joint Target.md %}) component.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) output parameter of this component into the External Joint Position input parameter of the [Joint Target]({{ '/reference/Components/Code Generation/Declarative Actions/Joint Target/' | relative_url }}) component.

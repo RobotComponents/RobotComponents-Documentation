@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Utility**]({% link _reference/Components/Utility/index.md %})**:** Sets if the variable names should be checked for duplicates throughout this Grasshopper document.
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** Sets if the variable names should be checked for duplicates throughout this Grasshopper document.
 
 ## **Input Parameters**
 

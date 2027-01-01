@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Instructive Action**]({% link _reference/Components/Code Generation/Instructive Actions/index.md %})**:** 
+[**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** 
 Defines an instruction to wait a given amount of time between two other RAPID instructions.
 
 ## **Input Parameters**
@@ -21,8 +21,8 @@ Defines an instruction to wait a given amount of time between two other RAPID in
 
 ## **Output Parameters**
 
-[**Wait for Time**]({% link _reference/Parameters/Actions/Instructions/Wait for Time.md %}) **(WT):** Contains the wait instruction.
+[**Wait for Time**]({{ '/reference/Parameters/Actions/Instructions/Wait for Time/' | relative_url }}) **(WT):** Contains the wait instruction.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** The Timer output of this component can be plugged into the actions input of the [RAPID Generator]({% link _reference/Components/Code Generation/RAPID Generator.md %}) component to add a wait instruction to the RAPID program module.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** The Timer output of this component can be plugged into the actions input of the [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to add a wait instruction to the RAPID program module.

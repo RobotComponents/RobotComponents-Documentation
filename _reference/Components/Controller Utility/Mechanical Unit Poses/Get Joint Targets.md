@@ -10,16 +10,16 @@ has_toc: false
 
 ## **Description**
 
-[**Mechanical Unit Poses**]({% link _reference/Components/Controller Utility/Mechanical Unit Poses/index.md %})**:** Gets the current joint targets from an ABB controller.
+[**Mechanical Unit Poses**]({{ '/reference/Components/Controller Utility/Mechanical Unit Poses/index/' | relative_url }})**:** Gets the current joint targets from an ABB controller.
 
 **Note:** This component uses the ABB PC SDK.
 
 ## **Input Parameters**
 
-[**Controller**]({% link _reference/Parameters/Controllers/Controller.md %}) **(C):** Controller as Controller
+[**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Controller as Controller
 
 ## **Output Parameters**
 
 **Name (N):** Name of the task
 
-[**Joint Target**]({% link _reference/Parameters/Actions/Declarations/Joint Target.md %}) **(JT):** Extracted Joint Target
+[**Joint Target**]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) **(JT):** Extracted Joint Target

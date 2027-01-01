@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Utility**]({% link _reference/Components/Utility/index.md %})**:** Gives info about the plugin.
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** Gives info about the plugin.
 
 ## **Input Parameters**
 

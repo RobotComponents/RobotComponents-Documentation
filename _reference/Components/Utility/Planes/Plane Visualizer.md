@@ -9,7 +9,7 @@ grand_parent: Utility Components
 
 ## **Description**
 
-[**Utility**]({% link _reference/Components/Utility/index.md %})**:**
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:**
 Visualizes the orientation vectors of a plane.
 
 ## **Input Parameters**
@@ -22,6 +22,6 @@ Displays the three vectors of the plane in Rhino.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:**
-This component is very useful when defining a [Robot Target]({% link _reference/Components/Code Generation/Declarative Actions/Robot Target.md %}) by
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:**
+This component is very useful when defining a [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) by
 visualizing the orientation of the input plane.

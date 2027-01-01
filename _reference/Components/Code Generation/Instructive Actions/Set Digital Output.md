@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Instructive Action**]({% link _reference/Components/Code Generation/Instructive Actions/index.md %})**:** 
+[**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** 
 Defines an instruction to change the state of a digital output of the robot controller.
 
 ## **Input Parameters**
@@ -21,8 +21,8 @@ Defines an instruction to change the state of a digital output of the robot cont
 
 ## **Output Parameters**
 
-[**Set Digital Output**]({% link _reference/Parameters/Actions/Instructions/Set Digital Output.md %}) **(SDO):** Contains the instruction to change the state of a defined digital output.
+[**Set Digital Output**]({{ '/reference/Parameters/Actions/Instructions/Set Digital Output/' | relative_url }}) **(SDO):** Contains the instruction to change the state of a defined digital output.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Plug the output of this component into the actions input of a [RAPID Generator]({% link _reference/Components/Code Generation/RAPID Generator.md %}) component to add a single instruction to the RAPID program module that sets the state of a defined digital output in the robot controller.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the output of this component into the actions input of a [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to add a single instruction to the RAPID program module that sets the state of a defined digital output in the robot controller.

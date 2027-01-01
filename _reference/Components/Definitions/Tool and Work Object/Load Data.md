@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Definition**]({% link _reference/Components/Definitions/index.md %})**:** Defines load data.
+[**Definition**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** Defines load data.
 
 ## **Input Parameters**
 
@@ -26,4 +26,4 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Load Data**]({% link _reference/Parameters/Definitions/Load Data.md %}) **(LD):** Resulting Load Data
+[**Load Data**]({{ '/reference/Parameters/Definitions/Load Data/' | relative_url }}) **(LD):** Resulting Load Data

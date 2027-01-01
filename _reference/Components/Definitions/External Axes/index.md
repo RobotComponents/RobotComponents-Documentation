@@ -10,10 +10,10 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Definitions**]({% link _reference/Components/Definitions/index.md %})**:** Used to define custom external axes.
+[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** Used to define custom external axes.
 
 ## **Overview**
 
-[**External Linear Axis**]({% link _reference/Components/Definitions/External Axes/External Linear Axis.md %})**:** Defines a custom external linear axis.
+[**External Linear Axis**]({{ '/reference/Components/Definitions/External Axes/External Linear Axis/' | relative_url }})**:** Defines a custom external linear axis.
 
-[**External Rotational Axis**]({% link _reference/Components/Definitions/External Axes/External Rotational Axis.md %})**:** Defines a custom external rotational axis.
+[**External Rotational Axis**]({{ '/reference/Components/Definitions/External Axes/External Rotational Axis/' | relative_url }})**:** Defines a custom external rotational axis.

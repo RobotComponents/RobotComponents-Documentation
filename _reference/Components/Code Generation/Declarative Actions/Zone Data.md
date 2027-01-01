@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Declarative Action**]({% link _reference/Components/Code Generation/Declarative Actions/index.md %})**:** Defines the zone data for a [Move]({% link _reference/Components/Code Generation/Instructive Actions/Move.md %}) component. The Zone data is used to specify how (precise) a position is to be terminated. 
+[**Declarative Action**]({{ '/reference/Components/Code Generation/Declarative Actions/index/' | relative_url }})**:** Defines the zone data for a [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component. The Zone data is used to specify how (precise) a position is to be terminated. 
 
 ## **Input Parameters**
 
@@ -32,8 +32,8 @@ has_toc: false
 
 ## **Output Parameters**
 
-**[Zone Data]({% link _reference/Parameters/Actions/Declarations/Speed Data.md %}) (ZD):** Contains the Zone Data instructions as action for a movement instruction.
+**[Zone Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) (ZD):** Contains the Zone Data instructions as action for a movement instruction.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Plug the [Zone Data]({% link _reference/Parameters/Actions/Declarations/Zone Data.md %}) output parameter of this component into the Zone Data input parameter of the [Move]({% link _reference/Components/Code Generation/Instructive Actions/Move.md %}) component to set the precision of the movement instruction. This will also add a zonedata declaration to the RAPID Program module.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Zone Data]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) output parameter of this component into the Zone Data input parameter of the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component to set the precision of the movement instruction. This will also add a zonedata declaration to the RAPID Program module.

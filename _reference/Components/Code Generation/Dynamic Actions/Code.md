@@ -10,7 +10,7 @@ has_toc: false
 
 ## **Description**
 
-[**Dynamic Action**]({% link _reference/Components/Code Generation/Dynamic Actions/index.md %})**:**  This component defines manually an instruction or declaration for a RAPID program module.
+[**Dynamic Action**]({{ '/reference/Components/Code Generation/Dynamic Actions/index/' | relative_url }})**:**  This component defines manually an instruction or declaration for a RAPID program module.
 
 ## **Input Parameters**
 
@@ -20,8 +20,8 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Code**]({% link _reference/Parameters/Actions/Dynamic/Code Line.md %}) **(C):** Contains the defined RAPID code for the RAPID program module.
+[**Code**]({{ '/reference/Parameters/Actions/Dynamic/Code Line/' | relative_url }}) **(C):** Contains the defined RAPID code for the RAPID program module.
 
 ## **Usage**
 
-[**Code Generation**]({% link _reference/Components/Code Generation/index.md %})**:** Plug the [Code Line]({% link _reference/Parameters/Actions/Dynamic/Code Line.md %}) output parameter of this component into the [Actions]({% link _reference/Parameters/Actions/Action.md %}) input parameter of the [RAPID Generator]({% link _reference/Components/Code Generation/RAPID Generator.md %}) component to generate a custom single code line in the RAPID program module. 
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Code Line]({{ '/reference/Parameters/Actions/Dynamic/Code Line/' | relative_url }}) output parameter of this component into the [Actions]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) input parameter of the [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to generate a custom single code line in the RAPID program module. 

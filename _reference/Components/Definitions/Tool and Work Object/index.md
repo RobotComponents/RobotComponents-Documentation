@@ -10,12 +10,12 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Definitions**]({% link _reference/Components/Definitions/index.md %})**:** Used to define the robot tool, work object and load data.
+[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** Used to define the robot tool, work object and load data.
 
 ## **Overview**
 
-[**Load Data**]({% link _reference/Components/Definitions/Tool and Work Object/Load Data.md %})**:** Defines load data.
+[**Load Data**]({{ '/reference/Components/Definitions/Tool and Work Object/Load Data/' | relative_url }})**:** Defines load data.
 
-[**Robot Tool**]({% link _reference/Components/Definitions/Tool and Work Object/Robot Tool.md %})**:** Defines a robot tool based on attachment and end-effector planes.
+[**Robot Tool**]({{ '/reference/Components/Definitions/Tool and Work Object/Robot Tool/' | relative_url }})**:** Defines a robot tool based on attachment and end-effector planes.
 
-[**Work Object**]({% link _reference/Components/Definitions/Tool and Work Object/Work Object.md %})**:** Defines a work object.
+[**Work Object**]({{ '/reference/Components/Definitions/Tool and Work Object/Work Object/' | relative_url }})**:** Defines a work object.

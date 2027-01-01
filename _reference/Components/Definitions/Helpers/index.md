@@ -10,8 +10,8 @@ grand_parent: Robot Components Categories
 
 ## **Description**
 
-[**Definitions**]({% link _reference/Components/Definitions/index.md %})**:** Helper components for the definitions.
+[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** Helper components for the definitions.
 
 ## **Overview**
 
-[**Get Axis Planes from Robot Kinematics Parameters**]({% link _reference/Components/Definitions/Helpers/Get Axis Planes from Robot Kinematics Parameters.md %})**:** Gets the robot axis planes from the given robot kinematics parameters.
+[**Get Axis Planes from Robot Kinematics Parameters**]({{ '/reference/Components/Definitions/Helpers/Get Axis Planes from Robot Kinematics Parameters/' | relative_url }})**:** Gets the robot axis planes from the given robot kinematics parameters.

@@ -7,22 +7,22 @@ grand_parent: Action Parameters
 ---
 ## **Description**
 
-[**Action Parameter**]({% link _reference/Parameters/Actions/index.md %})**:** 
+[**Action Parameter**]({{ '/reference/Parameters/Actions/index/' | relative_url }})**:** 
 Contains the data of a **Robot Target** declaration. 
 
 ## **Constructors**
 
-[**Robot Target**]({% link _reference/Components/Code Generation/Declarative Actions/Robot Target.md %})
+[**Robot Target**]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }})
 
 ## **Deconstructors**
 
-[**Deconstruct Robot Target**]({% link _reference/Components/Deconstruct/Actions/Deconstruct Robot Target.md %})
+[**Deconstruct Robot Target**]({{ '/reference/Components/Deconstruct/Actions/Deconstruct Robot Target/' | relative_url }})
 
 ## **Casting methods**
 
 ### **Cast from**
 
-**Cast <u>from</u>** an **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
+**Cast <u>from</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
 **Cast <u>from</u>** a **Plane parameter:** Constructs a {{page.title}} parameter from a Plane parameter. This results a robot target with a position and orientation set from the given plane position and orientation. The axis configuration will be set to `0' and a default external joint position will be used.
 
@@ -30,25 +30,25 @@ Contains the data of a **Robot Target** declaration.
 
 **Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
 
-**Cast <u>from</u>** a **[Target]({% link _reference/Parameters/Actions/Declarations/Target.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Target parameter. This is only possible if the created Target parameter was constructed from a {{page.title}} parameter.
+**Cast <u>from</u>** a **[Target]({{ '/reference/Parameters/Actions/Declarations/Target/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Target parameter. This is only possible if the created Target parameter was constructed from a {{page.title}} parameter.
 
-**Cast <u>from</u>** a **[Move]({% link _reference/Parameters/Actions/Instructions/Move.md %}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
+**Cast <u>from</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
 
 ### **Cast to**
 
-**Cast <u>to</u>** an **[Action]({% link _reference/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({% link _reference/Parameters/Actions/Action.md %}) parameter.
+**Cast <u>to</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
 **Cast <u>to</u>** a **Configuration Data parameter:** Cast to the Configuration Data parameter.
 
-**Cast <u>to</u>** an **[External Joint Position]({% link _reference/Parameters/Actions/Declarations/External Joint Position.md %}) parameter:** Cast to the External Joint Position parameter that is definied for this Robot Target declaration.
+**Cast <u>to</u>** an **[External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) parameter:** Cast to the External Joint Position parameter that is definied for this Robot Target declaration.
 
 **Cast <u>to</u>** a **Plane parameter:** Cast to the Plane parameter. This plane defines the target plane in the work object coordinate system.
 
 **Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. This is point defines the coordinates of the target position in the work object coordinate system.
 
-**Cast <u>to</u>** a **[Target]({% link _reference/Parameters/Actions/Declarations/Target.md %}) parameter:** Cast to the generic [Target]({% link _reference/Parameters/Actions/Action.md %}) parameter.
+**Cast <u>to</u>** a **[Target]({{ '/reference/Parameters/Actions/Declarations/Target/' | relative_url }}) parameter:** Cast to the generic [Target]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **[Move]({% link _reference/Parameters/Actions/Instructions/Move.md %}) parameter:** Cast to the Move parameter.
+**Cast <u>to</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Cast to the Move parameter.
 
 ## **Transformation methods**
 
