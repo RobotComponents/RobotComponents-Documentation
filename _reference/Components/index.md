@@ -10,6 +10,8 @@ has_toc: false
 
 Components are the Grasshopper components of the Robot Components plugin. They are used to create toolpaths, simulate robotic motion, generate RAPID code for an ABB robot controller, and build up a real-time connection to an ABB robot controller.
 
+**NOTE:** By selecting **Documentation** from the right-click menu of any robot components component in Grasshopper, the corresponding documentation page opens up in the browser.
+
 ## **Overview**
 
 [**Code Generation Components**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** These components are used to generate the RAPID program and system modules for an ABB robot controller which can be copied manually or uploaded and run by using [Controller Utility]({{ '/reference/Components/Controller Utility/index/' | relative_url }}) components. Furthermore, movement instructions can be simulated visually in Rhino by using [Simulation]({{ '/reference/Components/Simulation/index/' | relative_url }}) components.
@@ -25,5 +27,3 @@ Components are the Grasshopper components of the Robot Components plugin. They a
 [**Simulation Components**]({{ '/reference/Components/Simulation/index/' | relative_url }})**:** These components are used to visually approximate the movement behavior of the robot before running the RAPID program and system modules on an ABB robot controller.
 
 [**Utility Components**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** These components support other component categories with extra functionality.
-
-**NOTE:** By selecting **Documentation** from the right-click menu of any robot components component in Grasshopper, the corresponding documentation page opens up in the browser.
