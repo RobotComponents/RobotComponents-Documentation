@@ -31,17 +31,21 @@ Contains the data of a **Mechanical Unit**.
 
 ## **Casting methods**
 
-**Cast <u>from</u>** a **Robot parameter:** Constructs an {{page.title}} parameter from a Robot parameter. 
+**Cast <u>from</u>** an **External Linear Axis parameter:** Constructs an {{page.title}} parameter from an External Linear Axis parameter.
 
-**Cast <u>from</u>** an **External Linear Axis parameter:** Constructs an {{page.title}} parameter from an External Linear Axis parameter. 
+**Cast <u>from</u>** an **External Rotational Axis parameter:** Constructs an {{page.title}} parameter from an External Rotational Axis parameter.
 
-**Cast <u>from</u>** an **External Rotational Axis parameter:** Constructs an {{page.title}} parameter from an External Rotational Axis parameter. 
+**Cast <u>from</u>** a **Robot parameter:** Constructs an {{page.title}} parameter from a Robot parameter.
 
-**Cast <u>to</u>** a **Robot parameter:** Cast to the Robot parameter. This is only possible if the {{page.title}} parameter was constructed from a Robot parameter.
+**Cast <u>from</u>** a **[External Axis]({{ site.baseurl }}{% link docs/Parameters/Definitions/External Axis.md %}) parameter:** Constructs a {{page.title}} parameter from a External Axis parameter.
+
+**Cast <u>to</u>** a **[External Axis]({{ site.baseurl }}{% link docs/Parameters/Definitions/External Axis.md %}) parameter:** Cast to the External Axis parameter.
 
 **Cast <u>to</u>** an **External Linear Axis parameter:** Cast to the External Linear Axis parameter. This is only possible if the {{page.title}} parameter was constructed from an External Linear Axis parameter.
 
 **Cast <u>to</u>** an **External Rotational Axis parameter:** Casts to the External Rotational Axis parameter. This is only possible if the {{page.title}} parameter was constructed from an External Rotational Axis parameter.
+
+**Cast <u>to</u>** a **Robot parameter:** Cast to the Robot parameter. This is only possible if the {{page.title}} parameter was constructed from a Robot parameter.
 
 ## **Transformation methods**
 

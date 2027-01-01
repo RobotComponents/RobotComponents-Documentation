@@ -15,7 +15,7 @@ Ungroup a set of Actions.
 
 ## **Input Parameters**
 
-[**Action Group**]({{ site.baseurl }}{% link docs/Parameters/Actions/Action Group.md %})**:** Defines the Grouped Actions.
+[**Action Group**]({{ site.baseurl }}{% link docs/Parameters/Actions/Action Group.md %}) **(G):** Defines the Group with Actions to be ungrouped.
 
 ## **Output Parameters**
 

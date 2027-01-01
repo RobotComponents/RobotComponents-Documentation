@@ -18,11 +18,11 @@ Defines an instruction to change the state of a analog output of the robot contr
 
 **Name (N):** Defines the name of the analog output based on a text value. This name should match with the name of the analog signal as it defined in the robot controller. 
 
-**State (S):** Defines the state of the analog output that should be set based on a number value.
+**Value (V):** Defines the value of the analog output that should be set based on a number value.
 
 ## **Output Parameters**
 
-[**Set Digital Output**]({{ site.baseurl }}{% link docs/Parameters/Actions/Set Analog Output.md %}) **(SDO):** Contains the instruction to change the state of a defined analog output.
+[**Set Analog Output**]({{ site.baseurl }}{% link docs/Parameters/Actions/Set Analog Output.md %}) **(SAO):** Contains the instruction to change the state of a defined analog output.
 
 ## **Usage**
 

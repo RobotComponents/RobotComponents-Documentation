@@ -21,11 +21,11 @@ Contains the data of an **Set Joint Configuration Control** instruction.
 
 **Cast <u>from</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
-**Cast <u>from</u>** a **Boolean parameter:** Constructs a {{page.title}} parameter from a primitive Boolean parameter. The boolean defines if the Joint Configuration Control is active.  
+**Cast <u>from</u>** a **Boolean parameter:** Constructs a {{page.title}} parameter from a primitive Boolean parameter. The boolean defines if the Joint Configuration Control is active.
 
-**Cast <u>to</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter. 
+**Cast <u>to</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter.
 
-**Cast <u>to</u>** a **Boolean parameter:** Cast to the primitive Boolean parameter. The boolean defines if the Joint Configuration Control is active.  
+**Cast <u>to</u>** a **Boolean parameter:** Cast to the primitive Boolean parameter. The boolean defines if the Joint Configuration Control is active.
 
 ## **Transformation methods**
 

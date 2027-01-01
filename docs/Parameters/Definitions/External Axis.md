@@ -27,29 +27,31 @@ Contains the data of an **External Axis**.
 
 ## **Casting methods**
 
+**Cast <u>from</u>** an **External Linear Axis parameter:** Constructs an {{page.title}} parameter from an External Linear Axis parameter.
+
+**Cast <u>from</u>** an **External Rotational Axis parameter:** Constructs an {{page.title}} parameter from an External Rotational Axis parameter.
+
 **Cast <u>from</u>** a **Mechanical Unit parameter:** Constructs an {{page.title}} parameter from a Mechanical Unit parameter. This is only possible if the {{page.title}} parameter was constructed from a External Axis parameter.
 
-**Cast <u>from</u>** an **External Linear Axis parameter:** Constructs an {{page.title}} parameter from an External Linear Axis parameter. 
+**Cast <u>from</u>** a **[Work Object]({{ site.baseurl }}{% link docs/Parameters/Definitions/Work Object.md %}) parameter:** Constructs a {{page.title}} parameter from a Work Object parameter.
 
-**Cast <u>from</u>** an **External Rotational Axis parameter:** Constructs an {{page.title}} parameter from an External Rotational Axis parameter. 
-
-**Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter.
+**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines if the {{page.title}} moves a robot.
 
 **Cast <u>to</u>** an **External Linear Axis parameter:** Cast to the External Linear Axis parameter. This is only possible if the {{page.title}} parameter was constructed from an External Linear Axis parameter.
 
 **Cast <u>to</u>** an **External Rotational Axis parameter:** Casts to the External Rotational Axis parameter. This is only possible if the {{page.title}} parameter was constructed from an External Rotational Axis parameter.
+
+**Cast <u>to</u>** a **Domain parameter:** Cast to the Domain parameter. Defines the axis limit of the {{page.title}}.
+
+**Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter.
+
+**Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines if the logic number of the {{page.title}}.
 
 **Cast <u>to</u>** a **Plane parameter:** Cast to the Plane parameter. Defines the position and orientation of the attachment plane of the {{page.title}}. The plane is given in for an external joint position of 0.
 
 **Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. Defines the position of the attachment plane of the {{page.title}}. The position is given in for an external joint position value of 0.
 
 **Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter. Defines the movement direction of the of the {{page.title}} in case it is an External Linear Axis. Defines the rotation axis in case it is an External Rotattional Axis.
-
-**Cast <u>to</u>** a **Domain parameter:** Cast to the Domain parameter. Defines the axis limit of the {{page.title}}.
-
-**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines if the {{page.title}} moves a robot. 
-
-**Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines if the logic number of the {{page.title}}.
 
 ## **Transformation methods**
 

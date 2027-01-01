@@ -15,7 +15,7 @@ Deconstructs a [Joint Target]({{ site.baseurl }}{% link docs/Parameters/Actions/
 
 ## **Input Parameters**
 
-[**Robot Target**]({{ site.baseurl }}{% link docs/Parameters/Actions/Robot Target.md %}) **(RT):** Defines the [Robot Target]({{ site.baseurl }}{% link docs/Code Generation/Declarative Actions/Robot Target.md %}) to be deconstructed.
+[**Joint Target**]({{ site.baseurl }}{% link docs/Parameters/Actions/Joint Target.md %}) **(JT):** Defines the [Joint Target]({{ site.baseurl }}{% link docs/Code Generation/Declarative Actions/Joint Target.md %}) to be deconstructed.
 
 ## **Output Parameters**
 

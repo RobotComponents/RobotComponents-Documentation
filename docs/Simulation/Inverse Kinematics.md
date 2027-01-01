@@ -33,6 +33,14 @@ Through the right-click menu of the component the following variable input param
 
 **[External Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) (EJ):** Contains the calculated [External Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}).
 
+## **Variable Output Parameters**
+
+Through the right-click menu of the component the following variable output parameters can be added:
+
+[**Configuration Data**]({{ site.baseurl }}{% link docs/Parameters/Actions/Configuration Data.md %}) **(CD):** Contains the Configuration Data of the calculated robot pose.
+
+**Posed Meshes (PM):** Contains the posed robot and external axis meshes.
+
 ## **Menu Items**
 
 Through the right-click menu of the component the following options are available:

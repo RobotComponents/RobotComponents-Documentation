@@ -21,4 +21,4 @@ Group a set of Actions.
 
 ## **Output Parameters**
 
-[**Action Group**]({{ site.baseurl }}{% link docs/Parameters/Actions/Action Group.md %})**:** Contains the Grouped Actions.
+[**Action Group**]({{ site.baseurl }}{% link docs/Parameters/Actions/Action Group.md %}) **(G):** Contains the Group with Actions.

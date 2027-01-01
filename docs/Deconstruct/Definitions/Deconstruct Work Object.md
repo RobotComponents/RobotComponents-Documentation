@@ -23,4 +23,4 @@ Deconstructs a [Work Object]({{ site.baseurl }}{% link docs/Parameters/Definitio
 
 **Plane (WP):** Contains the work object plane.
 
-[**External Axis**]({{ site.baseurl }}{% link docs/Parameters/Definitions/External Axis.md %}) **(ERA):** Contains the [External Axis]({{ site.baseurl }}{% link docs/Parameters/Definitions/External Axis.md %}) of the work object. 
+[**External Axis**]({{ site.baseurl }}{% link docs/Parameters/Definitions/External Axis.md %}) **(EA):** Contains the [External Axis]({{ site.baseurl }}{% link docs/Parameters/Definitions/External Axis.md %}) of the work object. 

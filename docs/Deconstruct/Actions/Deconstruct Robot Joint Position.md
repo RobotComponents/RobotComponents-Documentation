@@ -15,7 +15,7 @@ Deconstructs a [Robot Joint Position]({{ site.baseurl }}{% link docs/Parameters/
 
 ## **Input Parameters**
 
-[**Robot Joint Position**]({{ site.baseurl }}{% link docs/Parameters/Actions/Robot Joint Position.md %}) **(EJP):** Defines the [Robot Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/Robot Joint Position.md %}) to be deconstructed.
+[**Robot Joint Position**]({{ site.baseurl }}{% link docs/Parameters/Actions/Robot Joint Position.md %}) **(RJ):** Defines the [Robot Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/Robot Joint Position.md %}) to be deconstructed.
 
 ## **Output Parameters**
 

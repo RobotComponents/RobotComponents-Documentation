@@ -30,5 +30,9 @@ Definition Parameter components are used to maintain and store Data of [Definiti
 
 [**Work Object**]({{ site.baseurl }}{% link docs/Parameters/Definitions/Work Object.md %})**:** Used to store the data of a **Work Object**.
 
+[**Load Data**]({{ site.baseurl }}{% link docs/Parameters/Definitions/Load Data.md %})**:** Used to store the data of a **Load Data**.
+
+[**Robot Kinematic Parameters**]({{ site.baseurl }}{% link docs/Parameters/Definitions/Robot Kinematic Parameters.md %})**:** Used to store the data of the **Robot Kinematic Parameters**.
+
 
 

@@ -31,3 +31,7 @@ Definition Deconstructors are used to deconstruct [Action]({{ site.baseurl }}{% 
 
 [**Deconstruct External Joint Position**]({{ site.baseurl }}{% link docs/Deconstruct/Actions/Deconstruct External Joint Position.md %})**:** Deconstructs an [External Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) into its parameters.
 
+[**Deconstruct Configuration Data**]({{ site.baseurl }}{% link docs/Deconstruct/Actions/Deconstruct Configuration Data.md %})**:** Deconstructs a [Configuration Data]({{ site.baseurl }}{% link docs/Parameters/Actions/Configuration Data.md %}) into its parameters.
+
+[**Deconstruct Path Acceleration Limitation**]({{ site.baseurl }}{% link docs/Deconstruct/Actions/Deconstruct Path Acceleration Limitation.md %})**:** Deconstructs a [Path Acceleration Limitation]({{ site.baseurl }}{% link docs/Parameters/Actions/Path Acceleration Limitation.md %}) into its parameters.
+

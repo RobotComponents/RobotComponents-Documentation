@@ -28,4 +28,6 @@ grand_parent: Robot Components Categories
 
 [**External Joint Position**]({{ site.baseurl }}{% link docs/Code Generation/Declarative Actions/External Joint Position.md %})**:** Defines an external joint poisition for a [Joint Target]({{ site.baseurl }}{% link docs/Code Generation/Declarative Actions/Joint Target.md %}) or [Robot Target]({{ site.baseurl }}{% link docs/Code Generation/Declarative Actions/Robot Target.md %}) component.
 
+[**Configuration Data**]({{ site.baseurl }}{% link docs/Code Generation/Declarative Actions/Configuration Data.md %})**:** Defines a configuration data declaration for robot targets.
+
 

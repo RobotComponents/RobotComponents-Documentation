@@ -19,7 +19,7 @@ Connects to a real or virtual ABB IRC5 robot controller and extracts data from i
 
 ## **Output Parameters**
 
-**Robot Controller (RC):** Contains information about the connected ABB IRC5 Controller.
+[**Controller**]({{ site.baseurl }}{% link docs/Parameters/Controllers/Controller.md %}) **(C):** Contains information about the connected ABB IRC5 Controller.
 
 ## **Menu Items**
 

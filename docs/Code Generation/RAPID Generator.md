@@ -20,25 +20,35 @@ Generates the RAPID program and system module for the robot controller.
 
 [**Actions**]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) **(A):** Defines declarations and instructions for the RAPID program module based on a list of ordered actions. All available action components can be found in the category [Code Generation]({{ site.baseurl }}{% link docs/Code Generation/index.md %}).
 
-**Update (U):** Only if set to true, the RAPID program and system modules will be generated. To increase performance, only update when changes were made. It is recommended to toggle this input parameter with a button.  
-
 ## **Variable Input Parameters**
 
 Through the right-click menu of the component the following variable input parameters can be added:
 
-**Program Name (PN):** Defines the RAPID program module name based on a text value. If unset, the default value will be `MainModule`.
+**Module Name (MN):** Defines the name of the module as a text value. The default name is `MainModule`.
 
-**System Name (SN):** Defines the RAPID system module name based on a text value. If unset, the default value will be `BASE`.
+**Procedure Name (RN):** Defines the name of the RAPID routine as a text value. The default name is `main`. 
 
-**Procedure Name (PN):** Defines the RAPID procedure name based on a text value. If unset, the default value will be `main`. 
+**Add loaddata (AL):** Indicates if the loaddata should be added to the RAPID module based on a boolean value.
 
-**Custom System Code (CSC):** Additional custom code lines for the RAPID system module defined as a list of text values. 
+**Add tooldata (AT):** Indicates if the tooldata should be added to the RAPID module based on a boolean value.
+
+**Add wobjdata (AW):** Indicates if the wobjdata should be added to the RAPID module based on a boolean value.
+
+**Update (U):** Only if set to true, the RAPID program and system modules will be generated. To increase performance, only update when changes were made. It is recommended to toggle this input parameter with a button.  
 
 ## **Output Parameters**
 
-**Program Module (PM):** Contains the robot instructions such as target definitions, movement behavior etc. More on that topic can be found in the [Introduction to RAPID manual](http://dl.icdst.org/pdfs/files3/db9fddeb58803077290aa2538c54333d.pdf) or in the [Technical Reference Manual](https://library.e.abb.com/public/688894b98123f87bc1257cc50044e809/Technical%20reference%20manual_RAPID_3HAC16581-1_revJ_en.pdf) of ABB Robotics. 
+**Module (M):** Contains the RAPID module as a list with strings. The module contains the robot instructions such as target definitions, movement behavior etc. More on that topic can be found in the [Introduction to RAPID manual](http://dl.icdst.org/pdfs/files3/db9fddeb58803077290aa2538c54333d.pdf) or in the [Technical Reference Manual](https://library.e.abb.com/public/688894b98123f87bc1257cc50044e809/Technical%20reference%20manual_RAPID_3HAC16581-1_revJ_en.pdf) of ABB Robotics. 
 
-**System Module (SM):** Contains basic defined system data in RAPID code such as tool information. More on that topic can be found in the [Introduction to RAPID manual](http://dl.icdst.org/pdfs/files3/db9fddeb58803077290aa2538c54333d.pdf) or in the [Technical Reference Manual](https://library.e.abb.com/public/688894b98123f87bc1257cc50044e809/Technical%20reference%20manual_RAPID_3HAC16581-1_revJ_en.pdf) of ABB Robotics. 
+## **Variable Output Parameters**
+
+Through the right-click menu of the component the following variable output parameters can be added:
+
+**Loaddata (L):** Contains the RAPID loaddata as a list with text values.
+
+**Tooldata (T):** Contains the RAPID tooldata as a list with text values.
+
+**Wobjdata (W):** Contains the RAPID wobjdata as a list with text values. 
 
 ## **Menu Items**
 

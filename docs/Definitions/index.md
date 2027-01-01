@@ -25,3 +25,9 @@ Definition components are used for [Code Generation]({{ site.baseurl }}{% link d
 [**External Rotational Axis**]({{ site.baseurl }}{% link docs/Definitions/External Rotational Axis.md %})**:** Defines a custom external rotational axis.
 
 [**Work Object**]({{ site.baseurl }}{% link docs/Definitions/Work Object.md %})**:** Defines a work object.
+
+[**Load Data**]({{ site.baseurl }}{% link docs/Definitions/Load Data.md %})**:** Defines load data.
+
+[**Robot Kinematic Parameters**]({{ site.baseurl }}{% link docs/Definitions/Robot Kinematic Parameters.md %})**:** Defines the robot kinematic parameters.
+
+[**Get Axis Planes from Robot Kinematics Parameters**]({{ site.baseurl }}{% link docs/Definitions/Get Axis Planes from Robot Kinematics Parameters.md %})**:** Gets the robot axis planes from the given robot kinematics parameters.

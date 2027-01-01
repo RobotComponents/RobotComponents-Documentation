@@ -26,3 +26,7 @@ Definition Deconstructors are used to deconstruct [Definition]({{ site.baseurl }
 [**Deconstruct Robot Tool**]({{ site.baseurl }}{% link docs/Deconstruct/Definitions/Deconstruct Robot Tool.md %})**:** Deconstructs a Robot Tool parameter into its parameters.
 
 [**Deconstruct Work Object**]({{ site.baseurl }}{% link docs/Deconstruct/Definitions/Deconstruct Work Object.md %})**:** Deconstructs a Work Object parameter into its parameters.
+
+[**Deconstruct Load Data**]({{ site.baseurl }}{% link docs/Deconstruct/Definitions/Deconstruct Load Data.md %})**:** Deconstructs a [Load Data]({{ site.baseurl }}{% link docs/Parameters/Definitions/Load Data.md %}) into its parameters.
+
+[**Deconstruct Robot Kinematic Parameters**]({{ site.baseurl }}{% link docs/Deconstruct/Definitions/Deconstruct Robot Kinematic Parameters.md %})**:** Deconstructs [Robot Kinematic Parameters]({{ site.baseurl }}{% link docs/Parameters/Definitions/Robot Kinematic Parameters.md %}) into their parameters.

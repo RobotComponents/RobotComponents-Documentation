@@ -19,9 +19,11 @@ Deconstructs a [Move]({{ site.baseurl }}{% link docs/Parameters/Actions/Move.md 
 
 ## **Output Parameters**
 
-**Movement Type (MT):** Contains information on the movement type of the deconstructed move component.
+**Type (TY):** Contains the type of the deconstructed move component as an integer value. `0` for `MoveAbsJ`, `1` for `MoveL` and `2` for `MoveJ`.
 
-[**Target**]({{ site.baseurl }}{% link docs/Parameters/Actions/Target.md %}) **(T):** Contains the target of the deconstructed move component.
+[**Circular Point**]({{ site.baseurl }}{% link docs/Parameters/Actions/Robot Target.md %}) **(CP):** Contains the circular point of the deconstructed move component for `MoveC` instructions as a Robot Target.
+
+[**Target**]({{ site.baseurl }}{% link docs/Parameters/Actions/Target.md %}) **(TA):** Contains the target of the deconstructed move component.
 
 [**Speed Data**]({{ site.baseurl }}{% link docs/Parameters/Actions/Speed Data.md %}) **(SD):** Contains the [Speed Data]({{ site.baseurl }}{% link docs/Parameters/Actions/Speed Data.md %}) of the deconstructed move component.
 

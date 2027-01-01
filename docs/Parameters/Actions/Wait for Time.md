@@ -23,9 +23,11 @@ Contains the data of a **Wait for Time** instruction.
 
 **Cast <u>from</u>** a **Number parameter:** Construct a {{page.title}} parameter from a primitive Numer parameter.
 
-**Cast <u>to</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter. 
+**Cast <u>to</u>** an **[Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter:** Cast to the generic [Action]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) parameter.
 
-**Cast <u>to</u>** a **Number parameter:** Cast to the primitive Number parameter. The number defines the wait time of the Wait for Time instruction.  
+**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter.
+
+**Cast <u>to</u>** a **Number parameter:** Cast to the primitive Number parameter. The number defines the wait time of the Wait for Time instruction.
 
 ## **Transformation methods**
 

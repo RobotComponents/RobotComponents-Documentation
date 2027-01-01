@@ -36,6 +36,8 @@ Action Parameter components are used to maintain and store Data of [Code Generat
 
 [**External Joint Position**]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %})**:** Used to store the data of an **External Joint Position** declaration. 
 
+[**Configuration Data**]({{ site.baseurl }}{% link docs/Parameters/Actions/Configuration Data.md %})**:** Used to store the data of a **Configuration Data** declaration. 
+
 ### **Instructive Actions**
 
 [**Move**]({{ site.baseurl }}{% link docs/Parameters/Actions/Move.md %})**:** Used to store the data of a **Move** instruction. 
@@ -55,6 +57,16 @@ Action Parameter components are used to maintain and store Data of [Code Generat
 [**Wait for Analog Input**]({{ site.baseurl }}{% link docs/Parameters/Actions/Wait for Analog Input.md %})**:** Used to store the data of a **Wait for Analog Input** isntruction. 
 
 [**Wait for Digital Input**]({{ site.baseurl }}{% link docs/Parameters/Actions/Wait for Digital Input.md %})**:** Used to store the data of a **Wait for Digital Input** isntruction. 
+
+[**Acceleration Set**]({{ site.baseurl }}{% link docs/Parameters/Actions/Acceleration Set.md %})**:** Used to store the data of an **Acceleration Set** instruction. 
+
+[**Circle Path Mode**]({{ site.baseurl }}{% link docs/Parameters/Actions/Circle Path Mode.md %})**:** Used to store the data of a **Circle Path Mode** instruction. 
+
+[**Path Acceleration Limitation**]({{ site.baseurl }}{% link docs/Parameters/Actions/Path Acceleration Limitation.md %})**:** Used to store the data of a **Path Acceleration Limitation** instruction. 
+
+[**Pulse Digital Output**]({{ site.baseurl }}{% link docs/Parameters/Actions/Pulse Digital Output.md %})**:** Used to store the data of a **Pulse Digital Output** instruction. 
+
+[**Velocity Set**]({{ site.baseurl }}{% link docs/Parameters/Actions/Velocity Set.md %})**:** Used to store the data of a **Velocity Set** instruction. 
 
 ### **Multi Move Actions**
 

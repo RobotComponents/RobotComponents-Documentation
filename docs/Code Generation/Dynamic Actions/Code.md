@@ -15,7 +15,7 @@ has_toc: false
 
 ## **Input Parameters**
 
-**Text (T):** Defines the content of the code line based on a text value.
+**Code (C):** Defines the content of the code line based on a text value.
 
 **Type (T):** Defines the type of the code line. Use `0` for adding a code line as instruction in the RPAID program module. Use `1` for adding a code line as declaration in the RAPID program module. In case this input is left empty and an input is defined for the Text parameter, a value list will automatically be created. You can select `Instruction` or `Declaration` from the value list to define the desired Code Line type. 
 

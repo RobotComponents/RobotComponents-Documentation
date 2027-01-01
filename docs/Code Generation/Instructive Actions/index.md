@@ -33,3 +33,13 @@ grand_parent: Robot Components Categories
 [**Wait for Digital Input**]({{ site.baseurl }}{% link docs/Code Generation/Instructive Actions/Wait for Digital Input.md %})**:** Defines an instruction to wait for the signal of a Digital Input from the robot controller in RAPID code generation.
 
 [**Wait for Time**]({{ site.baseurl }}{% link docs/Code Generation/Instructive Actions/Wait for Time.md %})**:** Defines an instruction to wait a given amount of time between two other robot instructions in RAPID code generation.
+
+[**Acceleration Set**]({{ site.baseurl }}{% link docs/Code Generation/Instructive Actions/Acceleration Set.md %})**:** Defines an instruction to override the acceleration and deceleration values for RAPID code generation.
+
+[**Circle Path Mode**]({{ site.baseurl }}{% link docs/Code Generation/Instructive Actions/Circle Path Mode.md %})**:** Defines the Circle Path Mode for all following `MoveC` instructions in RAPID code generation.
+
+[**Path Acceleration Limitation**]({{ site.baseurl }}{% link docs/Code Generation/Instructive Actions/Path Acceleration Limitation.md %})**:** Defines an instruction to set or reset limitations on TCP acceleration and/or TCP deceleration along the movement path in RAPID code generation.
+
+[**Pulse Digital Output**]({{ site.baseurl }}{% link docs/Code Generation/Instructive Actions/Pulse Digital Output.md %})**:** Defines an instruction to pulse a digital output signal in RAPID code generation.
+
+[**Velocity Set**]({{ site.baseurl }}{% link docs/Code Generation/Instructive Actions/Velocity Set.md %})**:** Defines an instruction to override and limit the TCP speed in RAPID code generation.

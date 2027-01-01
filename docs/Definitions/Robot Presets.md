@@ -13,7 +13,7 @@ grand_parent: Robot Components Categories
 [**Definition**]({{ site.baseurl }}{% link docs/Definitions/index.md %})**:** 
 A collection of predefined ABB robot components.
 
-## **Inputs**
+## **Input Parameters**
 
 **Position Plane (PP):** Defines the position plane of the robot based on a plane. The position plane is the plane the robot is standing on.
 

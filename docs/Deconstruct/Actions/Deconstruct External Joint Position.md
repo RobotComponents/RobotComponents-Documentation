@@ -15,7 +15,7 @@ Deconstructs an [External Joint Position]({{ site.baseurl }}{% link docs/Paramet
 
 ## **Input Parameters**
 
-[**External Joint Position**]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) **(EJP):** Defines the [External Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) to be deconstructed.
+[**External Joint Position**]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) **(EJ):** Defines the [External Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) to be deconstructed.
 
 ## **Output Parameters**
 

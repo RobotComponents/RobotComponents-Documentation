@@ -11,7 +11,7 @@ has_toc: false
 
 ## **Description**
 
-[**Instructive Action**]({{ site.baseurl }}{% link docs/Code Generation/Instructive Actions/index.md %})**:** Defines an instruction to activate or deactivate linear configuration control for all following `MoveJ` move instructions.
+[**Instructive Action**]({{ site.baseurl }}{% link docs/Code Generation/Instructive Actions/index.md %})**:** Defines an instruction to activate or deactivate linear configuration control for all following `MoveL` move instructions.
 
 ## **Input Parameters**
 
@@ -19,7 +19,7 @@ has_toc: false
 
 ## **Output Parameters**
 
-[**Set Linear Configuration Control**]({{ site.baseurl }}{% link docs/Parameters/Actions/Set Linear Configuration Control.md %}) **(SJCC):** Contains an instruction to activate or deactivate linear configuration control for all following `MoveJ` move instructions.
+[**Linear Configuration Control**]({{ site.baseurl }}{% link docs/Parameters/Actions/Set Linear Configuration Control.md %}) **(LCC):** Contains an instruction to activate or deactivate linear configuration control for all following `MoveL` move instructions.
 
 ## **Usage**
 

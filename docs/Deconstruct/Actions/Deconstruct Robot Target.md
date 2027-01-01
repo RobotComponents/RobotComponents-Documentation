@@ -23,6 +23,6 @@ Deconstructs a [Robot Target]({{ site.baseurl }}{% link docs/Parameters/Actions/
 
 **Plane (P):** Contains the target plane of the deconstructed Robot Target.
 
-**Axis Configuration (AC):** Contains the axis configuration of the deconstructed Robot Target.
+[**Configuration Data**]({{ site.baseurl }}{% link docs/Parameters/Actions/Configuration Data.md %}) **(CD):** Contains the robot configuration of the deconstructed Robot Target as a Configuration Data.
 
 **[External Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) (EJ):** Contains the [External Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) of the deconstructed Robot Target.

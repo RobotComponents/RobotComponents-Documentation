@@ -29,8 +29,6 @@ Generates and displays the movement path for a defined robot based on a list of 
 
 **Animation Slider (AS):** Defines the current robot target which the Axis Values output is generated from based on a double input with range from 0 to 1. You can imagine this as sliding through the timeline of the animation.
 
-**Display Path (DP):** Displays and generates the robot movement path in Rhino if set to true.
-
 **Update (U):** Only if set to true, the robot movement path will be calculated. To increase improvement, only update the path when changes were made.
 
 ## **Output Parameters**
@@ -41,6 +39,10 @@ Generates and displays the movement path for a defined robot based on a list of 
 
 Through the right-click menu of the component the following variable output parameters can be added:
 
+[**Movement**]({{ site.baseurl }}{% link docs/Parameters/Actions/Move.md %}) **(M):** Contains the current move object.
+
+[**Movements**]({{ site.baseurl }}{% link docs/Parameters/Actions/Move.md %}) **(Ms):** Contains the move objects of the whole path as a list with move objects.
+
 **Robot End Plane (EP):** Contains the current robot end plane (TCP). 
 
 **Robot End Planes (EPs):** Contains the robot end planes (TCPs) of the whole path as a list with planes. 
@@ -49,11 +51,19 @@ Through the right-click menu of the component the following variable output para
 
 **[Robot Joint Positions]({{ site.baseurl }}{% link docs/Parameters/Actions/Robot Joint Position.md %}) (RJs):** Contains the [Robot Joint Positions]({{ site.baseurl }}{% link docs/Parameters/Actions/Robot Joint Position.md %}) of the whole path as a list with [Robot Joint Positions]({{ site.baseurl }}{% link docs/Parameters/Actions/Robot Joint Position.md %}).
 
+[**Configuration Data**]({{ site.baseurl }}{% link docs/Parameters/Actions/Configuration Data.md %}) **(CD):** Contains the current Configuration Data.
+
+[**Configurations Datas**]({{ site.baseurl }}{% link docs/Parameters/Actions/Configuration Data.md %}) **(CDs):** Contains the Configuration Datas of the whole path as a list with [Configuration Datas]({{ site.baseurl }}{% link docs/Parameters/Actions/Configuration Data.md %}).
+
 **External Axis Planes (EAP):** Contains a list with the current posed external axis planes.
 
 **[External Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) (EJ):** Contains the current [External Joint Position]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}).
 
-**[External Joint Positions]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) (EJ):** Contains the [External Joint Positions]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) of the whole path as a listh with [External Joint Positions]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %})
+**[External Joint Positions]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) (EJs):** Contains the [External Joint Positions]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}) of the whole path as a list with [External Joint Positions]({{ site.baseurl }}{% link docs/Parameters/Actions/External Joint Position.md %}).
+
+**Time (T):** Contains an estimation of the program time in minutes.
+
+**Posed Meshes (PM):** Contains the posed robot and external axis meshes.
 
 **Error Messages (E):** Contains all the error and warning messages that were collected during the path generation. 
 

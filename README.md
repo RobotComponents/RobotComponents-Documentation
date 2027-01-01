@@ -39,9 +39,13 @@ Robot Components is an open-source project that was initiated by the chair of [E
 
 We forked the theme from [Just The Docs](https://github.com/pmarsceill/just-the-docs). The theme is available as open source under the terms of the [MIT License](http://opensource.org/licenses/MIT). See below for the license of the content of the documentation website. 
 
+## AI assistance
+
+Since the end of 2026, parts of this project are developed, tested, and/or reviewed with assitance of [Mistral AI](https://mistral.ai/).
+
 ## License
 Copyright (c) 2018-2020 EDEK Uni Kassel\
-Copyright (c) 2020-2024 Arjen Deetman
+Copyright (c) 2020-2027 Arjen Deetman
 
 Robot Components is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License version 3.0 as published by the Free Software Foundation. 
 

@@ -23,11 +23,15 @@ Computes the position of the end-effector of a defined ABB robot based on a set 
 
 ## **Output Parameters**
 
-**Posed Meshes (PM):** Contains the posed robot and external axis meshes.
-
 **End Plane (EP):** Contains the posed robot's tool center point plane.
 
 **External Axis Planes (EAP):** Contains a list with all posed external axis planes.
+
+## **Variable Output Parameters**
+
+Through the right-click menu of the component the following variable output parameters can be added:
+
+**Posed Meshes (PM):** Contains the posed robot and external axis meshes.
 
 ## **Menu Items**
 

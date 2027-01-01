@@ -36,3 +36,12 @@ Group a set of Actions.
 [**Ungroup Actions**]({{ site.baseurl }}{% link docs/Utility/Ungroup Actions.md %})**:**
 Ungroup a set of Actions.
 
+[**Check Variable Names**]({{ site.baseurl }}{% link docs/Utility/Check Variable Names.md %})**:**
+Sets if the variable names should be checked for duplicates throughout this Grasshopper document.
+
+[**Get Object Manager**]({{ site.baseurl }}{% link docs/Utility/Get Object Manager.md %})**:**
+Gets the Robot Components object manager of this Grasshopper document.
+
+[**Info**]({{ site.baseurl }}{% link docs/Utility/Info.md %})**:**
+Gives info about the plugin.
+

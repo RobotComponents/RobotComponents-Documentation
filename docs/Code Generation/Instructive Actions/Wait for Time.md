@@ -16,6 +16,8 @@ Defines an instruction to wait a given amount of time between two other RAPID in
 
 ## **Input Parameters**
 
+**In Position (P):** Specifies whether or not the mechanical units must have come to a standstill before the wait time starts based on a boolean value.
+
 **Duration (D):** Defines the duration in seconds based on a number value.
 
 ## **Output Parameters**
