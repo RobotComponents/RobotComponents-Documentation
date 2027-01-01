@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Robot Tool Calibration
-nav_order: 2
-parent: Utility Components
-grand_parent: Robot Components Categories
+nav_order: 3
+parent: Calibration
+grand_parent: Utility Components
 ---
 
 # **{{page.title}}**

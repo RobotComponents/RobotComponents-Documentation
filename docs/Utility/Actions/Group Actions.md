@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Group Actions
-nav_order: 3
-parent: Utility Components
-grand_parent: Robot Components Categories
+nav_order: 1
+parent: Actions
+grand_parent: Utility Components
 ---
 
 # **{{page.title}}**

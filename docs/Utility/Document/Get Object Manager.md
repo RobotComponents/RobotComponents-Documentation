@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Get Object Manager
-nav_order: 11
-parent: Utility Components
-grand_parent: Robot Components Categories
+nav_order: 2
+parent: Document
+grand_parent: Utility Components
 has_toc: false
 ---
 

@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Info
-nav_order: 12
-parent: Utility Components
-grand_parent: Robot Components Categories
+nav_order: 1
+parent: Info
+grand_parent: Utility Components
 has_toc: false
 ---
 

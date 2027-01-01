@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Check Variable Names
-nav_order: 10
-parent: Utility Components
-grand_parent: Robot Components Categories
+nav_order: 1
+parent: Document
+grand_parent: Utility Components
 has_toc: false
 ---
 

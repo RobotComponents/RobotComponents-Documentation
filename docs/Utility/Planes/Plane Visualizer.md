@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Plane Visualizer
-nav_order: 1
-parent: Utility Components
-grand_parent: Robot Components Categories
+nav_order: 3
+parent: Planes
+grand_parent: Utility Components
 ---
 
 # **{{page.title}}**

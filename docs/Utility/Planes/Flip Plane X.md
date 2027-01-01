@@ -2,8 +2,8 @@
 layout: default
 title: Flip Plane X
 nav_order: 1
-parent: Utility Components
-grand_parent: Robot Components Categories
+parent: Planes
+grand_parent: Utility Components
 ---
 
 # **{{page.title}}**

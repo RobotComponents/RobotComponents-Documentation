@@ -14,34 +14,13 @@ Utility components support other component categories with extra functionality.
 
 ## **Components**
 
-[**Flip Plane X**]({{ site.baseurl }}{% link docs/Utility/Flip Plane X.md %})**:** Flips a plane by setting its x-Axis negativ. Useful for Action: Target creation.
+[**Planes**]({{ site.baseurl }}{% link docs/Utility/Planes/index.md %})**:** Used to flip and visualize planes.
 
-[**Flip Plane Y**]({{ site.baseurl }}{% link docs/Utility/Flip Plane Y.md %})**:** Flips a plane by setting its y-Axis negativ. Useful for Action: Target creation.
+[**Calibration**]({{ site.baseurl }}{% link docs/Utility/Calibration/index.md %})**:** Used to convert planes to quaternion values and vice versa, and to calculate the robot tool center point (TCP) from given joint positions.
 
-[**Plane Visualizer**]({{ site.baseurl }}{% link docs/Utility/Plane Visualizer.md %})**:**
-Visualizes the orientation vectors of a plane.
+[**Actions**]({{ site.baseurl }}{% link docs/Utility/Actions/index.md %})**:** Used to group and ungroup a set of Actions.
 
-[**Plane to Quaternion**]({{ site.baseurl }}{% link docs/Utility/Plane to Quarternion.md %})**:**
-Converts a plane to a quarternion.
+[**Document**]({{ site.baseurl }}{% link docs/Utility/Document/index.md %})**:** Used to manage this Grasshopper document, for example to check the RAPID variable names for duplicates or to get the object manager.
 
-[**Quaternion to Plane**]({{ site.baseurl }}{% link docs/Utility/Quaternion to Plane.md %})**:**
-Converts a quarternion to a plane.
-
-[**Robot Tool Calibration**]({{ site.baseurl }}{% link docs/Utility/Robot Tool Calibration.md %})**:**
-Calculates the tool center point (TCP) based on given joint positions.
-
-[**Group Actions**]({{ site.baseurl }}{% link docs/Utility/Group Actions.md %})**:**
-Group a set of Actions.
-
-[**Ungroup Actions**]({{ site.baseurl }}{% link docs/Utility/Ungroup Actions.md %})**:**
-Ungroup a set of Actions.
-
-[**Check Variable Names**]({{ site.baseurl }}{% link docs/Utility/Check Variable Names.md %})**:**
-Sets if the variable names should be checked for duplicates throughout this Grasshopper document.
-
-[**Get Object Manager**]({{ site.baseurl }}{% link docs/Utility/Get Object Manager.md %})**:**
-Gets the Robot Components object manager of this Grasshopper document.
-
-[**Info**]({{ site.baseurl }}{% link docs/Utility/Info.md %})**:**
-Gives info about the plugin.
+[**Info**]({{ site.baseurl }}{% link docs/Utility/Info/index.md %})**:** Used to get info about the plugin.
 

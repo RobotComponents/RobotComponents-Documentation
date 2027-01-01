@@ -15,11 +15,11 @@ Contains the data of any [Action Group]({{ site.baseurl }}{% link docs/Parameter
 
 ## **Constructors**
 
-[**Group Actions**]({{ site.baseurl }}{% link docs/Utility/Group Actions.md %})
+[**Group Actions**]({{ site.baseurl }}{% link docs/Utility/Actions/Group Actions.md %})
 
 ## **Deconstructors**
 
-[**Ungroup Actions**]({{ site.baseurl }}{% link docs/Utility/Ungroup Actions.md %})
+[**Ungroup Actions**]({{ site.baseurl }}{% link docs/Utility/Actions/Ungroup Actions.md %})
 
 ## **Casting methods**
 

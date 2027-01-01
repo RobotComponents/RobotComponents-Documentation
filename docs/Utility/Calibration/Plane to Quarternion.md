@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Plane to Quaternion
-nav_order: 2
-parent: Utility Components
-grand_parent: Robot Components Categories
+nav_order: 1
+parent: Calibration
+grand_parent: Utility Components
 ---
 
 # **{{page.title}}**
