@@ -40,27 +40,27 @@ Contains the data of a **Move** instruction.
 
 **Cast <u>to</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **[External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) parameter:** Cast to the External Joint Position parameter that is definied for the Target of this move instruction.
+**Cast <u>to</u>** a **[External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) parameter:** Cast to the External Joint Position parameter that is defined for the Target of this move instruction.
 
-**Cast <u>to</u>** a **[Joint Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) parameter:** Cast to the Joint Target parameter that is definied for this move instruction. This is only possible if a Joint Target was used to construct the Move parameter.
+**Cast <u>to</u>** a **[Joint Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) parameter:** Cast to the Joint Target parameter that is defined for this move instruction. This is only possible if a Joint Target was used to construct the Move parameter.
 
 **Cast <u>to</u>** a **Plane parameter:** Cast to the Plane parameter. Defines the target plane in the world coordinate system. In case an External Axis is attached to the work object, the position and orientation  are defined for external axis values set to zero.
 
 **Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. Defines the position of the target plane in the world coordinate system. In case an External Axis is attached to the work object, the position is defined for external axis values set to zero.
 
-**Cast <u>to</u>** a **[Robot Target]({{ '/reference/Parameters/Actions/Declarations/Robot Target/' | relative_url }}) parameter:** Cast to the Robot Target parameter that is definied for this move instruction. This is only possible if a Robot Target was used to construct the Move parameter.
+**Cast <u>to</u>** a **[Robot Target]({{ '/reference/Parameters/Actions/Declarations/Robot Target/' | relative_url }}) parameter:** Cast to the Robot Target parameter that is defined for this move instruction. This is only possible if a Robot Target was used to construct the Move parameter.
 
-**Cast <u>to</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Cast to the Robot Tool parameter that is definied for this move instruction.
+**Cast <u>to</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Cast to the Robot Tool parameter that is defined for this move instruction.
 
-**Cast <u>to</u>** a **[Set Digital Output]({{ '/reference/Parameters/Actions/Instructions/Set Digital Output/' | relative_url }}) parameter:** Cast to the Set Digital Output parameter that is definied for this move instruction.
+**Cast <u>to</u>** a **[Set Digital Output]({{ '/reference/Parameters/Actions/Instructions/Set Digital Output/' | relative_url }}) parameter:** Cast to the Set Digital Output parameter that is defined for this move instruction.
 
-**Cast <u>to</u>** a **[Speed Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) parameter:** Cast to the Speed Data parameter that is definied for this move instruction.
+**Cast <u>to</u>** a **[Speed Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) parameter:** Cast to the Speed Data parameter that is defined for this move instruction.
 
-**Cast <u>to</u>** a **[Target]({{ '/reference/Parameters/Actions/Declarations/Target/' | relative_url }}) parameter:** Cast to the Target parameter that is definied for this move instruction.
+**Cast <u>to</u>** a **[Target]({{ '/reference/Parameters/Actions/Declarations/Target/' | relative_url }}) parameter:** Cast to the Target parameter that is defined for this move instruction.
 
-**Cast <u>to</u>** a **[Work Object]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) parameter:** Cast to the Work Object parameter that is definied for this move instruction.
+**Cast <u>to</u>** a **[Work Object]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) parameter:** Cast to the Work Object parameter that is defined for this move instruction.
 
-**Cast <u>to</u>** a **[Zone Data]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) parameter:** Cast to the Zone Data parameter that is definied for this move instruction.
+**Cast <u>to</u>** a **[Zone Data]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) parameter:** Cast to the Zone Data parameter that is defined for this move instruction.
 
 ## **Transformation methods**
 

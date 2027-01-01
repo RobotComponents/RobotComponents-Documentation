@@ -42,9 +42,9 @@ Contains the data of an **External Axis**.
 
 **Cast <u>to</u>** an **External Rotational Axis parameter:** Casts to the External Rotational Axis parameter. This is only possible if the {{page.title}} parameter was constructed from an External Rotational Axis parameter.
 
-**Cast <u>to</u>** a **Domain parameter:** Cast to the Domain parameter. Defines the axis limit of the {{page.title}}.
+**Cast <u>to</u>** an **Interval parameter:** Cast to the Interval parameter. Defines the axis limits of the {{page.title}}.
 
-**Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter.
+**Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter. Casts the {{page.title}} itself to a Mechanical Unit parameter (an external axis is a mechanical unit).
 
 **Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines if the logic number of the {{page.title}}.
 

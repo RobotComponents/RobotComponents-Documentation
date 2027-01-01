@@ -32,17 +32,17 @@ Contains the data of a **Robot Tool**.
 
 ### **Cast to**
 
-**Cast <u>to</u>** a **Load Data parameter:** Cast to the Load Data parameter.
+**Cast <u>to</u>** a **Load Data parameter:** Cast to the Load Data parameter. Defines the Load Data (mass data) of the Robot Tool.
 
 **Cast <u>to</u>** a **Mesh parameter:** Cast to the Mesh parameter. Defines the joined Mesh of the defined Robot Tool.
 
 **Cast <u>to</u>** a **Plane parameter:** Cast to the Plane parameter. Defines the tool center plane of the Robot Tool.
 
-**Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter.
+**Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. Defines the tool center point of the Robot Tool (the origin of the tool center plane).
 
-**Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter.
+**Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter. Defines the tool orientation of the Robot Tool as the z-axis of the tool center plane (the tool approach direction).
 
-**Cast <u>to</u>** a **[Override Robot Tool]({{ '/reference/Parameters/Actions/Instructions/Override Robot Tool/' | relative_url }}) parameter:** Cast to the Override Robot Tool parameter.
+**Cast <u>to</u>** a **[Override Robot Tool]({{ '/reference/Parameters/Actions/Instructions/Override Robot Tool/' | relative_url }}) parameter:** Cast to the Override Robot Tool parameter that uses this Robot Tool.
 
 ## **Transformation methods**
 

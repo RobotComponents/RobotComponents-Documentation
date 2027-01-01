@@ -30,9 +30,9 @@ This parameter has no deconstructors.
 
 **Cast <u>to</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter.
+**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines if the robot waits in position before continuing with the next instruction (true) or not (false).
 
-**Cast <u>to</u>** a **Number parameter:** Cast to the primitive Number parameter. The number defines the wait time of the Wait for Time instruction.
+**Cast <u>to</u>** a **Number parameter:** Cast to the primitive Number parameter. Defines the wait time (duration) in seconds.
 
 ## **Transformation methods**
 

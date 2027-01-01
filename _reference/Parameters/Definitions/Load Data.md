@@ -28,11 +28,11 @@ Contains the data of a **Load Data**.
 
 ### **Cast to**
 
-**Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter.
+**Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines the mass of the load in kg.
 
-**Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter.
+**Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. Defines the center of gravity of the load.
 
-**Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter.
+**Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter. Defines the inertial moments of the load.
 
 ## **Transformation methods**
 

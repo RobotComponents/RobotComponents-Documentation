@@ -30,9 +30,9 @@ Contains the data of an **External Rotational Axis**.
 
 **Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines if the {{page.title}} moves a robot.
 
-**Cast <u>to</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Cast to the External Axis parameter.
+**Cast <u>to</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Cast to the generic External Axis parameter.
 
-**Cast <u>to</u>** a **Domain parameter:** Cast to the Domain parameter. Defines the axis limit of the {{page.title}}.
+**Cast <u>to</u>** an **Interval parameter:** Cast to the Interval parameter. Defines the axis limits of the {{page.title}}.
 
 **Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines if the logic number of the {{page.title}}.
 
@@ -42,7 +42,7 @@ Contains the data of an **External Rotational Axis**.
 
 **Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter. Defines the movement direction of the {{page.title}}.
 
-**Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter.
+**Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter. Casts the {{page.title}} itself to a Mechanical Unit parameter (an external axis is a mechanical unit).
 
 ## **Transformation methods**
 

@@ -38,17 +38,17 @@ Contains the data of a **Robot Target** declaration.
 
 **Cast <u>to</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **Configuration Data parameter:** Cast to the Configuration Data parameter.
+**Cast <u>to</u>** a **Configuration Data parameter:** Cast to the Configuration Data parameter that is defined for this Robot Target.
 
-**Cast <u>to</u>** an **[External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) parameter:** Cast to the External Joint Position parameter that is definied for this Robot Target declaration.
+**Cast <u>to</u>** an **[External Joint Position]({{ '/reference/Parameters/Actions/Declarations/External Joint Position/' | relative_url }}) parameter:** Cast to the External Joint Position parameter that is defined for this Robot Target declaration.
 
 **Cast <u>to</u>** a **Plane parameter:** Cast to the Plane parameter. This plane defines the target plane in the work object coordinate system.
 
-**Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. This is point defines the coordinates of the target position in the work object coordinate system.
+**Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. This point defines the coordinates of the target position in the work object coordinate system.
 
 **Cast <u>to</u>** a **[Target]({{ '/reference/Parameters/Actions/Declarations/Target/' | relative_url }}) parameter:** Cast to the generic [Target]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Cast to the Move parameter.
+**Cast <u>to</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Cast to the Move parameter that uses this Robot Target as target.
 
 ## **Transformation methods**
 

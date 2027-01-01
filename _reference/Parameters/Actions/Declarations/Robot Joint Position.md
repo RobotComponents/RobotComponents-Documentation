@@ -32,11 +32,11 @@ Contains the data of a **Robot Joint Position** declaration.
 
 **Cast <u>to</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **[Joint Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) parameter:** Cast to the Joint Target parameter.
+**Cast <u>to</u>** a **[Joint Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) parameter:** Cast to the Joint Target parameter that contains this Robot Joint Position.
 
-**Cast <u>to</u>** a **[Target]({{ '/reference/Parameters/Actions/Declarations/Target/' | relative_url }}) parameter:** Cast to the Target parameter.
+**Cast <u>to</u>** a **[Target]({{ '/reference/Parameters/Actions/Declarations/Target/' | relative_url }}) parameter:** Cast to the Target parameter that contains this Robot Joint Position.
 
-**Cast <u>to</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Cast to the Move parameter.
+**Cast <u>to</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Cast to the Move parameter that uses this Robot Joint Position as target.
 
 ## **Transformation methods**
 

@@ -36,9 +36,9 @@ Contains the data of a **Configuration Data** declaration.
 
 **Cast <u>to</u>** a **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **Integer parameter:** Cast to the Integer parameter.
+**Cast <u>to</u>** a **Integer parameter:** Cast to the Integer parameter. Defines the robot configuration value (cfx) of the Configuration Data.
 
-**Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter.
+**Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines the robot configuration value (cfx) of the Configuration Data.
 
 ## **Transformation methods**
 

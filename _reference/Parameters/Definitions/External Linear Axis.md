@@ -32,9 +32,9 @@ Contains the data of an **External Linear Axis**.
 
 **Cast <u>to</u>** a **Curve parameter:** Cast to the Curve parameter. This curves defines the movement direction of the External Linear Axis. The curve goes through the origin of the attachment plane and has a domain that is equal to the axis limit. The length of the domain is equal to the length of the curve.
 
-**Cast <u>to</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Cast to the External Axis parameter.
+**Cast <u>to</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Cast to the generic External Axis parameter.
 
-**Cast <u>to</u>** a **Domain parameter:** Cast to the Domain parameter. Defines the axis limit of the {{page.title}}.
+**Cast <u>to</u>** an **Interval parameter:** Cast to the Interval parameter. Defines the axis limits of the {{page.title}}.
 
 **Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines if the logic number of the {{page.title}}.
 
@@ -44,7 +44,7 @@ Contains the data of an **External Linear Axis**.
 
 **Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter. Defines the rotation axis of the {{page.title}}.
 
-**Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter.
+**Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter. Casts the {{page.title}} itself to a Mechanical Unit parameter (an external axis is a mechanical unit).
 
 ## **Transformation methods**
 

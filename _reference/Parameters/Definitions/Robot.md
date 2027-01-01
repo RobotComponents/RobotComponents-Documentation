@@ -26,11 +26,11 @@ Contains the data of a **Robot**.
 
 ### **Cast to**
 
-**Cast <u>to</u>** a **Robot Kinematic Parameters parameter:** Cast to the Robot Kinematic Parameters parameter.
+**Cast <u>to</u>** a **Robot Kinematic Parameters parameter:** Cast to the Robot Kinematic Parameters parameter. Defines the kinematic parameters of the robot.
 
 **Cast <u>to</u>** a **Robot Tool parameter:** Cast to the Robot Tool parameter. Defines the Robot Tool that is attached to the robot.
 
-**Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter.
+**Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter. Casts the robot itself to a Mechanical Unit parameter (a robot is a mechanical unit).
 
 ## **Transformation methods**
 

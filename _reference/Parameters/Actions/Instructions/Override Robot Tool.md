@@ -30,7 +30,7 @@ This parameter has no deconstructors.
 
 **Cast <u>to</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Cast to the Robot Tool parameter that is definied for this Override Robot Tool instruction.
+**Cast <u>to</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Cast to the Robot Tool parameter that is defined for this Override Robot Tool instruction.
 
 ## **Transformation methods**
 

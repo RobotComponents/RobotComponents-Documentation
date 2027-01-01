@@ -40,7 +40,7 @@ Contains the data of a **Mechanical Unit**.
 
 ### **Cast to**
 
-**Cast <u>to</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Cast to the External Axis parameter.
+**Cast <u>to</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Cast to the External Axis parameter. Casts the mechanical unit itself to an External Axis parameter. This is only possible if the mechanical unit is an external axis.
 
 **Cast <u>to</u>** an **External Linear Axis parameter:** Cast to the External Linear Axis parameter. This is only possible if the {{page.title}} parameter was constructed from an External Linear Axis parameter.
 
