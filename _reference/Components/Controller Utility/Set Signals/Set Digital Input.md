@@ -14,6 +14,7 @@ Changes the state of a defined digital input from an ABB robot controller in Rea
 
 **Note**: The Access Levels of the defined digital input needs to be set to “all” in the robot controller for this component to work.
 
+**Note:** This component uses the ABB PC SDK.
 ## **Input Parameters**
 
 [**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Defines the ABB robot controller that is connected to. A virtual or real ABB robot controller can be defined by using the [Get Controller]({{ '/reference/Components/Controller Utility/Controller/Get Controller/' | relative_url }}) component.

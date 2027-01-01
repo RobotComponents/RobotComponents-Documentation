@@ -12,6 +12,7 @@ grand_parent: Controller Utility Components
 [**Get Signals**]({{ '/reference/Components/Controller Utility/Get Signals/index/' | relative_url }})**:** 
 Gets the signal of a defined digital output from an ABB robot controller.
 
+**Note:** This component uses the ABB PC SDK.
 ## **Input Parameters**
 
 [**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Defines the ABB robot controller that is connected to. A virtual or real ABB robot controller can be defined by using the [Get Controller]({{ '/reference/Components/Controller Utility/Controller/Get Controller/' | relative_url }}) component.

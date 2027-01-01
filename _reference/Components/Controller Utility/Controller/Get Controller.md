@@ -12,6 +12,7 @@ grand_parent: Controller Utility Components
 [**Controller**]({{ '/reference/Components/Controller Utility/Controller/index/' | relative_url }})**:** 
 Connects to a real or virtual ABB robot controller and extracts data from it.
 
+**Note:** This component uses the ABB PC SDK.
 ## **Input Parameters**
 
 **Update (U):** Defines if the connection to the ABB robot controller will be constantly updated based on a boolean value. This is needed for real-time communication.
