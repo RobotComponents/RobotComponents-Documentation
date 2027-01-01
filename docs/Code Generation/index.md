@@ -14,7 +14,7 @@ Code Generation components are used to create the RAPID program and system modul
 
 The RAPID program module contains the robot instructions such as target definitions, movement behavior etc. More information on that topic can be found in the [Introduction to RAPID manual](http://dl.icdst.org/pdfs/files3/db9fddeb58803077290aa2538c54333d.pdf) or in the [Technical Reference Manual](https://library.e.abb.com/public/688894b98123f87bc1257cc50044e809/Technical%20reference%20manual_RAPID_3HAC16581-1_revJ_en.pdf) of ABB Robotics. 
 
-The RAPID program module can be copied manually from the [RAPID Generator]({{ site.baseurl }}{% link docs/Code Generation/RAPID Generator.md %}) component output to the controller or uploaded and run by using the [Remote Connection]({{ site.baseurl }}{% link docs/Controller Utility/Remote Connection.md %}) component from the [Controller Utility]({{ site.baseurl }}{% link docs/Controller Utility/index.md %}) category. 
+The RAPID program module can be copied manually from the [RAPID Generator]({{ site.baseurl }}{% link docs/Code Generation/RAPID Generator.md %}) component output to the controller or uploaded and run directly on the controller by using the [Run Programs]({{ site.baseurl }}{% link docs/Controller Utility/Run Programs/index.md %}) components from the [Controller Utility]({{ site.baseurl }}{% link docs/Controller Utility/index.md %}) category. 
 
 ## **Components**
 

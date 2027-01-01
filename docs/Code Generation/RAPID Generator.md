@@ -60,4 +60,4 @@ Through the right-click menu of the component the following options are availabl
 
 ## **Usage**
 
-[**Code Generation**]({{ site.baseurl }}{% link docs/Code Generation/index.md %})**:** The generated RAPID program and system modules can be sent to a virtual or real ABB robot controller by copying the code manually or by using the [Remote Connection]({{ site.baseurl }}{% link docs/Controller Utility/Remote Connection.md %}) component from the [Controller Utility]({{ site.baseurl }}{% link docs/Controller Utility/index.md %}).
+[**Code Generation**]({{ site.baseurl }}{% link docs/Code Generation/index.md %})**:** The generated RAPID program and system modules can be sent to a virtual or real ABB robot controller by copying the code manually or by using the [Run Programs]({{ site.baseurl }}{% link docs/Controller Utility/Run Programs/index.md %}) components from the [Controller Utility]({{ site.baseurl }}{% link docs/Controller Utility/index.md %}).

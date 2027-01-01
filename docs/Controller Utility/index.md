@@ -15,7 +15,6 @@ Controller Utility components are used to build up a real-time connection to a v
 
 The [**Get Controller**]({{ site.baseurl }}{% link docs/Controller Utility/Controller/Get Controller.md %}) component can be used to easily build up and define a connection to an available virtual or real ABB robot controller. 
 Different pieces of information can then be extracted and updated using other components from this category. 
-Also, the [**Remote Connection**]({{ site.baseurl }}{% link docs/Controller Utility/Remote Connection.md %}) component can be used to establish a remote connection with the defined controller which enables the user to upload an run RAPID code instantaneously.
 
 ## **Components**
 
@@ -32,9 +31,3 @@ Also, the [**Remote Connection**]({{ site.baseurl }}{% link docs/Controller Util
 [**Set Signals**]({{ site.baseurl }}{% link docs/Controller Utility/Set Signals/index.md %})**:** Used to set the value of a defined analog or digital input or output of the ABB robot controller.
 
 [**Read Domains**]({{ site.baseurl }}{% link docs/Controller Utility/Read Domains/index.md %})**:** Used to extract data from the configuration domain or RAPID domain of a real or virtual ABB robot controller.
-
-[**Remote Connection**]({{ site.baseurl }}{% link docs/Controller Utility/Remote Connection.md %})**:** Establishes a remote connection with the controller to upload an run RAPID code directly on a virtual or real ABB robot controller.
-
-[**Get Axis Values**]({{ site.baseurl }}{% link docs/Controller Utility/Get Axis Values.md %})**:** Get the current robot axis values from the ABB robot controller.
-
-[**Get Plane**]({{ site.baseurl }}{% link docs/Controller Utility/Get Plane.md %})**:** Gets the position of a mechanical unit from the defined ABB robot controller.
