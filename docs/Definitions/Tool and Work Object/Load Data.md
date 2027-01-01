@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Load Data
-nav_order: 10
-parent: Definition Components
-grand_parent: Robot Components Categories
+nav_order: 1
+parent: Tool and Work Object
+grand_parent: Definition Components
 has_toc: false
 ---
 

@@ -15,7 +15,7 @@ Contains the data of a **Robot**.
 
 ## **Constructors**
 
-[**Robot**]({{ site.baseurl }}{% link docs/Definitions/Robot.md %})
+[**Robot**]({{ site.baseurl }}{% link docs/Definitions/Robots/Robot.md %})
 
 ## **Deconstructors**
 

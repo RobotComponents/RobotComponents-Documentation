@@ -15,7 +15,7 @@ Contains the data of a **Load Data**.
 
 ## **Constructors**
 
-[**Load Data**]({{ site.baseurl }}{% link docs/Definitions/Load Data.md %})
+[**Load Data**]({{ site.baseurl }}{% link docs/Definitions/Tool and Work Object/Load Data.md %})
 
 ## **Deconstructors**
 

@@ -15,11 +15,11 @@ Contains the data of a **Mechanical Unit**.
 
 ## **Constructors**
 
-[**Robot**]({{ site.baseurl }}{% link docs/Definitions/Robot.md %})
+[**Robot**]({{ site.baseurl }}{% link docs/Definitions/Robots/Robot.md %})
 
-[**External Linear Axis**]({{ site.baseurl }}{% link docs/Definitions/External Linear Axis.md %})
+[**External Linear Axis**]({{ site.baseurl }}{% link docs/Definitions/External Axes/External Linear Axis.md %})
 
-[**External Rotational Axis**]({{ site.baseurl }}{% link docs/Definitions/External Rotational Axis.md %})
+[**External Rotational Axis**]({{ site.baseurl }}{% link docs/Definitions/External Axes/External Rotational Axis.md %})
 
 ## **Deconstructors**
 

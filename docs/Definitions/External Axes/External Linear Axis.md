@@ -1,9 +1,9 @@
 ---
 layout: default
 title: External Linear Axis
-nav_order: 6
-parent: Definition Components
-grand_parent: Robot Components Categories
+nav_order: 1
+parent: External Axes
+grand_parent: Definition Components
 ---
 
 # **{{page.title}}**
@@ -43,4 +43,4 @@ Through the right-click menu of the component the following variable input param
 
 **Note:** You can use the Quarternion to Plane component to define the attachement plane from the Base Frame data that is defined in controller configuration. The position and orientation of the attachment plane has to match with the Base Frame that is defined in the configuration file of the virtual or physical controller. 
 
-[**Definitions**]({{ site.baseurl }}{% link docs/Definitions/index.md %})**:** Plug the External Linear Axis output parameter of this component into the External Linear Axis input parameter of a [Robot]({{ site.baseurl }}{% link docs/Definitions/Robot.md %}) component. The robot will be attached to the External Linear Axis.
+[**Definitions**]({{ site.baseurl }}{% link docs/Definitions/index.md %})**:** Plug the External Linear Axis output parameter of this component into the External Linear Axis input parameter of a [Robot]({{ site.baseurl }}{% link docs/Definitions/Robots/Robot.md %}) component. The robot will be attached to the External Linear Axis.

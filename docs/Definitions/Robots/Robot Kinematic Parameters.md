@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Robot Kinematic Parameters
-nav_order: 11
-parent: Definition Components
-grand_parent: Robot Components Categories
+nav_order: 3
+parent: Robots
+grand_parent: Definition Components
 has_toc: false
 ---
 

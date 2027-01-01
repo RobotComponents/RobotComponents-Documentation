@@ -15,7 +15,7 @@ Contains the data of the **Robot Kinematic Parameters**.
 
 ## **Constructors**
 
-[**Robot Kinematic Parameters**]({{ site.baseurl }}{% link docs/Definitions/Robot Kinematic Parameters.md %})
+[**Robot Kinematic Parameters**]({{ site.baseurl }}{% link docs/Definitions/Robots/Robot Kinematic Parameters.md %})
 
 ## **Deconstructors**
 

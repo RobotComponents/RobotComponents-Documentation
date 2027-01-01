@@ -15,7 +15,7 @@ Contains the data of a **Robot Tool**.
 
 ## **Constructors**
 
-[**Robot Tool**]({{ site.baseurl }}{% link docs/Definitions/Robot Tool.md %})
+[**Robot Tool**]({{ site.baseurl }}{% link docs/Definitions/Tool and Work Object/Robot Tool.md %})
 
 ## **Deconstructors**
 

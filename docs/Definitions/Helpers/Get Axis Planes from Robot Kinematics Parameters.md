@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Get Axis Planes from Robot Kinematics Parameters
-nav_order: 9
-parent: Definition Components
-grand_parent: Robot Components Categories
+nav_order: 1
+parent: Helpers
+grand_parent: Definition Components
 has_toc: false
 ---
 

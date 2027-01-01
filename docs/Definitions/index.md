@@ -14,20 +14,10 @@ Definition components are used for [Code Generation]({{ site.baseurl }}{% link d
 
 ## **Components**
 
-[**Robot**]({{ site.baseurl }}{% link docs/Definitions/Robot.md %})**:** Defines a custom robot.
+[**Robots**]({{ site.baseurl }}{% link docs/Definitions/Robots/index.md %})**:** Used to define robots, robot presets and the robot kinematic parameters.
 
-[**Robot Presets**]({{ site.baseurl }}{% link docs/Definitions/Robot Presets.md %})**:** A collection of predefined ABB robot components.
+[**External Axes**]({{ site.baseurl }}{% link docs/Definitions/External Axes/index.md %})**:** Used to define custom external axes.
 
-[**Robot Tool**]({{ site.baseurl }}{% link docs/Definitions/Robot Tool.md %})**:** Defines a robot tool based on attachment and end-effector planes.
+[**Tool and Work Object**]({{ site.baseurl }}{% link docs/Definitions/Tool and Work Object/index.md %})**:** Used to define the robot tool, work object and load data.
 
-[**External Linear Axis**]({{ site.baseurl }}{% link docs/Definitions/External Linear Axis.md %})**:** Defines a custom external linear axis.
-
-[**External Rotational Axis**]({{ site.baseurl }}{% link docs/Definitions/External Rotational Axis.md %})**:** Defines a custom external rotational axis.
-
-[**Work Object**]({{ site.baseurl }}{% link docs/Definitions/Work Object.md %})**:** Defines a work object.
-
-[**Load Data**]({{ site.baseurl }}{% link docs/Definitions/Load Data.md %})**:** Defines load data.
-
-[**Robot Kinematic Parameters**]({{ site.baseurl }}{% link docs/Definitions/Robot Kinematic Parameters.md %})**:** Defines the robot kinematic parameters.
-
-[**Get Axis Planes from Robot Kinematics Parameters**]({{ site.baseurl }}{% link docs/Definitions/Get Axis Planes from Robot Kinematics Parameters.md %})**:** Gets the robot axis planes from the given robot kinematics parameters.
+[**Helpers**]({{ site.baseurl }}{% link docs/Definitions/Helpers/index.md %})**:** Helper components for the definitions.

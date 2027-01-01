@@ -16,7 +16,7 @@ Contains the data of a **Work Object**.
 
 ## **Constructors**
 
-[**Work Object**]({{ site.baseurl }}{% link docs/Definitions/Work Object.md %})
+[**Work Object**]({{ site.baseurl }}{% link docs/Definitions/Tool and Work Object/Work Object.md %})
 
 ## **Deconstructors**
 

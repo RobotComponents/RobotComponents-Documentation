@@ -15,7 +15,7 @@ Contains the data of an **External Rotational Axis**.
 
 ## **Constructors**
 
-[**External Rotational Axis**]({{ site.baseurl }}{% link docs/Definitions/External Rotational Axis.md %})
+[**External Rotational Axis**]({{ site.baseurl }}{% link docs/Definitions/External Axes/External Rotational Axis.md %})
 
 ## **Deconstructors**
 
