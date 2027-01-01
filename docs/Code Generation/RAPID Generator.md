@@ -20,6 +20,8 @@ Generates the RAPID program and system module for the robot controller.
 
 [**Actions**]({{ site.baseurl }}{% link docs/Parameters/Actions/Action.md %}) **(A):** Defines declarations and instructions for the RAPID program module based on a list of ordered actions. All available action components can be found in the category [Code Generation]({{ site.baseurl }}{% link docs/Code Generation/index.md %}).
 
+**Update (U):** Only if set to true, the RAPID program and system modules will be generated. To increase performance, only update when changes were made. It is recommended to toggle this input parameter with a button.  
+
 ## **Variable Input Parameters**
 
 Through the right-click menu of the component the following variable input parameters can be added:
@@ -33,8 +35,6 @@ Through the right-click menu of the component the following variable input param
 **Add tooldata (AT):** Indicates if the tooldata should be added to the RAPID module based on a boolean value.
 
 **Add wobjdata (AW):** Indicates if the wobjdata should be added to the RAPID module based on a boolean value.
-
-**Update (U):** Only if set to true, the RAPID program and system modules will be generated. To increase performance, only update when changes were made. It is recommended to toggle this input parameter with a button.  
 
 ## **Output Parameters**
 
