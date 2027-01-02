@@ -24,13 +24,13 @@ Contains the data of a **Configuration Data** declaration.
 
 **Cast <u>from</u>** a **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
-**Cast <u>from</u>** a **Integer parameter:** Constructs a {{page.title}} parameter from an Integer parameter.
+**Cast <u>from</u>** a **Integer parameter:** Constructs a {{page.title}} parameter from an Integer parameter. The integer value is used as the robot configuration value (CFX); CF1, CF4 and CF6 are set to 0.
 
-**Cast <u>from</u>** a **Number parameter:** Constructs a {{page.title}} parameter from a Number parameter.
+**Cast <u>from</u>** a **Number parameter:** Constructs a {{page.title}} parameter from a Number parameter. The number value is used as the robot configuration value (CFX, rounded to an integer); CF1, CF4 and CF6 are set to 0.
 
-**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
+**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter. The text is parsed as a RAPID confdata string (the data of a confdata variable, for example `[1, 0, 0, [4]]`).
 
-**Cast <u>from</u>** a **[Robot Target]({{ '/reference/Parameters/Actions/Declarations/Robot Target/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot Target parameter.
+**Cast <u>from</u>** a **[Robot Target]({{ '/reference/Parameters/Actions/Declarations/Robot Target/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot Target parameter. The configuration data (CF1, CF4, CF6 and CFX) of the robot target is used.
 
 ### **Cast to**
 

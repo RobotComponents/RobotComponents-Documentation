@@ -21,7 +21,7 @@ Contains the data of the **Robot Kinematic Parameters**.
 ## **Casting methods**
 ### **Cast from**
 
-**Cast <u>from</u>** a **[Robot]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter.
+**Cast <u>from</u>** a **[Robot]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter. The kinematic parameters of the robot are used.
 
 ### **Cast to**
 

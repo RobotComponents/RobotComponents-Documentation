@@ -32,7 +32,7 @@ Contains the data of a **Move** instruction.
 
 **Cast <u>from</u>** a **[Robot Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) parameter:** Construct a {{page.title}} parameter from a Robot Target parameter. This results a Move instruction with the default work object `wobj0`, the default zonedata value `z0` and the slowest predefined speeddata value `v5`. An empty robot tool and empty digital output will be set, and as movement type a `MoveAbsJ` instruction will be set. This casting method is typically used to directly use a Target parameter as input for the Move parameter of the Inverse Kinematics component.
 
-**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
+**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter. The text is parsed as a RAPID movement instruction string.
 
 **Cast <u>from</u>** a **[Target]({{ '/reference/Parameters/Actions/Declarations/Target/' | relative_url }}) parameter:** Construct a {{page.title}} parameter from a Target parameter. This results a Move instruction with the default work object `wobj0`, the default zonedata value `z0` and the slowest predefined speeddata value `v5`. An empty robot tool and empty digital output will be set, and as movement type a `MoveAbsJ` instruction will be set. This casting method is typically used to directly use a Target parameter as input for the Move parameter of the Inverse Kinematics component.
 

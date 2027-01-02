@@ -22,9 +22,9 @@ Contains the data of a **Load Data**.
 
 ### **Cast from**
 
-**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
+**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter. The text is parsed as a RAPID loaddata string (the data of a loaddata variable).
 
-**Cast <u>from</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot Tool parameter.
+**Cast <u>from</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot Tool parameter. The load data of the robot tool is used.
 
 ### **Cast to**
 

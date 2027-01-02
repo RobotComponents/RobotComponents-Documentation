@@ -26,13 +26,13 @@ Contains the data of an **External Axis**.
 
 ### **Cast from**
 
-**Cast <u>from</u>** an **External Linear Axis parameter:** Constructs an {{page.title}} parameter from an External Linear Axis parameter.
+**Cast <u>from</u>** an **External Linear Axis parameter:** Constructs an {{page.title}} parameter from an External Linear Axis parameter. The axis is cast to the generic External Axis parameter.
 
-**Cast <u>from</u>** an **External Rotational Axis parameter:** Constructs an {{page.title}} parameter from an External Rotational Axis parameter.
+**Cast <u>from</u>** an **External Rotational Axis parameter:** Constructs an {{page.title}} parameter from an External Rotational Axis parameter. The axis is cast to the generic External Axis parameter.
 
 **Cast <u>from</u>** a **Mechanical Unit parameter:** Constructs an {{page.title}} parameter from a Mechanical Unit parameter. This is only possible if the {{page.title}} parameter was constructed from an External Axis parameter.
 
-**Cast <u>from</u>** a **[Work Object]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Work Object parameter.
+**Cast <u>from</u>** a **[Work Object]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) parameter:** Constructs an {{page.title}} parameter from a Work Object parameter. The external axis attached to the work object is used (empty when no external axis is attached).
 
 ### **Cast to**
 

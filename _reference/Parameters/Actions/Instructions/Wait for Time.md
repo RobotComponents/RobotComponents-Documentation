@@ -24,7 +24,7 @@ This parameter has no deconstructors.
 
 **Cast <u>from</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
-**Cast <u>from</u>** a **Number parameter:** Construct a {{page.title}} parameter from a primitive Numer parameter.
+**Cast <u>from</u>** a **Number parameter:** Constructs a {{page.title}} parameter from a primitive Number parameter. The number is used as the wait time (duration) in seconds.
 
 ### **Cast to**
 

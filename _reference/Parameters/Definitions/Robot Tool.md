@@ -22,13 +22,13 @@ Contains the data of a **Robot Tool**.
 
 ### **Cast from**
 
-**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
+**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter. The text is parsed as a RAPID tooldata string (the data of a tooldata variable).
 
-**Cast <u>from</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
+**Cast <u>from</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Move parameter. The robot tool of the move instruction is used.
 
-**Cast <u>from</u>** a **[Override Robot Tool]({{ '/reference/Parameters/Actions/Instructions/Override Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from an Override Robot Tool parameter.
+**Cast <u>from</u>** a **[Override Robot Tool]({{ '/reference/Parameters/Actions/Instructions/Override Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from an Override Robot Tool parameter. The overridden robot tool is used.
 
-**Cast <u>from</u>** a **[Robot]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter.
+**Cast <u>from</u>** a **[Robot]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter. The robot tool attached to the robot is used.
 
 ### **Cast to**
 

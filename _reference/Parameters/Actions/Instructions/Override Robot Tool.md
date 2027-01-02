@@ -24,7 +24,7 @@ This parameter has no deconstructors.
 
 **Cast <u>from</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from an {{page.title}} parameter.
 
-**Cast <u>from</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot Tool parameter.
+**Cast <u>from</u>** a **[Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot Tool parameter. The robot tool is used as the overridden tool for the instruction.
 
 ### **Cast to**
 

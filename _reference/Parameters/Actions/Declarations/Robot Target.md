@@ -26,13 +26,13 @@ Contains the data of a **Robot Target** declaration.
 
 **Cast <u>from</u>** a **Plane parameter:** Constructs a {{page.title}} parameter from a Plane parameter. This results a robot target with a position and orientation set from the given plane position and orientation. The axis configuration will be set to `0' and a default external joint position will be used.
 
-**Cast <u>from</u>** a **Point parameter:** Constructs a {{page.title}} parameter from a Point parameter.
+**Cast <u>from</u>** a **Point parameter:** Constructs a {{page.title}} parameter from a Point parameter. This results in a robot target at the given point with the world XY-plane orientation. The axis configuration is set to 0 and a default external joint position is used.
 
-**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter.
+**Cast <u>from</u>** a **Text parameter:** Constructs a {{page.title}} parameter from a Text parameter. The text is parsed as a RAPID robtarget string (the data of a robtarget variable).
 
 **Cast <u>from</u>** a **[Target]({{ '/reference/Parameters/Actions/Declarations/Target/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Target parameter. This is only possible if the created Target parameter was constructed from a {{page.title}} parameter.
 
-**Cast <u>from</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
+**Cast <u>from</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Move parameter. The robot target of the move instruction is used.
 
 ### **Cast to**
 

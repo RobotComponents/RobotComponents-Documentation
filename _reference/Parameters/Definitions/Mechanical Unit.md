@@ -30,13 +30,13 @@ Contains the data of a **Mechanical Unit**.
 
 ### **Cast from**
 
-**Cast <u>from</u>** an **External Linear Axis parameter:** Constructs an {{page.title}} parameter from an External Linear Axis parameter.
+**Cast <u>from</u>** an **External Linear Axis parameter:** Constructs an {{page.title}} parameter from an External Linear Axis parameter. The axis itself is used as the mechanical unit (an external axis is a mechanical unit).
 
-**Cast <u>from</u>** an **External Rotational Axis parameter:** Constructs an {{page.title}} parameter from an External Rotational Axis parameter.
+**Cast <u>from</u>** an **External Rotational Axis parameter:** Constructs an {{page.title}} parameter from an External Rotational Axis parameter. The axis itself is used as the mechanical unit (an external axis is a mechanical unit).
 
-**Cast <u>from</u>** a **Robot parameter:** Constructs an {{page.title}} parameter from a Robot parameter.
+**Cast <u>from</u>** a **Robot parameter:** Constructs an {{page.title}} parameter from a Robot parameter. The robot itself is used as the mechanical unit (a robot is a mechanical unit).
 
-**Cast <u>from</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from an External Axis parameter.
+**Cast <u>from</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from an External Axis parameter. The axis itself is used as the mechanical unit.
 
 ### **Cast to**
 
