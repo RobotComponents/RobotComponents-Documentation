@@ -28,7 +28,7 @@ This parameter has no deconstructors.
 
 **Cast <u>to</u>** a **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines if the digital output is pulsed high (true) or low (false).
+**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines whether the digital output is pulsed high (true) or low (false).
 
 **Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines the pulse length (duration) of the digital output in seconds.
 

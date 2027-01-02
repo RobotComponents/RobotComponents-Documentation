@@ -28,7 +28,7 @@ Contains the data of an **External Linear Axis**.
 
 ### **Cast to**
 
-**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines if the {{page.title}} moves a robot.
+**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines whether the {{page.title}} moves a robot.
 
 **Cast <u>to</u>** a **Curve parameter:** Cast to the Curve parameter. This curves defines the movement direction of the External Linear Axis. The curve goes through the origin of the attachment plane and has a domain that is equal to the axis limit. The length of the domain is equal to the length of the curve.
 
@@ -36,11 +36,11 @@ Contains the data of an **External Linear Axis**.
 
 **Cast <u>to</u>** an **Interval parameter:** Cast to the Interval parameter. Defines the axis limits of the {{page.title}}.
 
-**Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines if the logic number of the {{page.title}}.
+**Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines the logic number of the {{page.title}}.
 
-**Cast <u>to</u>** a **Plane parameter:** Cast to the Plane parameter. Defines the position and orientation of the attachment plane of the {{page.title}}. The plane is given in for an external joint position of 0.
+**Cast <u>to</u>** a **Plane parameter:** Cast to the Plane parameter. Defines the position and orientation of the attachment plane of the {{page.title}}. The plane is given for an external joint position of 0.
 
-**Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. Defines the position of the attachment plane of the {{page.title}}. The position is given in for an external joint position value of 0.
+**Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. Defines the position of the attachment plane of the {{page.title}}. The position is given for an external joint position value of 0.
 
 **Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter. Defines the rotation axis of the {{page.title}}.
 

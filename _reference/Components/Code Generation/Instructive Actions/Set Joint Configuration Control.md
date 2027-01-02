@@ -14,7 +14,7 @@ has_toc: false
 
 ## **Input Parameters**
 
-**Is Active (A):** Defines if the joint configuration control is active based on a boolean value.
+**Is Active (A):** Defines whether the joint configuration control is active based on a boolean value.
 
 ## **Output Parameters**
 

@@ -24,13 +24,13 @@ This parameter has no deconstructors.
 
 **Cast <u>from</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
-**Cast <u>from</u>** a **Boolean parameter:** Constructs a {{page.title}} parameter from a primitive Boolean parameter. The boolean defines if the Joint Configuration Control is active.
+**Cast <u>from</u>** a **Boolean parameter:** Constructs a {{page.title}} parameter from a primitive Boolean parameter. The boolean defines whether the Joint Configuration Control is active.
 
 ### **Cast to**
 
 **Cast <u>to</u>** an **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Cast to the generic [Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter.
 
-**Cast <u>to</u>** a **Boolean parameter:** Cast to the primitive Boolean parameter. The boolean defines if the Joint Configuration Control is active.
+**Cast <u>to</u>** a **Boolean parameter:** Cast to the primitive Boolean parameter. The boolean defines whether the Joint Configuration Control is active.
 
 ## **Transformation methods**
 

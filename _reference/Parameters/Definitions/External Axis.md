@@ -36,7 +36,7 @@ Contains the data of an **External Axis**.
 
 ### **Cast to**
 
-**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines if the {{page.title}} moves a robot.
+**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines whether the {{page.title}} moves a robot.
 
 **Cast <u>to</u>** an **External Linear Axis parameter:** Cast to the External Linear Axis parameter. This is only possible if the {{page.title}} parameter was constructed from an External Linear Axis parameter.
 
@@ -46,13 +46,13 @@ Contains the data of an **External Axis**.
 
 **Cast <u>to</u>** a **Mechanical Unit parameter:** Cast to the Mechanical Unit parameter. Casts the {{page.title}} itself to a Mechanical Unit parameter (an external axis is a mechanical unit).
 
-**Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines if the logic number of the {{page.title}}.
+**Cast <u>to</u>** a **Number parameter:** Cast to the Number parameter. Defines the logic number of the {{page.title}}.
 
-**Cast <u>to</u>** a **Plane parameter:** Cast to the Plane parameter. Defines the position and orientation of the attachment plane of the {{page.title}}. The plane is given in for an external joint position of 0.
+**Cast <u>to</u>** a **Plane parameter:** Cast to the Plane parameter. Defines the position and orientation of the attachment plane of the {{page.title}}. The plane is given for an external joint position of 0.
 
-**Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. Defines the position of the attachment plane of the {{page.title}}. The position is given in for an external joint position value of 0.
+**Cast <u>to</u>** a **Point parameter:** Cast to the Point parameter. Defines the position of the attachment plane of the {{page.title}}. The position is given for an external joint position value of 0.
 
-**Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter. Defines the movement direction of the of the {{page.title}} in case it is an External Linear Axis. Defines the rotation axis in case it is an External Rotattional Axis.
+**Cast <u>to</u>** a **Vector parameter:** Cast to the Vector parameter. Defines the movement direction of the {{page.title}} in case it is an External Linear Axis. Defines the rotation axis in case it is an External Rotattional Axis.
 
 ## **Transformation methods**
 

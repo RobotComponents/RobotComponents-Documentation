@@ -25,7 +25,7 @@ This parameter has no cast from methods.
 
 ### **Cast to**
 
-**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines if the value of the signal is not zero (true) or zero (false), e.g. the state of a digital signal.
+**Cast <u>to</u>** a **Boolean parameter:** Cast to the Boolean parameter. Defines whether the value of the signal is not zero (true) or zero (false), e.g. the state of a digital signal.
 
 **Cast <u>to</u>** a **Integer parameter:** Cast to the Integer parameter. Defines the value of the signal as an integer.
 
