@@ -25,4 +25,4 @@ Defines an instruction to wait for the signal of a Digital Input from the robot 
 
 ## **Usage**
 
-[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the output of this component into the Actions input of a [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to add a instruction that waits for the signal of a defined digital input from the robot controller in the RAPID program module.
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the output of this component into the Actions input of a [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to add an instruction that waits for the signal of a defined digital input from the robot controller in the RAPID program module.

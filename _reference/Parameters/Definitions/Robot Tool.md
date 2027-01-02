@@ -26,7 +26,7 @@ Contains the data of a **Robot Tool**.
 
 **Cast <u>from</u>** a **[Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Move parameter.
 
-**Cast <u>from</u>** a **[Override Robot Tool]({{ '/reference/Parameters/Actions/Instructions/Override Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Override Robot Tool parameter.
+**Cast <u>from</u>** a **[Override Robot Tool]({{ '/reference/Parameters/Actions/Instructions/Override Robot Tool/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from an Override Robot Tool parameter.
 
 **Cast <u>from</u>** a **[Robot]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a Robot parameter.
 

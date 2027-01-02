@@ -36,7 +36,7 @@ Contains the data of a **Mechanical Unit**.
 
 **Cast <u>from</u>** a **Robot parameter:** Constructs an {{page.title}} parameter from a Robot parameter.
 
-**Cast <u>from</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a External Axis parameter.
+**Cast <u>from</u>** a **[External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from an External Axis parameter.
 
 ### **Cast to**
 

@@ -24,7 +24,7 @@ Contains the data of a **Configuration Data** declaration.
 
 **Cast <u>from</u>** a **[Action]({{ '/reference/Parameters/Actions/Action/' | relative_url }}) parameter:** Constructs a {{page.title}} parameter from a generic Action parameter. This is only possible if the created Action parameter was constructed from a {{page.title}} parameter.
 
-**Cast <u>from</u>** a **Integer parameter:** Constructs a {{page.title}} parameter from a Integer parameter.
+**Cast <u>from</u>** a **Integer parameter:** Constructs a {{page.title}} parameter from an Integer parameter.
 
 **Cast <u>from</u>** a **Number parameter:** Constructs a {{page.title}} parameter from a Number parameter.
 

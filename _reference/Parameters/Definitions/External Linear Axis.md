@@ -24,7 +24,7 @@ Contains the data of an **External Linear Axis**.
 
 **Cast <u>from</u>** an **External Axis parameter:** Constructs an {{page.title}} parameter from a generic External Axis parameter. This is only possible if the {{page.title}} parameter was constructed from an {{page.title}} parameter.
 
-**Cast <u>from</u>** a **Mechanical Unit parameter:** Constructs an {{page.title}} parameter from a Mechanical Unit parameter. This is only possible if the {{page.title}} parameter was constructed from a External Linear Axis parameter.
+**Cast <u>from</u>** a **Mechanical Unit parameter:** Constructs an {{page.title}} parameter from a Mechanical Unit parameter. This is only possible if the {{page.title}} parameter was constructed from an External Linear Axis parameter.
 
 ### **Cast to**
 

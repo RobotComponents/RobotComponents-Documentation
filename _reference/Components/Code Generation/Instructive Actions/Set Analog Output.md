@@ -11,7 +11,7 @@ has_toc: false
 ## **Description**
 
 [**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** 
-Defines an instruction to change the state of a analog output of the robot controller.
+Defines an instruction to change the state of an analog output of the robot controller.
 
 ## **Input Parameters**
 

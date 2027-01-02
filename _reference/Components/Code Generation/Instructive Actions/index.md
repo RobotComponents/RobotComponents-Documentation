@@ -18,7 +18,7 @@ grand_parent: Robot Components Categories
 
 [**Override Robot Tool**]({{ '/reference/Components/Code Generation/Instructive Actions/Override Robot Tool/' | relative_url }})**:** Defines an instruction to change the current robot tool of the ABB robot for RAPID base code generation.
 
-[**Set Analog Output**]({{ '/reference/Components/Code Generation/Instructive Actions/Set Analog Output/' | relative_url }})**:** Defines an instruction to change the state of a analog output of the robot controller for RAPID code generation.
+[**Set Analog Output**]({{ '/reference/Components/Code Generation/Instructive Actions/Set Analog Output/' | relative_url }})**:** Defines an instruction to change the state of an analog output of the robot controller for RAPID code generation.
 
 [**Set Digital Output**]({{ '/reference/Components/Code Generation/Instructive Actions/Set Digital Output/' | relative_url }})**:** Defines an instruction to change the state of a digital output of the robot controller for RAPID code generation.
 
@@ -26,7 +26,7 @@ grand_parent: Robot Components Categories
 
 [**Set Linear Configuration Control**]({{ '/reference/Components/Code Generation/Instructive Actions/Set Linear Configuration Control/' | relative_url }})**:** Defines an instruction to set the linear configuration control of the robot for RAPID code generation.
 
-[**Wait for Analog Input**]({{ '/reference/Components/Code Generation/Instructive Actions/Wait for Analog Input/' | relative_url }})**:** Defines an instruction to wait for the signal of a Analog Input from the robot controller in RAPID code generation.
+[**Wait for Analog Input**]({{ '/reference/Components/Code Generation/Instructive Actions/Wait for Analog Input/' | relative_url }})**:** Defines an instruction to wait for the signal of an Analog Input from the robot controller in RAPID code generation.
 
 [**Wait for Digital Input**]({{ '/reference/Components/Code Generation/Instructive Actions/Wait for Digital Input/' | relative_url }})**:** Defines an instruction to wait for the signal of a Digital Input from the robot controller in RAPID code generation.
 
