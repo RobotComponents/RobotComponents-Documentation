@@ -40,3 +40,7 @@ This parameter does not support transformation methods.
 ## **Morphing methods**
 
 This parameter does not support morphing methods.
+
+## **Serialization**
+
+This parameter is not serializable.

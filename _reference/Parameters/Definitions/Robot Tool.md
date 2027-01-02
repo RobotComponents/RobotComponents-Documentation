@@ -51,3 +51,7 @@ Transformation methods are implemented for this parameter. It will transform all
 ## **Morphing methods**
 
 This parameter does not support morphing methods.
+
+## **Serialization**
+
+This parameter is serializable. During serialization, the plugin version and the following values are stored as JSON: Scope, Variable Type, Name, Mesh, Attachment Plane, Tool Plane, Robot Hold, Load Data. When the parameter is deserialized, it is reconstructed from these values.

@@ -54,3 +54,6 @@ Transformation methods are implemented for this parameter. It will transform all
 
 This parameter does not support morphing methods.
 
+## **Serialization**
+
+This parameter is serializable. During serialization, the plugin version and the following values are stored as JSON: Name, Attachment Plane, Axis Plane, Axis Limits, Axis Number, Moves Robot, Base Mesh, Link Mesh, Axis Curve, Posed Meshed. When the parameter is deserialized, it is reconstructed from these values.

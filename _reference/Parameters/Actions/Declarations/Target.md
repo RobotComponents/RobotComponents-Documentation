@@ -53,3 +53,7 @@ This parameter does not support transformation methods.
 ## **Morphing methods**
 
 This parameter does not support morphing methods.
+
+## **Serialization**
+
+This parameter is serializable. Because the parameter is defined by an interface, it is serialized polymorphically: the full name of the concrete target type (for example a Joint Target or Robot Target) and its JSON data are stored together, and the parameter is reconstructed as that concrete type when it is deserialized.

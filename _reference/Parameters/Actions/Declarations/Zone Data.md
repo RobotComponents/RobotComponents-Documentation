@@ -43,3 +43,7 @@ This parameter does not support transformation methods.
 ## **Morphing methods**
 
 This parameter does not support morphing methods.
+
+## **Serialization**
+
+This parameter is serializable. During serialization, the plugin version and the following values are stored as JSON: Scope, Variable Type, Name, pzone_tcp, pzone_ori, pzone_eax, zone_ori, zone_leax, zone_reax, Predefined, Exact Predefined Value. When the parameter is deserialized, it is reconstructed from these values.

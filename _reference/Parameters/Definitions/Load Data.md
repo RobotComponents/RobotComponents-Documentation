@@ -41,3 +41,7 @@ This parameter does not support transformation methods.
 ## **Morphing methods**
 
 This parameter does not support morphing methods.
+
+## **Serialization**
+
+This parameter is serializable. During serialization, the plugin version and the following values are stored as JSON: Scope, Variable Type, Name, Mass, Center of Gravity, Axes of Moment, Inertial Moments. When the parameter is deserialized, it is reconstructed from these values.

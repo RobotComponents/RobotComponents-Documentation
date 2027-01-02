@@ -55,3 +55,7 @@ Transformation methods are implemented for this parameter.
 ## **Morphing methods**
 
 This parameter does not support morphing methods.
+
+## **Serialization**
+
+This parameter is serializable. Because the parameter is defined by an interface, it is serialized polymorphically: the full name of the concrete mechanical unit type (for example a Robot or an External Axis) and its JSON data are stored together, and the parameter is reconstructed as that concrete type when it is deserialized.

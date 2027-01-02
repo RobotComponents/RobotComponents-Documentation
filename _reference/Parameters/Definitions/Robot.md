@@ -39,3 +39,7 @@ Transformation methods are implemented for this parameter. It will transform all
 ## **Morphing methods**
 
 This parameter does not support morphing methods.
+
+## **Serialization**
+
+This parameter is serializable. During serialization, the plugin version and the following values are stored as JSON: Name, Meshes, Internal Axis Planes, Internal Axis Limits, Base Plane, Mounting Frame, RobotTool, Tool Plane, External Axis, External Axis Planes, External Axis Limits, Robot Kinematic Parameters, Balancing Device Rear Base, Has Balancing Device Rear Base, Balancing Device Upper Arm, Has Balancing Device Upper Arm, Parallel Rod, Has Parallel Rod. When the parameter is deserialized, it is reconstructed from these values.
