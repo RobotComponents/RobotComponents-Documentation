@@ -12,6 +12,10 @@ grand_parent: Deconstruct Components
 [**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
 Deconstructs a [External Linear Axis]({{ '/reference/Parameters/Definitions/External Linear Axis/' | relative_url }}) parameter into its parameters.
 
+## **Usage**
+
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** This component deconstructs an External Linear Axis into its parameters: plug the External Linear Axis output of an [External Linear Axis]({{ '/reference/Components/Definitions/External Axes/External Linear Axis/' | relative_url }}) component (or an External Axes output of a [Deconstruct Robot]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct Robot/' | relative_url }}) component) into the External Linear Axis input. It outputs the axis name, attachment plane, axis direction, axis limits, base mesh, link mesh, axis logic number and the Moves Robot flag, which can be plugged back into the corresponding inputs of an [External Linear Axis]({{ '/reference/Components/Definitions/External Axes/External Linear Axis/' | relative_url }}) component to rebuild the axis or used to inspect it.
+
 ## **Input Parameters**
 
 [**External Linear Axis**]({{ '/reference/Parameters/Definitions/External Linear Axis/' | relative_url }}) **(ELA):**  Defines the [External Linear Axis]({{ '/reference/Parameters/Definitions/External Linear Axis/' | relative_url }}) to be deconstructed.
@@ -32,5 +36,4 @@ Deconstructs a [External Linear Axis]({{ '/reference/Parameters/Definitions/Exte
 
 **Axis Logic Number (AL):** Contains the axis logic number. 
 
-**Moves Robot (MR):** Specifies whether or not the External Linear Axis moves the Robot. 
-
+**Moves Robot (MR):** Specifies whether or not the External Linear Axis moves the Robot.

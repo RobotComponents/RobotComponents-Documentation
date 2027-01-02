@@ -18,6 +18,15 @@ Generates and displays the movement path for a defined robot based on a list of 
 - It ignores speed data values.
 - It ignores zone data (movement precision) values. 
 
+## **Usage**
+
+[**Simulation**]({{ '/reference/Components/Simulation/index/' | relative_url }})**:** Visualize the robot movement as animation in Rhino by using a slider with range 0.0 to 1.0 for the Animation Slider input parameter of this component.
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** 
+Visualize the robot movement path inside of Rhino by setting the update input parameter of this component to true.
+
+
+
 ## **Input Parameters**
 
 [**Robot**]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) **(R):** Defines the robot.
@@ -34,7 +43,7 @@ Generates and displays the movement path for a defined robot based on a list of 
 
 **Path (P):** Contains the robot movement path as a list with curves.
 
-## **Variable Output Parameters**
+### **Variable Output Parameters**
 
 Through the right-click menu of the component the following variable output parameters can be added:
 
@@ -70,13 +79,35 @@ Through the right-click menu of the component the following variable output para
 
 Through the right-click menu of the component the following options are available:
 
-**Preview Robot Mesh:** Enables or disables the preview of the robot mesh.
+**Preview Path:** Enables or disables the preview of the movement path.
 
-## **Usage**
+**Preview Posed Meshes:** Enables or disables the preview of the posed robot meshes.
 
-[**Simulation**]({{ '/reference/Components/Simulation/index/' | relative_url }})**:** Visualize the robot movement as animation in Rhino by using a slider with range 0.0 to 1.0 for the Animation Slider input parameter of this component.
+**Output current Movement:** Adds an output with the current movement.
 
-[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** 
-Visualize the robot movement path inside of Rhino by setting the update input parameter of this component to true.
+**Output all Movements:** Adds an output with all movements.
 
+**Output current Robot End Plane:** Adds an output with the current robot end plane.
+
+**Output all Robot End Planes:** Adds an output with all robot end planes.
+
+**Output current Robot Joint Position:** Adds an output with the current robot joint position.
+
+**Output all Robot Joint Positions:** Adds an output with all robot joint positions.
+
+**Output current Configuration Data:** Adds an output with the current configuration data.
+
+**Output all Configuration Datas:** Adds an output with all configuration datas.
+
+**Output current External Axis Planes:** Adds an output with the current external axis planes.
+
+**Output current External Joint Position:** Adds an output with the current external joint position.
+
+**Output all External Joint Positions:** Adds an output with all external joint positions.
+
+**Output Program Time:** Adds an output with the estimated program time.
+
+**Output all Error Messages:** Adds an output with all error messages.
+
+**Output Posed Meshes:** Adds the Posed Meshes output parameter.
 

@@ -13,6 +13,10 @@ has_toc: false
 [**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** 
 Defines an instruction to wait for the signal of a Digital Input from the robot controller.
 
+## **Usage**
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the output of this component into the Actions input of a [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to add an instruction that waits for the signal of a defined digital input from the robot controller in the RAPID program module.
+
 ## **Input Parameters**
 
 **Digital Input Name (N):** Defines the name of the digital input based on a text value.
@@ -22,7 +26,3 @@ Defines an instruction to wait for the signal of a Digital Input from the robot 
 ## **Output Parameters**
 
 [**Wait for Digital Input**]({{ '/reference/Parameters/Actions/Instructions/Wait for Digital Input/' | relative_url }}) **(WDI):**  Contains the instruction to wait for the signal of a defined digital input from the robot controller.
-
-## **Usage**
-
-[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the output of this component into the Actions input of a [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to add an instruction that waits for the signal of a defined digital input from the robot controller in the RAPID program module.

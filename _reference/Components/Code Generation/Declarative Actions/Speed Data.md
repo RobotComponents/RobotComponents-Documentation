@@ -12,6 +12,10 @@ has_toc: false
 
 [**Declarative Action**]({{ '/reference/Components/Code Generation/Declarative Actions/index/' | relative_url }})**:** Defines the speed data for a [Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) component. The speed data is used to specify the velocity at which both the robot and the external axes move. 
 
+## **Usage**
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Speed Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) output parameter of this component into the Speed Data input parameter of the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component to set the speed behavior of the robot movement. This will also add a speeddata declaration to the RAPID program module.
+
 ## **Input Parameters**
 
 **Name (N):** Defines the name of the speed data based on a text value. Each speed data name needs to be unique or empty. The first letter shouldn’t be a number. Don’t use special characters. The variables names will be updated based on the list or datatree structure this component generates.
@@ -27,7 +31,3 @@ has_toc: false
 ## **Output Parameters**
 
 **[Speed Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) (SD):** Contains the speed data as action for a robot movement instruction.
-
-## **Usage**
-
-[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Speed Data]({{ '/reference/Parameters/Actions/Declarations/Speed Data/' | relative_url }}) output parameter of this component into the Speed Data input parameter of the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component to set the speed behavior of the robot movement. This will also add a speeddata declaration to the RAPID program module.

@@ -12,6 +12,15 @@ grand_parent: Robot Components Categories
 [**Simulation**]({{ '/reference/Components/Simulation/index/' | relative_url }})**:** 
 Computes the position of the end-effector of a defined ABB robot based on a set of given Joint Positions. 
 
+## **Usage**
+
+[**Simulation**]({{ '/reference/Components/Simulation/index/' | relative_url }})**:** 
+Visualize a robot based on a given Robot and External Joint Position. 
+The robot mesh will be colored red if any axis value is invalid. 
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** 
+Plug the End Plane output parameter of this component into the plane input parameter of the [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) component.
+
 ## **Input Parameters**
 
 [**Robot**]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) **(R):** Defines the robot based on a robot parameter. A custom robot can be created by using the [Robot]({{ '/reference/Components/Definitions/Robots/Robot/' | relative_url }}) component.
@@ -26,7 +35,7 @@ Computes the position of the end-effector of a defined ABB robot based on a set 
 
 **External Axis Planes (EAP):** Contains a list with all posed external axis planes.
 
-## **Variable Output Parameters**
+### **Variable Output Parameters**
 
 Through the right-click menu of the component the following variable output parameters can be added:
 
@@ -36,13 +45,7 @@ Through the right-click menu of the component the following variable output para
 
 Through the right-click menu of the component the following options are available:
 
-**Preview Robot Mesh:** Enables or disables the preview of the robot mesh.
+**Preview Posed Meshes:** Enables or disables the preview of the posed robot and external axis meshes.
 
-## **Usage**
+**Output Posed Meshes:** Adds the Posed Meshes output parameter.
 
-[**Simulation**]({{ '/reference/Components/Simulation/index/' | relative_url }})**:** 
-Visualize a robot based on a given Robot and External Joint Position. 
-The robot mesh will be colored red if any axis value is invalid. 
-
-[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** 
-Plug the End Plane output parameter of this component into the plane input parameter of the [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) component.

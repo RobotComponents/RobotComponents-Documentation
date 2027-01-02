@@ -12,6 +12,10 @@ grand_parent: Utility Components
 [**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** 
 Converts a plane to quaternion values.
 
+## **Usage**
+
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** Plug the plane whose orientation you want to convert (for example the End Plane output of the [Forward Kinematics]({{ '/reference/Components/Simulation/Forward Kinematics/' | relative_url }}) component or a plane defining a tool orientation) into the Plane input; the Reference Plane input defines the reference for the conversion and defaults to the world XY-plane. The component outputs the plane origin as Coord X/Y/Z numbers and its orientation as quaternion values (Quaternion A is the real part, B/C/D the imaginary coefficients), which can be plugged into the Coord X/Y/Z and Quaternion A/B/C/D inputs of the [Quaternion to Plane]({{ '/reference/Components/Utility/Calibration/Quaternion to Plane/' | relative_url }}) component to reconstruct the plane.
+
 ## **Input Parameters**
 
 **Plane (P):** Defines the plane to be converted.

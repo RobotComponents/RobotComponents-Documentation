@@ -12,6 +12,13 @@ grand_parent: Definition Components
 [**Definition**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** 
 Defines a robot tool based on attachment and end-effector planes. It will be automatically registered in the RAPID system code of any [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component.
 
+## **Usage**
+
+[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:**  
+Plug the Robot Tool output of this component into the Robot Tool input of a [Robot]({{ '/reference/Components/Definitions/Robots/Robot/' | relative_url }}) component. 
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the Robot Tool output of this component into the Robot Tool input of a [Override Robot Tool]({{ '/reference/Components/Code Generation/Instructive Actions/Override Robot Tool/' | relative_url }}) component.
+
 ## **Input Parameters**
 
 **Name (N):** Defines the robot tool name based on a string. This name must be unique and shouldn’t start with a number or use special characters.
@@ -27,10 +34,3 @@ Defines a robot tool based on attachment and end-effector planes. It will be aut
 ## **Output Parameters**
 
 [**Robot Tool**]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) **(RT):** Contains the robot tool information.
-
-## **Usage**
-
-[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:**  
-Plug the Robot Tool output of this component into the Robot Tool input of a [Robot]({{ '/reference/Components/Definitions/Robots/Robot/' | relative_url }}) component. 
-
-[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the Robot Tool output of this component into the Robot Tool input of a [Override Robot Tool]({{ '/reference/Components/Code Generation/Instructive Actions/Override Robot Tool/' | relative_url }}) component.

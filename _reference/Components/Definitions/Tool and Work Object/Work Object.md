@@ -12,6 +12,12 @@ grand_parent: Definition Components
 [**Definition**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** 
 Defines a work object. 
 
+## **Usage**
+
+[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** **Note:** You can use the [Quaternion to Plane]({{ '/reference/Components/Utility/Calibration/Quaternion to Plane/' | relative_url }}) component to define the work object plane from calibration data. 
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Work Object]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) output parameter of this component into the Work Object input parameter of the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component to set a work object of a robot movement instruction. This will also add a work object data to the RAPID System module.
+
 ## **Input Parameters**
 
 **Name (N):** Defines the work object name based on a text value. This name must be unique and shouldn't start with a number or use special characters.
@@ -23,9 +29,3 @@ Defines a work object.
 ## **Output Parameters**
 
 [**Work Object**]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) **(WO):** Contains the work object information.
-
-## **Usage**
-
-**Note:** You can use the Quaternion to Plane component to define the work object plane from calibration data. 
-
-[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Work Object]({{ '/reference/Parameters/Definitions/Work Object/' | relative_url }}) output parameter of this component into the Work Object input parameter of the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component to set a work object of a robot movement instruction. This will also add a work object data to the RAPID System module.

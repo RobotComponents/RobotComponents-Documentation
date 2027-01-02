@@ -12,6 +12,10 @@ grand_parent: Deconstruct Components
 [**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
 Deconstructs a [Zone Data]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) into its parameters. 
 
+## **Usage**
+
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** This component deconstructs a Zone Data into its parameters: plug the Zone Data output of a [Zone Data]({{ '/reference/Components/Code Generation/Declarative Actions/Zone Data/' | relative_url }}) component or a Predefined Zone Data value list into the Zone Data input. It outputs the variable name, whether the movement terminates as a `fine` point or fly-by point, and the path zone sizes for TCP, tool reorientation and external axes, which can be plugged back into the corresponding inputs of a [Zone Data]({{ '/reference/Components/Code Generation/Declarative Actions/Zone Data/' | relative_url }}) component or used to inspect the zone settings of a movement.
+
 ## **Input Parameters**
 
 [**Zone Data**]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) **(ZD):** Defines [Zone Data]({{ '/reference/Parameters/Actions/Declarations/Zone Data/' | relative_url }}) to be deconstructed.
@@ -33,4 +37,3 @@ Deconstructs a [Zone Data]({{ '/reference/Parameters/Actions/Declarations/Zone D
 **Zone External Linear Axes (zELA):** Contains the zone size for linear external axes in mm.
 
 **Zone External Rotational Axes (zERA):** Contains the zone size for rotating external axes in degrees.
-

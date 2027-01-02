@@ -12,6 +12,10 @@ grand_parent: Deconstruct Components
 [**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
 Deconstructs a [Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) into its parameters.
 
+## **Usage**
+
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** This component deconstructs a Move instruction into its parameters: plug the Move output of a [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component into the Movement input of this component. It outputs the movement type as an integer (0 for `MoveAbsJ`, 1 for `MoveL`, 2 for `MoveJ`), the circular point for `MoveC` instructions, the target, the speed data, the movement time, the zone data, the robot tool, the work object and the digital output. These outputs can be plugged back into the corresponding inputs of a [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component or used to inspect the parameters of a movement instruction.
+
 ## **Input Parameters**
 
 [**Move**]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) **(M):** Defines the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) to be deconstructed.

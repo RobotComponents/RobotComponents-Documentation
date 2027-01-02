@@ -14,6 +14,10 @@ has_toc: false
 
 **Note:** This component uses the ABB PC SDK.
 
+## **Usage**
+
+[**Controller Utility**]({{ '/reference/Components/Controller Utility/index/' | relative_url }})**:** Plug the Controller (C) output of the [Get Controller]({{ '/reference/Components/Controller Utility/Controller/Get Controller/' | relative_url }}) component into the Controller (C) input to get the base frames of all robots defined in the connected ABB controller. The Name (N) output lists the robot names and the Plane (P) output the base frame of each robot as a plane, which can be used as a reference plane, for example to define work objects or as Reference Plane input of the [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) component.
+
 ## **Input Parameters**
 
 [**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Controller as Controller

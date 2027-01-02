@@ -14,6 +14,10 @@ has_toc: false
 
 **Note:** This component uses the ABB PC SDK.
 
+## **Usage**
+
+[**Controller Utility**]({{ '/reference/Components/Controller Utility/index/' | relative_url }})**:** Plug the Controller (C) output of the [Get Controller]({{ '/reference/Components/Controller Utility/Controller/Get Controller/' | relative_url }}) component into the Controller (C) input and set the Coordinate System (CS) input to get the current tool planes (TCP positions) of all robots of the connected controller in that coordinate system; if left empty a value list with the coordinate system type (World, Base or Work Object) is created automatically on the input. The Name (N) output lists the robot names and the Plane (P) output the current tool plane of each robot as a plane, which can be plugged into the Plane (P) input of the [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) component or used for visualization.
+
 ## **Input Parameters**
 
 [**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Controller as Controller

@@ -12,6 +12,10 @@ has_toc: false
 
 [**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** Deconstructs a Robot Kinematic Parameters component into its parameters.
 
+## **Usage**
+
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** This component deconstructs Robot Kinematic Parameters into their individual values: plug the Kinematic Parameters output of a [Robot Kinematic Parameters]({{ '/reference/Components/Definitions/Robots/Robot Kinematic Parameters/' | relative_url }}) component or of a [Deconstruct Robot]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct Robot/' | relative_url }}) component into the Kinematic Parameters input. It outputs the shoulder offset (A1), elbow offset (A2), wrist offset (A3), lateral offset (B) and link lengths (C1 to C4) as numbers, which can be plugged back into the corresponding inputs of a [Robot Kinematic Parameters]({{ '/reference/Components/Definitions/Robots/Robot Kinematic Parameters/' | relative_url }}) component or used to inspect the kinematics of a robot.
+
 ## **Input Parameters**
 
 [**Kinematic Parameters**]({{ '/reference/Parameters/Definitions/Robot Kinematic Parameters/' | relative_url }}) **(KP):** Robot Kinematic Parameters

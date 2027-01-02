@@ -14,6 +14,10 @@ has_toc: false
 
 **Note:** This component uses the ABB PC SDK.
 
+## **Usage**
+
+[**Controller Utility**]({{ '/reference/Components/Controller Utility/index/' | relative_url }})**:** Plug the Controller (C) output of the [Get Controller]({{ '/reference/Components/Controller Utility/Controller/Get Controller/' | relative_url }}) component into the Controller (C) input and toggle the Run (R), Stop (S) and Reset (R) boolean inputs, for example with buttons, to start, stop/pause or reset the program pointer of all tasks directly on the real or virtual ABB controller. The Status (S) output returns the resulting controller status as text, and the component shows a warning when the requested action fails.
+
 ## **Input Parameters**
 
 [**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Controller as Controller

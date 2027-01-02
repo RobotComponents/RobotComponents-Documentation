@@ -12,6 +12,10 @@ has_toc: false
 
 [**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** Deconstructs a Path Acceleration Limitation into its parameters.
 
+## **Usage**
+
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** This component deconstructs a Path Acceleration Limitation into its parameters: plug the Path Acceleration Limitation output of a [Path Acceleration Limitation]({{ '/reference/Components/Code Generation/Instructive Actions/Path Acceleration Limitation/' | relative_url }}) component into the Path Acceleration Limitation input. It outputs whether acceleration and deceleration are limited (booleans) and the absolute acceleration and deceleration limitation values in m/s^2, which can be plugged back into the corresponding inputs of a [Path Acceleration Limitation]({{ '/reference/Components/Code Generation/Instructive Actions/Path Acceleration Limitation/' | relative_url }}) component or used to inspect the acceleration settings.
+
 ## **Input Parameters**
 
 [**Path Acceleration Limitation**]({{ '/reference/Parameters/Actions/Instructions/Path Acceleration Limitation/' | relative_url }}) **(PAL):** Path Acceleration Limitation as Path Acceleration Limitation

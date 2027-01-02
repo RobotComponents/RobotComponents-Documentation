@@ -12,6 +12,17 @@ grand_parent: Definition Components
 [**Definition**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** 
 A collection of predefined ABB robot components.
 
+## **Usage**
+
+[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** **Note:** You can use the [Quaternion to Plane]({{ '/reference/Components/Utility/Calibration/Quaternion to Plane/' | relative_url }}) component to define the position plane from the Base Frame data that is defined in controller configuration. The position plane has to match with the Base Frame that is defined in the configuration file of the virtual or physical controller. Be aware that if you attach an external axis to the robot that can move this robot the position plane will be overwritten by the attachment plane of this external axis.
+
+**Note:** The [Forward Kinematics]({{ '/reference/Components/Simulation/Forward Kinematics/' | relative_url }}) component can be used for debugging this component by testing out different axis values.
+
+[**Simulation**]({{ '/reference/Components/Simulation/index/' | relative_url }})**:** Plug the Robot output parameter of this component into the Robot input parameter of the [Inverse Kinematics]({{ '/reference/Components/Simulation/Inverse Kinematics/' | relative_url }}) or [Forward Kinematics]({{ '/reference/Components/Simulation/Forward Kinematics/' | relative_url }}) component.
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** 
+Plug the Robot output parameter of this component into the Robot input parameter of the [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component.
+
 ## **Input Parameters**
 
 **Position Plane (PP):** Defines the position plane of the robot based on a plane. The position plane is the plane the robot is standing on.
@@ -25,13 +36,9 @@ A collection of predefined ABB robot components.
 
 [**Robot**]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) **(R):** Contains the robot information.
 
-## **Usage**
+## **Menu Items**
 
-**Note:** You can use the Quaternion to Plane component to define the position plane from the Base Frame data that is defined in controller configuration. The position plane has to match with the Base Frame that is defined in the configuration file of the virtual or physical controller. Be aware that if you attach an external axis to the robot that can move this robot the position plane will be overwritten by the attachment plane of this external axis.
+Through the right-click menu of the component the following options are available:
 
-**Note:** The Forward Kinematics component can be used for debugging this component by testing out different axis values.
+**Pick Robot Preset:** Opens a form to pick one of the predefined ABB robot models.
 
-[**Simulation**]({{ '/reference/Components/Simulation/index/' | relative_url }})**:** Plug the Robot output parameter of this component into the Robot input parameter of the [Inverse Kinematics]({{ '/reference/Components/Simulation/Inverse Kinematics/' | relative_url }}) or [Forward Kinematics]({{ '/reference/Components/Simulation/Forward Kinematics/' | relative_url }}) component.
-
-[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** 
-Plug the Robot output parameter of this component into the Robot input parameter of the [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component.

@@ -12,6 +12,10 @@ grand_parent: Deconstruct Components
 [**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
 Deconstructs a [Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) into its parameters.
 
+## **Usage**
+
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** This component deconstructs a Robot Tool into its parameters: plug the Robot Tool output of a [Robot Tool]({{ '/reference/Components/Definitions/Tool and Work Object/Robot Tool/' | relative_url }}) component or of a [Deconstruct Robot]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct Robot/' | relative_url }}) component into the Robot Tool input. It outputs the tool name, mesh, attachment plane, tool (effector) plane and load data, which can be plugged back into the corresponding inputs of a [Robot Tool]({{ '/reference/Components/Definitions/Tool and Work Object/Robot Tool/' | relative_url }}) component to rebuild the tool or used to inspect it.
+
 ## **Input Parameters**
 
 [**Robot Tool**]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) **(RT):** Defines the [Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) to deconstruct.

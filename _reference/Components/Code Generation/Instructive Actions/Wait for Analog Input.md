@@ -13,6 +13,10 @@ has_toc: false
 [**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** 
 Defines an instruction to wait for the signal of an Analog Input from the robot controller.
 
+## **Usage**
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the output of this component into the Actions input of a [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to add an instruction that waits for the signal of a defined analog input from the robot controller in the RAPID program module.
+
 ## **Input Parameters**
 
 **Analog Input Name (N):** Defines the name of the analog input based on a text value.
@@ -24,7 +28,3 @@ Defines an instruction to wait for the signal of an Analog Input from the robot 
 ## **Output Parameters**
 
 [**Wait for Analog Input**]({{ '/reference/Parameters/Actions/Instructions/Wait for Analog Input/' | relative_url }}) **(WAI):**  Contains the instruction to wait for the signal of a defined analog input from the robot controller.
-
-## **Usage**
-
-[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the output of this component into the Actions input of a [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to add an instruction that waits for the signal of a defined analog input from the robot controller in the RAPID program module.

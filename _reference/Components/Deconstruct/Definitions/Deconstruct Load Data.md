@@ -12,6 +12,10 @@ has_toc: false
 
 [**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** Deconstructs a Load Data component into its parameters.
 
+## **Usage**
+
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** This component deconstructs a Load Data into its parameters: plug the Load Data output of a [Load Data]({{ '/reference/Components/Definitions/Tool and Work Object/Load Data/' | relative_url }}) component or of a [Deconstruct Robot Tool]({{ '/reference/Components/Deconstruct/Definitions/Deconstruct Robot Tool/' | relative_url }}) component into the Load Data input. It outputs the name, mass in kg, center of gravity, axes of moment (orientation of the load coordinate system as a plane) and inertial moments, which can be plugged back into the corresponding inputs of a [Load Data]({{ '/reference/Components/Definitions/Tool and Work Object/Load Data/' | relative_url }}) component to rebuild the load data or used to inspect it.
+
 ## **Input Parameters**
 
 [**Load Data**]({{ '/reference/Parameters/Definitions/Load Data/' | relative_url }}) **(LD):** Load Data as Load Data

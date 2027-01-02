@@ -12,6 +12,10 @@ has_toc: false
 
 [**Instructive Action**]({{ '/reference/Components/Code Generation/Instructive Actions/index/' | relative_url }})**:** Defines an instruction used to set or reset limitations on TCP acceleration and/or TCP deceleration along the movement path.
 
+## **Usage**
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** This component defines an instruction that sets or resets limitations on TCP acceleration and/or TCP deceleration along the movement path, using booleans to activate each limitation and numbers for the maximum acceleration and deceleration in m/s^2. Plug the Path Acceleration Limitation (PAL) output of this component into the Actions input of the [RAPID Generator]({{ '/reference/Components/Code Generation/RAPID Generator/' | relative_url }}) component to add this instruction to the RAPID program module.
+
 ## **Input Parameters**
 
 **Acceleration Limitation (AL):** Specifies whether or not the acceleration is limited as a Boolean.

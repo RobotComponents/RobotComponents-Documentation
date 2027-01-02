@@ -15,6 +15,11 @@ Changes the state of a defined digital input from an ABB robot controller in Rea
 **Note**: The Access Levels of the defined digital input needs to be set to “all” in the robot controller for this component to work.
 
 **Note:** This component uses the ABB PC SDK.
+
+## **Usage**
+
+[**Controller Utility**]({{ '/reference/Components/Controller Utility/index/' | relative_url }})**:** Change the state of a defined digital input of an ABB robot controller by using this component.
+
 ## **Input Parameters**
 
 [**Controller**]({{ '/reference/Parameters/Controllers/Controller/' | relative_url }}) **(C):** Defines the ABB robot controller that is connected to. A virtual or real ABB robot controller can be defined by using the [Get Controller]({{ '/reference/Components/Controller Utility/Controller/Get Controller/' | relative_url }}) component.
@@ -29,6 +34,9 @@ Changes the state of a defined digital input from an ABB robot controller in Rea
 
 **Signal (S):** Outputs the signal of the defined digital input. The signal value can be casted to a boolean and integer parameter. 
 
-## **Usage**
+## **Menu Items**
 
-[**Controller Utility**]({{ '/reference/Components/Controller Utility/index/' | relative_url }})**:** Change the state of a defined digital input of an ABB robot controller by using this component.
+Through the right-click menu of the component the following options are available:
+
+**Pick Signal:** Opens a form to pick a digital input signal of the connected controller and sets the DI Name input.
+

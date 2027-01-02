@@ -12,6 +12,10 @@ has_toc: false
 
 [**Declarative Action**]({{ '/reference/Components/Code Generation/Declarative Actions/index/' | relative_url }})**:** Defines a joint target for a [Move]({{ '/reference/Parameters/Actions/Instructions/Move/' | relative_url }}) component. 
 
+## **Usage**
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Joint Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) output parameter of this component into the Target input parameter of the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component to set the target for a robot movement instruction. This will also add a target declaration to the RAPID Program module.
+
 ## **Input Parameters**
 
 **Name (N):** Defines the name of the joint target based on a text value. Each joint target name needs to be unique or empty. The first letter should not be a number. Do not use special characters. The variables names will be updated based on the list or datatree structure this component generates.
@@ -23,7 +27,3 @@ has_toc: false
 ## **Output Parameters**
 
 **[Joint Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) (JT):** Contains the defined joint target information for a robot movement instruction.
-
-## **Usage**
-
-[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** Plug the [Joint Target]({{ '/reference/Parameters/Actions/Declarations/Joint Target/' | relative_url }}) output parameter of this component into the Target input parameter of the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component to set the target for a robot movement instruction. This will also add a target declaration to the RAPID Program module.

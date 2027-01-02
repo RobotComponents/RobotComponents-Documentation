@@ -12,6 +12,10 @@ grand_parent: Utility Components
 [**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** 
 Converts quaternion values to a plane.
 
+## **Usage**
+
+[**Utility**]({{ '/reference/Components/Utility/index/' | relative_url }})**:** Plug the x-, y- and z-coordinates of the plane origin and the quaternion values (A real part, B/C/D imaginary coefficients - for example taken from the [Plane to Quaternion]({{ '/reference/Components/Utility/Calibration/Plane to Quaternion/' | relative_url }}) component or from the Base Frame data defined in the controller configuration) into the X, Y, Z, A, B, C, D inputs. The Plane output contains the resulting plane, which can be plugged into the Plane input of the [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) component, for example to define the position plane from Base Frame data of the virtual or physical controller.
+
 ## **Input Parameters**
 
 **Coord X (X):** Defines the x-coordinate of the plane origin as number.
@@ -31,5 +35,3 @@ Converts quaternion values to a plane.
 ## **Output Parameters**
 
 **Plane (P):** Contains the plane.
-
-

@@ -12,6 +12,12 @@ grand_parent: Definition Components
 [**Definition**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** 
 Defines a custom external rotational axis.
 
+## **Usage**
+
+[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** **Note:** You can use the [Quaternion to Plane]({{ '/reference/Components/Utility/Calibration/Quaternion to Plane/' | relative_url }}) component to define the axis plane from the Base Frame data that is defined in controller configuration. The position and orientation of the axis plane has to match with the Base Frame that is defined in the configuration file of the virtual or physical controller. 
+
+[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** Plug the External Rotational Axis output parameter of this component into the External Rotational Axis input parameter of a [Robot]({{ '/reference/Components/Definitions/Robots/Robot/' | relative_url }}) component. The robot will be attached to the External Linear Axis.
+
 ## **Input Parameters**
 
 **Name (N):** Defines the name of the external rotational axis as string.
@@ -24,7 +30,7 @@ Defines a custom external rotational axis.
 
 **Link Mesh (LM):** Defines the mesh of the external rotational axis link.
 
-## **Variable Input Parameters**
+### **Variable Input Parameters**
 
 Through the right-click menu of the component the following variable input parameters can be added:
 
@@ -36,8 +42,11 @@ Through the right-click menu of the component the following variable input param
 
 [**External Rotational Axis**]({{ '/reference/Parameters/Definitions/External Rotational Axis/' | relative_url }}) **(ERA):** Contains the External Rotational Axis information.
 
-## **Usage**
+## **Menu Items**
 
-**Note:** You can use the Quaternion to Plane component to define the axis plane from the Base Frame data that is defined in controller configuration. The position and orientation of the axis plane has to match with the Base Frame that is defined in the configuration file of the virtual or physical controller. 
+Through the right-click menu of the component the following options are available:
 
-[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** Plug the External Rotational Axis output parameter of this component into the External Rotational Axis input parameter of a [Robot]({{ '/reference/Components/Definitions/Robots/Robot/' | relative_url }}) component. The robot will be attached to the External Linear Axis.
+**Set Axis Logic Number:** Adds the Axis Logic Number input parameter, which sets the logic number of the axis in the controller.
+
+**Set Moves Robot:** Adds the Moves Robot input parameter, which defines whether the axis moves the robot.
+

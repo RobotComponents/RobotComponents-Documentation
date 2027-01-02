@@ -12,6 +12,10 @@ has_toc: false
 
 [**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** Deconstructs a Configuration Data component into its parameters.
 
+## **Usage**
+
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** This component deconstructs a Configuration Data into its parameters: plug the Configuration Data output of a [Configuration Data]({{ '/reference/Components/Code Generation/Declarative Actions/Configuration Data/' | relative_url }}) component or the Configuration Data output of a [Deconstruct Robot Target]({{ '/reference/Components/Deconstruct/Actions/Deconstruct Robot Target/' | relative_url }}) component into the Configuration Data input. It outputs the variable name together with the current quadrants of axis 1, axis 4 and axis 6 and the robot configuration `CFX` as numbers, which can be plugged back into the corresponding inputs of a [Configuration Data]({{ '/reference/Components/Code Generation/Declarative Actions/Configuration Data/' | relative_url }}) component or used to inspect the robot configuration of a target.
+
 ## **Input Parameters**
 
 [**Configuration Data**]({{ '/reference/Parameters/Actions/Declarations/Configuration Data/' | relative_url }}) **(CD):** Configuration Data as Configuration Data or as a Number

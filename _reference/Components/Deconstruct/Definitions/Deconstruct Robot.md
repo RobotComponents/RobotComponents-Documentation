@@ -12,6 +12,10 @@ grand_parent: Deconstruct Components
 [**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
 Deconstructs a [Robot]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) into its parameters.
 
+## **Usage**
+
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** This component deconstructs a Robot into its parameters: plug the Robot output of a Robot or Robot Preset component into the Robot input. It outputs the robot name, the robot meshes (base plus one mesh per axis), the kinematic parameters, the axis limits, the position plane, the robot tool and the external axes. These outputs can be plugged back into the corresponding inputs of a [Robot]({{ '/reference/Components/Definitions/Robots/Robot/' | relative_url }}) component to rebuild the robot, or into the corresponding deconstruct components (Deconstruct Robot Kinematic Parameters, Deconstruct Robot Tool, Deconstruct External Linear Axis, Deconstruct External Rotational Axis) for further inspection.
+
 ## **Input Parameters**
 
 [**Robot**]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) **(R):** Defines the [Robot]({{ '/reference/Parameters/Definitions/Robot/' | relative_url }}) to deconstruct.
@@ -31,4 +35,3 @@ Deconstructs a [Robot]({{ '/reference/Parameters/Definitions/Robot/' | relative_
 [**Robot Tool**]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) **(RT):** Contains the [Robot Tool]({{ '/reference/Parameters/Definitions/Robot Tool/' | relative_url }}) of the deconstructed robot. 
 
 [**External Axes**]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) **(EA):** Contains the [External Axis]({{ '/reference/Parameters/Definitions/External Axis/' | relative_url }}) of the robot.
-

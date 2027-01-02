@@ -12,6 +12,10 @@ has_toc: false
 
 [**Value List**]({{ '/reference/Components/Code Generation/Value Lists/index/' | relative_url }})**:** Defines a value list with predefined zone data. The component inserts a value list with the predefined values on the Grasshopper canvas.
 
+## **Usage**
+
+[**Code Generation**]({{ '/reference/Components/Code Generation/index/' | relative_url }})**:** This component inserts a value list with the predefined ABB zone data values (`fine` = -1 and `z0` up to `z200`) on the Grasshopper canvas and then removes itself. Plug the inserted value list into the Zone Data input of the [Move]({{ '/reference/Components/Code Generation/Instructive Actions/Move/' | relative_url }}) component to use a predefined zonedata value as a number (path zone TCP) for the movement instruction instead of a custom Zone Data declaration.
+
 ## **Input Parameters**
 
 This component has no input parameters.

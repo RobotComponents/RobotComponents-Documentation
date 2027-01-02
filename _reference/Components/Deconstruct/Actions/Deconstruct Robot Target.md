@@ -12,6 +12,10 @@ grand_parent: Deconstruct Components
 [**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** 
 Deconstructs a [Robot Target]({{ '/reference/Parameters/Actions/Declarations/Robot Target/' | relative_url }}) into its parameters.
 
+## **Usage**
+
+[**Deconstruct**]({{ '/reference/Components/Deconstruct/index/' | relative_url }})**:** This component deconstructs a Robot Target into its parameters: plug the Robot Target output of a [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) component into the Robot Target input. It outputs the variable name, the target plane, the Configuration Data and the External Joint Position of the deconstructed robot target; plug the Configuration Data output into the Configuration Data input and the External Joint Position output into the External Joint Position input of a [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) component to rebuild it, or use the outputs to inspect the target.
+
 ## **Input Parameters**
 
 [**Robot Target**]({{ '/reference/Parameters/Actions/Declarations/Robot Target/' | relative_url }}) **(RT):** Defines the [Robot Target]({{ '/reference/Components/Code Generation/Declarative Actions/Robot Target/' | relative_url }}) to be deconstructed.

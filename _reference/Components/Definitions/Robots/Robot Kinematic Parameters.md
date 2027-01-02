@@ -12,6 +12,10 @@ has_toc: false
 
 [**Definition**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** Defines the robot kinematic parameters.
 
+## **Usage**
+
+[**Definitions**]({{ '/reference/Components/Definitions/index/' | relative_url }})**:** This component defines the robot kinematic parameters (shoulder offset A1, elbow offset A2, wrist offset A3, lateral offset B and link lengths C1 to C4) taken from the robot's technical data sheet, and outputs them as a Kinematic Parameters parameter. Plug the Kinematic Parameters output of this component into the Kinematic Parameters input of a [Robot]({{ '/reference/Components/Definitions/Robots/Robot/' | relative_url }}) component to construct a custom robot. The output can also be plugged into the Kinematic Parameters input of the [Get Axis Planes from Robot Kinematics Parameters]({{ '/reference/Components/Definitions/Helpers/Get Axis Planes from Robot Kinematics Parameters/' | relative_url }}) component to obtain the robot axis planes and mounting frame.
+
 ## **Input Parameters**
 
 **A1 (A1):** The shoulder offset as a Number.
